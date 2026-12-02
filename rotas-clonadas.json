@@ -1,7 +1,25 @@
 {
   "dominio": "finagro.app",
-  "exigir": ["/quantos-metros-tem-um-hectare"],
+  "exigir": [
+    "/quantos-metros-tem-um-hectare",
+    "/alqueire-em-hectare",
+    "/calculadora-de-arroba"
+  ],
   "rotas": {
-    "/quantos-metros-tem-um-hectare": { "molde": "wise-conversor", "referencia": "https://wise.com/br/currency-converter/", "pasta": "moldes/wise-conversor" }
+    "/quantos-metros-tem-um-hectare": {
+      "molde": "wise-conversor",
+      "referencia": "https://wise.com/br/currency-converter/",
+      "pasta": "moldes/wise-conversor"
+    },
+    "/alqueire-em-hectare": {
+      "molde": "xe-conversor",
+      "referencia": "https://www.xe.com/currencyconverter/",
+      "pasta": "moldes/xe-conversor"
+    },
+    "/calculadora-de-arroba": {
+      "molde": "omni-calculadora",
+      "referencia": "https://www.omnicalculator.com/biology/cattle-per-acre",
+      "pasta": "moldes/omni-calculadora"
+    }
   }
 }
