@@ -1,0 +1,347 @@
+{
+  "imagens": [
+    {
+      "src": "https://www.xe.com/svgs/flags/us.static.svg",
+      "alt": "us",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        22,
+        22
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/usd.static.svg",
+      "alt": "USD",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/eur.static.svg",
+      "alt": "EUR",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/usd.static.svg",
+      "alt": "usd",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        32,
+        32
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/eur.static.svg",
+      "alt": "eur",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        32,
+        32
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/gbp.static.svg",
+      "alt": "gbp",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        32,
+        32
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/jpy.static.svg",
+      "alt": "jpy",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        32,
+        32
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/cad.static.svg",
+      "alt": "cad",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        32,
+        32
+      ]
+    },
+    {
+      "src": "https://www.xe.com/badges/app_store_en.static.svg",
+      "alt": "Download XE’s currency app on the App Store",
+      "w": 300,
+      "h": 100,
+      "caixa": [
+        162,
+        54
+      ]
+    },
+    {
+      "src": "https://www.xe.com/badges/google_play_en.static.svg",
+      "alt": "Download XE’s currency app on Google Play",
+      "w": 300,
+      "h": 89,
+      "caixa": [
+        182,
+        54
+      ]
+    },
+    {
+      "src": "https://images.ctfassets.net/izij9rskv5y1/1Ib5dMI9g8fuveujpaFGUF/1ac5a3df56620968d1b41b2bc79ea03a/download-app-qr-code.png?w=384&q=75&fm=avif",
+      "alt": "Download App QR Code",
+      "w": 272,
+      "h": 273,
+      "caixa": [
+        128,
+        128
+      ]
+    },
+    {
+      "src": "https://images.ctfassets.net/izij9rskv5y1/3WCvIKsTDsvi0YQSciszJT/e5bf88c413ff7a1f07df7c652ceda7d2/Devices_in_Hands_Interior_Mockup_-9.webp?w=640&q=75&fm=avif",
+      "alt": "Download xe app from goole playstore and apple app store",
+      "w": 559,
+      "h": 419,
+      "caixa": [
+        560,
+        560
+      ]
+    },
+    {
+      "src": "https://images.ctfassets.net/izij9rskv5y1/3CZaypQLDvGeIZqwQeq5SF/b999b8b18fe37372b5c8b984f94782b7/shopify-logo__1_.svg",
+      "alt": "Shopify white logo",
+      "w": 300,
+      "h": 85,
+      "caixa": [
+        112,
+        40
+      ]
+    },
+    {
+      "src": "https://images.ctfassets.net/izij9rskv5y1/4L57vxBlsRujh8VShp3bPz/5c755005b895b174255d0a9266ab436e/clearbooks-logo.svg",
+      "alt": "clearbooks white logo",
+      "w": 300,
+      "h": 61,
+      "caixa": [
+        112,
+        40
+      ]
+    },
+    {
+      "src": "https://images.ctfassets.net/izij9rskv5y1/01JuidJcEJW4gdlPkvh88G/916ab7b71bc0dc46526113eda77d3dce/vistaprint-optimized.svg",
+      "alt": "vistaprint white logo",
+      "w": 300,
+      "h": 58,
+      "caixa": [
+        112,
+        40
+      ]
+    },
+    {
+      "src": "https://images.ctfassets.net/izij9rskv5y1/1DX25K7IDAIBZLcHHPMJgP/33bef7694c010a15bad08bfe81c8cd07/logo-xero__1_.svg",
+      "alt": "xero white logo",
+      "w": 150,
+      "h": 150,
+      "caixa": [
+        40,
+        40
+      ]
+    },
+    {
+      "src": "https://www.xe.com/apple-store-rounded.svg",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/google-store-rounded.svg",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://images.ctfassets.net/izij9rskv5y1/2dji7dEcKD4HO5bfbekYNA/8f6fad561b4d3e759a3aef22423f5485/xe-global-business-payments-women__1_.jpg?w=640&q=75&fm=avif",
+      "alt": "Xe Global Business Payment Woman",
+      "w": 624,
+      "h": 452,
+      "caixa": [
+        560,
+        560
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/us.static.svg",
+      "alt": "",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        28,
+        28
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/al.static.svg",
+      "alt": "al",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/dz.static.svg",
+      "alt": "dz",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/ag.static.svg",
+      "alt": "ag",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/ar.static.svg",
+      "alt": "ar",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/au.static.svg",
+      "alt": "au",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/at.static.svg",
+      "alt": "at",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/bh.static.svg",
+      "alt": "bh",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/bd.static.svg",
+      "alt": "bd",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/bb.static.svg",
+      "alt": "bb",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/be.static.svg",
+      "alt": "be",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/bj.static.svg",
+      "alt": "bj",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/svgs/flags/bt.static.svg",
+      "alt": "bt",
+      "w": 24,
+      "h": 24,
+      "caixa": [
+        24,
+        24
+      ]
+    },
+    {
+      "src": "https://www.xe.com/bank-logos/XE.svg",
+      "alt": "",
+      "w": 40,
+      "h": 40,
+      "caixa": [
+        40,
+        40
+      ]
+    }
+  ],
+  "fundos": [
+    "https://www.xe.com/cta-banner-background.webp"
+  ],
+  "videos": [],
+  "fontes": [
+    "Zalando Sans 200 900 normal",
+    "IBM Plex Sans 400 normal",
+    "IBM Plex Sans 500 normal",
+    "IBM Plex Sans 600 normal",
+    "IBM Plex Serif 300 italic"
+  ],
+  "titulo": "Currency Converter - Currency Exchange | Xe",
+  "lang": "en"
+}
