@@ -612,7 +612,7 @@ Qual Android eu preciso?
 Android 7.0 ou mais novo, de qualquer marca: Samsung, Motorola, Xiaomi e as outras. Para conferir, abra Configurações e procure Sobre o telefone, onde aparece a versão do Android. Em aparelho mais antigo, o Finagro funciona pelo navegador em app.finagro.app, com a mesma conta e os mesmos dados.
 Abrir o Finagro no navegador
 Como eu atualizo para a versão nova?
-Volte a esta página e toque em Baixar APK: o endereço entrega sempre a última versão. Abra o arquivo e confirme a atualização, que instala por cima da que você tem e mantém a conta e os dados. O app ainda não avisa sozinho quando sai uma versão nova.
+Pelo site ou pela Play Store, como preferir: os dois entregam o mesmo app. Aqui, toque em Baixar APK e confirme a atualização, que instala por cima e mantém a conta e os dados; a função nova chega primeiro por aqui. Só quem instalou antes de 05/12/2026 precisa apagar o app uma vez e instalar de novo.
 Ver as novidades desta versão
 Dá para usar sem instalar?
 Dá. O Finagro abre no navegador do celular, do tablet ou do computador, em app.finagro.app, com a mesma conta e os mesmos dados do aplicativo. É o caminho para quem está sem espaço no aparelho, tem Android mais antigo que o 7.0 ou prefere não instalar nada.
@@ -624,7 +624,7 @@ Por que o Android pede permissão para instalar?
 Porque o arquivo não veio da Google Play. Na primeira vez, o Android pergunta se o navegador que baixou o APK pode instalar aplicativos: toque em Configurações, ligue Permitir desta fonte e volte. A permissão vale só para esse navegador e pode ser desligada depois da instalação.
 Ver os quatro passos da instalação
 Eu tinha o Finagro da Google Play. E agora?
-Pode instalar este por cima. O APK desta página é assinado pela Google Play, igual ao da loja, então o Android atualiza o mesmo app sem apagar nada. Daí em diante, ele atualiza pelo site ou pela Play, como você preferir, e a conta e os dados continuam na nuvem, com o mesmo e-mail.
+Pode instalar este por cima. O APK desta página é assinado pela Google Play, igual ao da loja, então o Android atualiza o mesmo app sem apagar nada (só quem instalou antes de 05/12/2026 precisa apagar o app uma vez e instalar de novo). Daí em diante, ele atualiza pelo site ou pela Play, como você preferir, e a conta e os dados continuam na nuvem, com o mesmo e-mail.
 Ver como instalar o APK
 A versão da Google Play ainda é atualizada?
 É. O Finagro sai na Google Play e nesta página com o mesmo número de versão e a mesma assinatura, então os dois caminhos atualizam o mesmo app. Por aqui a versão nova chega assim que é publicada; na Play, depois da revisão do Google. Use o caminho que for mais prático para você.
