@@ -11,8 +11,8 @@ Endereço: https://finagro.app/
 5,0 nas avaliações
 Sua fazenda na palma da mão
 Rebanho, dinheiro, tarefas e o mapa da fazenda num app só. Você lança no curral, até sem sinal, e vê na hora para onde foi o dinheiro.
-Baixar para iPhoneBaixar grátis
-Criar conta no navegadorCriar conta
+Criar conta grátisCriar conta
+Baixar para iPhoneBaixar
 14 dias com tudo liberado, sem cartão. Depois, grátis para sempre. Já tem conta? Entrar
 Lança sem sinal e sobe depois
 Traz a sua planilha do Excel
@@ -591,7 +591,7 @@ Abra o arquivo baixado pela notificação ou na pasta Downloads.
 Se o Android perguntar, permita instalar por este navegador.
 4Entre
 Abra o Finagro e entre com a sua conta.
-Já tem o Finagro da Google Play? Desinstale antes de instalar este. Sua conta e seus dados continuam guardados.
+Se o Android disser “App não instalado” ou “conflito de pacote”, desinstale o FINAGRO antigo (segure o ícone → Desinstalar) e instale este. Seus dados ficam na nuvem: entre com o mesmo e-mail e tudo volta. Depois disso, o app atualiza pelo site ou pela Play, como preferir.
 Novidades desta versão
 Versão 1.2.13
 As novidades desta versão aparecem aqui assim que ela é publicada.
@@ -624,10 +624,10 @@ Por que o Android pede permissão para instalar?
 Porque o arquivo não veio da Google Play. Na primeira vez, o Android pergunta se o navegador que baixou o APK pode instalar aplicativos: toque em Configurações, ligue Permitir desta fonte e volte. A permissão vale só para esse navegador e pode ser desligada depois da instalação.
 Ver os quatro passos da instalação
 Eu tinha o Finagro da Google Play. E agora?
-Desinstale o da Google Play antes de instalar este, porque o Android não instala um por cima do outro. A conta e os dados ficam guardados na nuvem: depois de instalar o APK, é só entrar com o mesmo e-mail e a mesma senha, e tudo volta como estava.
+Pode instalar este por cima. O APK desta página é assinado pela Google Play, igual ao da loja, então o Android atualiza o mesmo app sem apagar nada. Daí em diante, ele atualiza pelo site ou pela Play, como você preferir, e a conta e os dados continuam na nuvem, com o mesmo e-mail.
 Ver como instalar o APK
 A versão da Google Play ainda é atualizada?
-Não. As versões novas do Finagro para Android saem por este APK, e a da Google Play ficou parada. Para ter as funções e as correções mais recentes, troque pela versão daqui: desinstale a antiga, baixe o APK e entre com a sua conta, que os dados continuam guardados.
+É. O Finagro sai na Google Play e nesta página com o mesmo número de versão e a mesma assinatura, então os dois caminhos atualizam o mesmo app. Por aqui a versão nova chega assim que é publicada; na Play, depois da revisão do Google. Use o caminho que for mais prático para você.
 Ver a versão publicada
 Tem Finagro para iPhone?
 Tem. No iPhone, o Finagro está na App Store, de graça e com a mesma conta que você usa no Android. Quem tem um celular de cada sistema na fazenda lança dos dois, e tudo aparece nos dois aparelhos e no computador, pelo navegador em app.finagro.app.
@@ -663,7 +663,7 @@ Posso instalar o mesmo APK em mais de um celular?
 Pode. O mesmo arquivo instala em quantos celulares Android você quiser: mande o endereço desta página para a equipe ou passe o arquivo adiante. Cada pessoa entra com a própria conta, e quantas podem trabalhar na mesma fazenda depende do plano, começando por você e mais 1 no Grátis.
 Ir para o botão Baixar APK
 O que fazer quando aparece "App não instalado"?
-Quase sempre é o Finagro antigo da Google Play ainda no aparelho, ou falta de espaço. Desinstale a versão antiga, libere espaço se o Android pedir e abra o APK de novo. Se o aviso continuar, baixe o arquivo outra vez por esta página, porque o download pode ter parado no meio.
+Desinstale o Finagro antigo (segure o ícone e toque em Desinstalar) e instale este: o aviso, ou o de conflito de pacote, vem de uma versão antiga com outra assinatura. Seus dados ficam na nuvem: entre com o mesmo e-mail e tudo volta. Se continuar, libere espaço ou baixe o arquivo de novo.
 Ver os passos da instalação
 Onde vejo o que mudou em cada versão?
 Na seção Novidades desta versão, aqui na página. Ela mostra o número da versão publicada e o que entrou de novo, lidos na hora do arquivo de versões do Finagro. O número também aparece no alto da página, ao lado do tamanho, para você comparar com o que tem instalado.
@@ -1256,10 +1256,10 @@ A gestação da vaca dura em média 290 dias no gado de corte, cerca de nove mes
 Atualizado em 08/10/2026
 Calcule o parto, a secagem e o diagnóstico
 Data da cobertura ou da IADias de gestaçãoDias de secagem antes do parto
-12/09/2027parto previsto
-14/07/2027secar a vaca de leite em
-21/12/2026ultrassom a partir de
-25/01/2027palpação a partir de
+21/09/2027parto previsto
+23/07/2027secar a vaca de leite em
+30/12/2026ultrassom a partir de
+03/02/2027palpação a partir de
 Os 290 dias são a média do gado de corte segundo a Embrapa. Zebuíno tende a gestar mais dias e raça europeia menos: ajuste o campo se o seu rebanho tem a média própria. A secagem só vale para vaca de leite. O parto é uma previsão: pode vir alguns dias antes ou depois. No aplicativo FINAGRO o parto previsto sai com 283 dias, dentro da mesma faixa.
 Quantos dias dura a gestação da vaca
 No gado de corte, a Embrapa Gado de Corte dá 290 dias como duração média da gestação. É perto de nove meses e meio. A conta do parto é simples: data da cobertura mais 290 dias.
