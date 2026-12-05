@@ -1,0 +1,32 @@
+
+.hrt text{user-select:none}
+.hrt .card{fill:var(--illo-card);stroke:var(--illo-edge);stroke-width:1}
+.hrt .cardwrap{filter:var(--illo-shadow)}
+.hrt .lbl{font-family:var(--font-sans);font-weight:500;font-size:12.5px;letter-spacing:.07em;fill:var(--illo-ink-2)}
+.hrt .acct-meta{font-family:var(--font-sans);font-weight:400;font-size:14px;fill:var(--illo-ink-2)}
+.hrt .hcode{font-family:var(--font-sans);font-weight:600;font-size:21px;letter-spacing:-.01em;fill:var(--illo-ink)}
+.hrt .meta{font-family:var(--font-sans);font-weight:400;font-size:14px;fill:var(--illo-ink-2)}
+.hrt .hrate{font-family:var(--font-number);font-weight:400;font-size:21px;letter-spacing:-.02em;fill:var(--illo-ink)}
+.hrt .hairline{stroke:var(--illo-hair);stroke-width:1}
+.hrt .infoicon{fill:none;stroke:var(--illo-ink-2);stroke-linecap:round}
+/* Six 88px steps per 19.2s loop, one every 3.2s (1.56% = 0.3s ease).
+   Every step shares one curve, so all rows move on the same instant. */
+@keyframes hrt-belt{
+  0%     {transform:translateY(0);animation-timing-function:cubic-bezier(.25,1,.5,1)}
+  1.56%  {transform:translateY(88px)}
+  16.67% {transform:translateY(88px);animation-timing-function:cubic-bezier(.25,1,.5,1)}
+  18.23% {transform:translateY(176px)}
+  33.33% {transform:translateY(176px);animation-timing-function:cubic-bezier(.25,1,.5,1)}
+  34.9%  {transform:translateY(264px)}
+  50%    {transform:translateY(264px);animation-timing-function:cubic-bezier(.25,1,.5,1)}
+  51.56% {transform:translateY(352px)}
+  66.67% {transform:translateY(352px);animation-timing-function:cubic-bezier(.25,1,.5,1)}
+  68.23% {transform:translateY(440px)}
+  83.33% {transform:translateY(440px);animation-timing-function:cubic-bezier(.25,1,.5,1)}
+  84.9%  {transform:translateY(528px)}
+  100%   {transform:translateY(528px)}
+}
+.hrt .belt{animation:hrt-belt 19.2s linear infinite;will-change:transform}
+@media (prefers-reduced-motion: reduce){
+  .hrt .belt{animation-play-state:paused}
+}

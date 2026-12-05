@@ -1,0 +1,174 @@
+{
+ "390": {
+  "main": {
+   "y": 0,
+   "h": 12557
+  },
+  "filhos": [
+   {
+    "i": 0,
+    "tag": "SECTION",
+    "y": 170,
+    "h": 665,
+    "t": "Exchange Rate and Currency Converter Too"
+   },
+   {
+    "i": 1,
+    "tag": "SECTION",
+    "y": 835,
+    "h": 281,
+    "t": "Did you know you can send money abroad w"
+   },
+   {
+    "i": 2,
+    "tag": "SECTION",
+    "y": 1116,
+    "h": 822,
+    "t": "Live exchange ratesCompare 100+ currenci"
+   },
+   {
+    "i": 3,
+    "tag": "SECTION",
+    "y": 1938,
+    "h": 763,
+    "t": "Manage your currencies on the go with th"
+   },
+   {
+    "i": 4,
+    "tag": "SECTION",
+    "y": 2701,
+    "h": 2523,
+    "t": "Xe currency toolsFX insights, advanced i"
+   },
+   {
+    "i": 5,
+    "tag": "SECTION",
+    "y": 5224,
+    "h": 1197,
+    "t": "The world's most trusted source for curr"
+   },
+   {
+    "i": 6,
+    "tag": "SECTION",
+    "y": 6421,
+    "h": 868,
+    "t": "What people sayXe is trusted by millions"
+   },
+   {
+    "i": 7,
+    "tag": "SECTION",
+    "y": 7288,
+    "h": 843,
+    "t": "Xe for businessGlobal business payments "
+   },
+   {
+    "i": 8,
+    "tag": "DIV",
+    "y": 8131,
+    "h": 90,
+    "t": ""
+   },
+   {
+    "i": 9,
+    "tag": "SECTION",
+    "y": 8221,
+    "h": 1171,
+    "t": "Connecting the worldSend money destinati"
+   },
+   {
+    "i": 10,
+    "tag": "SECTION",
+    "y": 9392,
+    "h": 382,
+    "t": "Simplifying money transfersXe helps you "
+   }
+  ],
+  "alt": 12557
+ },
+ "1440": {
+  "main": {
+   "y": 0,
+   "h": 9309
+  },
+  "filhos": [
+   {
+    "i": 0,
+    "tag": "SECTION",
+    "y": 227,
+    "h": 502,
+    "t": "Exchange Rate and Currency Converter Too"
+   },
+   {
+    "i": 1,
+    "tag": "SECTION",
+    "y": 729,
+    "h": 400,
+    "t": "Did you know you can send money abroad w"
+   },
+   {
+    "i": 2,
+    "tag": "SECTION",
+    "y": 1128,
+    "h": 807,
+    "t": "Live exchange ratesCompare 100+ currenci"
+   },
+   {
+    "i": 3,
+    "tag": "SECTION",
+    "y": 1935,
+    "h": 784,
+    "t": "Manage your currencies on the go with th"
+   },
+   {
+    "i": 4,
+    "tag": "SECTION",
+    "y": 2719,
+    "h": 2123,
+    "t": "Xe currency toolsFX insights, advanced i"
+   },
+   {
+    "i": 5,
+    "tag": "SECTION",
+    "y": 4842,
+    "h": 815,
+    "t": "The world's most trusted source for curr"
+   },
+   {
+    "i": 6,
+    "tag": "SECTION",
+    "y": 5656,
+    "h": 743,
+    "t": "What people sayXe is trusted by millions"
+   },
+   {
+    "i": 7,
+    "tag": "SECTION",
+    "y": 6399,
+    "h": 784,
+    "t": "Xe for businessGlobal business payments "
+   },
+   {
+    "i": 8,
+    "tag": "DIV",
+    "y": 7183,
+    "h": 90,
+    "t": ""
+   },
+   {
+    "i": 9,
+    "tag": "SECTION",
+    "y": 7273,
+    "h": 645,
+    "t": "Connecting the worldSend money destinati"
+   },
+   {
+    "i": 10,
+    "tag": "SECTION",
+    "y": 7917,
+    "h": 444,
+    "t": "Simplifying money transfersXe helps you "
+   }
+  ],
+  "alt": 9309
+ }
+}

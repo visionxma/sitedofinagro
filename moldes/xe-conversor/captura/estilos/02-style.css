@@ -1,0 +1,5 @@
+
+.tgl .gl-pill{fill:var(--illo-card);stroke:var(--illo-hair);stroke-width:1}
+.tgl .cardwrap{filter:var(--illo-shadow)}
+.tgl .gl-code{font-family:var(--font-sans);font-weight:500;font-size:15px;
+              letter-spacing:.01em;fill:var(--illo-ink);user-select:none}

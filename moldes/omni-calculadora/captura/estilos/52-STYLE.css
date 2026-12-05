@@ -1,0 +1,7 @@
+.css-15nh2jv{display:grid;grid-template-columns:1fr;margin-inline:auto;width:100%;gap:0px;min-width:316px;}@media (min-width:584px){.css-15nh2jv{max-width:431px;}}@media (min-width:724px){.css-15nh2jv{max-width:400px;}}@media (min-width:1006px){.css-15nh2jv{grid-template-areas:'header calculator' 'article calculator';grid-template-rows:auto 1fr;margin-left:0;grid-column-gap:32px;max-width:881px;grid-template-columns:minmax(316px, 1fr) minmax(
+          350px,
+          400px
+        );}}@media (min-width:1146px){.css-15nh2jv{grid-column-gap:56px;max-width:920px;grid-template-columns:minmax(316px, 1fr) minmax(
+          350px,
+          400px
+        );}}@media (min-width:1570px){.css-15nh2jv{grid-template-columns:minmax(316px, 1fr) 400px;}}
