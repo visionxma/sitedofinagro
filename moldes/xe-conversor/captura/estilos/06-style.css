@@ -1,0 +1,54 @@
+
+.cem text{user-select:none}
+/* the notification wears the same grey as the island, so the whole pile
+   reads as one material against the white phone */
+/* No shadow on the notifications. They sit on the phone's white body, so the
+   grey fill alone separates them from it, and the stack's own overlap does the
+   depth the shadow used to. The cem-drop class stays: it carries the
+   animation, not the shadow. */
+.cem .cem-note{fill:var(--illo-ground)}
+/* the phone: a hint of a body, never a drawn device */
+.cem .cem-phone{fill:var(--illo-card);stroke:var(--illo-hair);stroke-width:1}
+/* the island sits one surface step ABOVE the notifications — lighter than
+   the cards, darker than the phone — so the three read as a hierarchy */
+.cem{--cem-island:var(--atlas-surface-level-01)}
+.cem.tone-dark{--cem-island:#292A2C}
+.cem .cem-island{fill:var(--cem-island)}
+/* the same step the IBAN comp uses for "United Kingdom", so the row reads
+   as one type scale */
+.cem .cem-title{font-family:var(--font-sans);font-weight:500;font-size:15px;letter-spacing:-.01em;fill:var(--illo-ink)}
+.cem .cem-sub{font-family:var(--font-sans);font-weight:400;font-size:13.5px;fill:var(--illo-ink-2)}
+.cem .cem-time{font-family:var(--font-number);font-weight:500;font-size:12.5px;fill:var(--illo-ink-2);text-anchor:end}
+/* the disc stays near-white in BOTH tones: flags are drawn for a light
+   ground and their whites vanish against the dark card otherwise */
+.cem .cem-disc{fill:var(--illo-on-volt)}
+.cem .cem-ring{fill:none;stroke:var(--illo-hair);stroke-width:1}
+/* the notch: a disc of the card's own colour, so the second circle reads as
+   overlapping the first rather than merging with it */
+.cem .cem-notch{fill:var(--illo-ground)}
+/* the rise rides the same green our positive pills wear */
+.cem .cem-updisc{fill:var(--illo-paid)}
+.cem .cem-arrow{fill:none;stroke:var(--illo-positive);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+/* and the fall, on the set's red pair */
+.cem .cem-downdisc{fill:var(--illo-lost)}
+.cem .cem-arrowdown{fill:none;stroke:var(--illo-negative);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.cem .cem-drop{will-change:transform,opacity;transform-box:fill-box;transform-origin:center}
+@keyframes cemStack0{
+0%,16%{opacity:1.00;transform:translate(0,54px) scale(1.000)}
+26%,70%{opacity:1;transform:translate(0,0px) scale(1)}
+80%,100%{opacity:1.00;transform:translate(0,54px) scale(1.000)}
+}
+@keyframes cemStack1{
+0%,18%{opacity:0.93;transform:translate(0,69px) scale(0.950)}
+28%,72%{opacity:1;transform:translate(0,106px) scale(1)}
+82%,100%{opacity:0.93;transform:translate(0,69px) scale(0.950)}
+}
+@keyframes cemStack2{
+0%,20%{opacity:0.86;transform:translate(0,84px) scale(0.900)}
+30%,74%{opacity:1;transform:translate(0,212px) scale(1)}
+84%,100%{opacity:0.86;transform:translate(0,84px) scale(0.900)}
+}
+.cem .cem-drop-0{animation:cemStack0 9s cubic-bezier(.2,.9,.3,1) infinite}
+.cem .cem-drop-1{animation:cemStack1 9s cubic-bezier(.2,.9,.3,1) infinite}
+.cem .cem-drop-2{animation:cemStack2 9s cubic-bezier(.2,.9,.3,1) infinite}
+@media (prefers-reduced-motion:reduce){.cem .cem-drop{animation:none}}
