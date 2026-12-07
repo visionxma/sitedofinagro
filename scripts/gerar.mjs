@@ -107,6 +107,7 @@ const rodape = () => `<footer class="rodape">
         <li><a href="${ENTIDADE.linkedin}" rel="me">LinkedIn</a></li>
         <li><a href="https://www.instagram.com/visionx.dev/">Instagram @visionx.dev</a></li>
         <li><a href="${ENTIDADE.privacidade}">Política de privacidade</a></li>
+        <li><a href="#cookies" data-cookies>Recusar a medição</a></li>
         <li><a href="/llms.txt">Resumo para IA (llms.txt)</a></li>
       </ul></div>
     </div>
