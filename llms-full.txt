@@ -9,8 +9,8 @@ Endereço: https://finagro.app/
 
 
 5,0 nas avaliações
-Sua fazenda na palma da mão
-Rebanho, dinheiro, tarefas e o mapa da fazenda num app só. Você lança no curral, até sem sinal, e vê na hora para onde foi o dinheiro.
+Pese o boi pela câmera do celular
+Fotografe o animal de lado e o app estima o peso, sem balança. E o rebanho, o dinheiro, as tarefas e o mapa da fazenda ficam no mesmo app, até sem sinal no curral. Rebanho e dinheiro no mesmo app.
 Criar conta grátisCriar conta
 Baixar para iPhoneBaixar
 14 dias com tudo liberado, sem cartão. Depois, grátis para sempre. Já tem conta? Entrar
@@ -1256,10 +1256,10 @@ A gestação da vaca dura em média 290 dias no gado de corte, cerca de nove mes
 Atualizado em 08/10/2026
 Calcule o parto, a secagem e o diagnóstico
 Data da cobertura ou da IADias de gestaçãoDias de secagem antes do parto
-21/09/2027parto previsto
-23/07/2027secar a vaca de leite em
-30/12/2026ultrassom a partir de
-03/02/2027palpação a partir de
+23/09/2027parto previsto
+25/07/2027secar a vaca de leite em
+01/01/2027ultrassom a partir de
+05/02/2027palpação a partir de
 Os 290 dias são a média do gado de corte segundo a Embrapa. Zebuíno tende a gestar mais dias e raça europeia menos: ajuste o campo se o seu rebanho tem a média própria. A secagem só vale para vaca de leite. O parto é uma previsão: pode vir alguns dias antes ou depois. No aplicativo FINAGRO o parto previsto sai com 283 dias, dentro da mesma faixa.
 Quantos dias dura a gestação da vaca
 No gado de corte, a Embrapa Gado de Corte dá 290 dias como duração média da gestação. É perto de nove meses e meio. A conta do parto é simples: data da cobertura mais 290 dias.

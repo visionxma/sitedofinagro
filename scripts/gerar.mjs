@@ -189,7 +189,7 @@ const PREVIAS = JSON.parse(fs.readFileSync(path.join(RAIZ, 'conteudo', 'previas.
 const COM_PREVIA = new Set(PREVIAS.paginas);
 function previaDe(pagina) {
   const slug = String(pagina).replace(/^\//, '');
-  return COM_PREVIA.has(slug) ? `${PREVIAS.base}/lp/${slug}.jpg` : `${PREVIAS.base}/campo.jpg`;
+  return COM_PREVIA.has(slug) ? `${PREVIAS.base}/lp/${slug}.jpg` : `${SITE}/assets/og/finagro-og-20261207.jpg`;
 }
 
 function cabeca(pagina, titulo, descricao, vitrine = false) {
@@ -203,9 +203,9 @@ function cabeca(pagina, titulo, descricao, vitrine = false) {
 <meta property="og:title" content="${esc(titulo)}">
 <meta property="og:description" content="${esc(descricao)}">
 <meta property="og:image" content="${img}">
-<meta property="og:image:width" content="1600"><meta property="og:image:height" content="1036">
+<meta property="og:image:width" content="${img.includes('/assets/og/') ? 1200 : 1600}"><meta property="og:image:height" content="${img.includes('/assets/og/') ? 630 : 1036}">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="${esc(pagina === '/' ? 'Produtor no pasto mostrando o app FINAGRO no celular, com a cotação da arroba do boi' : `${titulo}: prévia com o app FINAGRO no celular`)}">
+<meta property="og:image:alt" content="${esc(pagina === '/' ? 'Rebanho Nelore no pasto visto de cima e o FINAGRO no celular, com o fluxo de caixa da fazenda: quanto sua fazenda lucra este mês?' : `${titulo}: prévia com o app FINAGRO no celular`)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(titulo)}">
 <meta name="twitter:description" content="${esc(descricao)}">
