@@ -43,6 +43,10 @@ Produtor rural brasileiro de qualquer tamanho: do sítio com 12 vacas de leite �
 - [Calculadora de GMD do gado](https://finagro.app/calculadora-gmd): Ganho médio diário: a conta, a calculadora e como usar o resultado na engorda.
 - [Gestão da pecuária de corte no celular](https://finagro.app/gestao-da-pecuaria-de-corte): Para quem toca gado de corte: o que a caderneta não soma, o que o app põe no lugar e o que cabe no plano grátis.
 - [Baixar o FINAGRO para Android (APK)](https://finagro.app/android): Download do APK do app para Android: versão sempre atual, como instalar, novidades da versão e impressão SHA-256 do arquivo.
+- [FINAGRO: o app do produtor rural, grátis no celular](https://finagro.app/instagram): Para quem chega pelo Instagram: o que o FINAGRO faz, as telas reais, uma página por criação e as perguntas frequentes.
+- [App para gado de corte: peso, arroba e lucro por lote](https://finagro.app/instagram/gado-de-corte): Para quem cria gado de corte: pesagem e ganho de peso, lote, vacina, GTA, cotação do boi e o lucro de cada lote no app.
+- [App para gado de leite: litros, vacas e custo do litro](https://finagro.app/instagram/gado-de-leite): Para quem tira leite: produção do dia, vacas, reprodução com parto previsto, vacinas e o custo do litro no app.
+- [Custo de produção da fazenda no celular, grátis](https://finagro.app/instagram/custos): Para quem quer saber quanto a fazenda gasta e lucra: receitas, despesas, contas, fluxo de caixa, custo por atividade e LCDPR no app.
 - [Guias, calculadoras e modelos do produtor rural](https://finagro.app/guias): Todas as páginas gratuitas do FINAGRO, por assunto.
 
 ### Escolher um aplicativo
