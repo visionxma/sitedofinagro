@@ -44,7 +44,7 @@ export const ENTIDADE = {
     mensagem: 'Olá! Vim pelo site do FINAGRO e quero conversar sobre o aplicativo.',
   },
   logo: `${SITE}/icone-512.png`,
-  imagem: `${SITE}/assets/og/finagro-og-20261114.png`,
+  imagem: `${SITE}/assets/og/finagro-og-20261207.jpg`,
   desenvolvedor: { nome: 'VisionX', url: 'https://visionxma.com/' },
   naoE: [
     'Não emite GTA: a guia é emitida no sistema da defesa agropecuária do estado; o FINAGRO registra as GTAs e lembra o vencimento.',
