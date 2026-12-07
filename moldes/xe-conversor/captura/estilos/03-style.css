@@ -1,0 +1,65 @@
+
+.rac text{user-select:none}
+.rac .card{fill:var(--illo-card);stroke:var(--illo-edge);stroke-width:1}
+.rac .cardwrap{filter:var(--illo-shadow)}
+.rac .lbl{font-family:var(--font-sans);font-weight:500;font-size:12.5px;letter-spacing:.07em;fill:var(--illo-ink-2)}
+.rac .acct{font-family:var(--font-sans);font-weight:500;font-size:21px;letter-spacing:-.01em;fill:var(--illo-ink)}
+.rac .figure{font-family:var(--font-number);font-weight:400;font-size:46px;letter-spacing:-.04em;fill:var(--illo-ink)}
+.rac .grid{stroke:var(--illo-hair);stroke-width:1}
+.rac .target{stroke:var(--illo-ink-2);stroke-width:1;stroke-dasharray:4 4}
+.rac .axis{font-family:var(--font-number);font-weight:400;font-size:12.5px;fill:var(--illo-ink-2)}
+.rac .axis-target{font-family:var(--font-number);font-weight:500;font-size:12.5px;fill:var(--illo-ink)}
+.rac .series{fill:none;stroke:var(--illo-volt);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.rac .dot{fill:var(--illo-volt)}
+.rac .ring{fill:var(--illo-card)}
+.rac .pillbg{fill:var(--illo-brand-surface)}
+.rac .pilltext{font-family:var(--font-sans);font-weight:500;font-size:13px;fill:var(--illo-on-volt)}
+@keyframes rac-early{
+  0%,1%    {opacity:0;animation-timing-function:cubic-bezier(.19,1,.22,1)}
+  7%,92%   {opacity:1}
+  97%,100% {opacity:0}
+}
+@keyframes rac-draw{
+  0%,3%    {transform:translateX(-515px);animation-timing-function:linear}
+  25%      {transform:translateX(0)}
+  92%      {transform:translateX(0);animation-timing-function:cubic-bezier(.645,.045,.355,1)}
+  98%,100% {transform:translateX(515px)}
+}
+@keyframes rac-mark{
+  0%,16.9% {opacity:0;transform:scale(.92);animation-timing-function:cubic-bezier(.19,1,.22,1)}
+  21%      {opacity:1;transform:scale(1)}
+  92%      {opacity:1;transform:scale(1)}
+  97%,100% {opacity:0;transform:scale(1)}
+}
+/* Opacity on the GROUP, scale on the RECT ONLY: scaling a group with text
+   re-rasterises the glyphs each frame and the label reads as vibrating. */
+@keyframes rac-pop{
+  0%,25%   {opacity:0;animation-timing-function:cubic-bezier(.19,1,.22,1)}
+  31%,92%  {opacity:1;animation-timing-function:cubic-bezier(.645,.045,.355,1)}
+  97%,100% {opacity:0}
+}
+@keyframes rac-popsc{
+  0%,25%   {transform:scale(.94);animation-timing-function:cubic-bezier(.19,1,.22,1)}
+  31%,92%  {transform:scale(1);animation-timing-function:cubic-bezier(.645,.045,.355,1)}
+  97%,100% {transform:scale(.98)}
+}
+@keyframes rac-r1{0%{opacity:1;animation-timing-function:steps(1,end)} 7.9%{opacity:0;animation-timing-function:steps(1,end)} 100%{opacity:1}}
+@keyframes rac-r2{0%{opacity:0;animation-timing-function:steps(1,end)} 7.9%{opacity:1;animation-timing-function:steps(1,end)} 12.8%{opacity:0;animation-timing-function:steps(1,end)} 100%{opacity:0}}
+@keyframes rac-r3{0%{opacity:0;animation-timing-function:steps(1,end)} 12.8%{opacity:1;animation-timing-function:steps(1,end)} 17.65%{opacity:0;animation-timing-function:steps(1,end)} 100%{opacity:0}}
+@keyframes rac-r4{0%{opacity:0;animation-timing-function:steps(1,end)} 17.65%{opacity:1;animation-timing-function:steps(1,end)} 22.6%{opacity:0;animation-timing-function:steps(1,end)} 100%{opacity:0}}
+@keyframes rac-r5{0%{opacity:0;animation-timing-function:steps(1,end)} 22.6%{opacity:1;animation-timing-function:steps(1,end)} 25%{opacity:0;animation-timing-function:steps(1,end)} 100%{opacity:0}}
+@keyframes rac-r6{0%{opacity:0;animation-timing-function:steps(1,end)} 25%{opacity:1;animation-timing-function:steps(1,end)} 94%{opacity:0;animation-timing-function:steps(1,end)} 100%{opacity:0}}
+.rac .a-early{animation:rac-early 8s linear infinite;will-change:opacity}
+.rac .a-draw{animation:rac-draw 8s linear infinite;will-change:transform}
+.rac .a-mark{animation:rac-mark 8s linear infinite;transform-box:fill-box;transform-origin:center}
+.rac .a-pop{animation:rac-pop 8s linear infinite}
+.rac .a-popsc{animation:rac-popsc 8s linear infinite;transform-box:fill-box;transform-origin:100% 50%}
+.rac .a-r1{animation:rac-r1 8s linear infinite} .rac .a-r2{animation:rac-r2 8s linear infinite}
+.rac .a-r3{animation:rac-r3 8s linear infinite} .rac .a-r4{animation:rac-r4 8s linear infinite}
+.rac .a-r5{animation:rac-r5 8s linear infinite} .rac .a-r6{animation:rac-r6 8s linear infinite}
+@media (prefers-reduced-motion: reduce){
+  .rac .a-early,.rac .a-draw,.rac .a-mark,.rac .a-pop,.rac .a-popsc,
+  .rac .a-r1,.rac .a-r2,.rac .a-r3,.rac .a-r4,.rac .a-r5,.rac .a-r6{
+    animation-delay:-5s;animation-play-state:paused;
+  }
+}
