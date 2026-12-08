@@ -30,12 +30,12 @@
     },
     {
       "source": "/ig",
-      "destination": "/?utm_source=instagram&utm_medium=social&utm_campaign=perfil&utm_content=bio",
+      "destination": "/instagram?utm_source=instagram&utm_medium=social&utm_campaign=perfil&utm_content=bio",
       "statusCode": 302
     },
     {
       "source": "/ig/:posicao(story|reels|post|dm|anuncio)",
-      "destination": "/?utm_source=instagram&utm_medium=social&utm_campaign=perfil&utm_content=:posicao",
+      "destination": "/instagram?utm_source=instagram&utm_medium=social&utm_campaign=perfil&utm_content=:posicao",
       "statusCode": 302
     },
     {

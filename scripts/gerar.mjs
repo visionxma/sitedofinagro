@@ -8,6 +8,7 @@ import crypto from 'node:crypto';
 import { SITE, ATUALIZADO, ENTIDADE, PLANOS, LIMITES, EMPRESARIAL, COMPLEMENTOS, TESTE_DIAS, PERGUNTAS, PERGUNTAS_APK, PAGINAS, brl } from '../conteudo/site.mjs';
 import { montarGuias, GRUPOS, TIPOS } from './guias.mjs';
 import { blocoPerguntaIA } from './pergunte-ia.mjs';
+import { PAGINAS_IG } from '../conteudo/instagram.mjs';
 
 const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const INDEXNOW = 'f3b9c2a71d5e4c08a6b14e9d27c35f80';
@@ -21,7 +22,10 @@ const check = '<svg aria-hidden="true"><use href="#i-check"/></svg>';
 
 // Guias (conteudo/guias/*.mjs): escreve as páginas e o índice /guias antes de preencher os blocos gerados.
 const { indice: HUB, guias: GUIAS, todos: TODOS_GUIAS } = await montarGuias({ SITE, ATUALIZADO });
-const TODAS = [...PAGINAS, HUB, ...GUIAS];
+// Páginas de quem chega pelo Instagram (/instagram e as filhas por criação): o HTML sai do scripts/instagram.mjs e os
+// blocos gerados (cabeça, topo, perguntas, IA, rodapé e JSON-LD) saem daqui, como em toda página de captação.
+const IG = PAGINAS_IG.map((g) => ({ caminho: g.caminho, titulo: g.titulo, resumo: g.resumo, curto: g.curto, heroi: true, captacao: true, ig: g }));
+const TODAS = [...PAGINAS, ...IG, HUB, ...GUIAS];
 // O que vai na coluna "Guias" do rodapé: as páginas de quem está escolhendo um aplicativo e as mais procuradas.
 const RODAPE_GUIAS = ['aplicativo-para-controle-de-gado', 'software-de-gestao-rural', 'planilha-de-controle-de-gado', 'calculadora-de-arroba', 'como-emitir-gta', 'controle-de-rebanho', 'fluxo-de-caixa-rural', 'caderno-de-campo']
   .map((s) => TODOS_GUIAS.get(s)).filter(Boolean).slice(0, 6);
@@ -308,10 +312,13 @@ function jsonld(p, html, titulo, descricao) {
     grafo.push(site, app);
   } else if (p.captacao) {
     const url = SITE + pagina;
-    grafo.push(site, app);
+    // Páginas do Instagram: o app também como MobileApplication, com as duas lojas (a ficha da Play está no ar, 07/12/2026).
+    grafo.push(site, p.ig ? { ...app, '@type': ['SoftwareApplication', 'MobileApplication'], operatingSystem: 'iOS, Android', installUrl: [ENTIDADE.ios, ENTIDADE.android], downloadUrl: [ENTIDADE.ios, ENTIDADE.android], sameAs: [...app.sameAs, ENTIDADE.android] } : app);
+    const filha = p.ig && pagina !== '/instagram';
     grafo.push({ '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'FINAGRO', item: `${SITE}/` },
-      { '@type': 'ListItem', position: 2, name: titulo.replace(/\s*\|.*$/, ''), item: url } ] });
+      ...(filha ? [{ '@type': 'ListItem', position: 2, name: 'FINAGRO no Instagram', item: `${SITE}/instagram` }] : []),
+      { '@type': 'ListItem', position: filha ? 3 : 2, name: titulo.replace(/\s*\|.*$/, ''), item: url } ] });
     grafo.push({ '@type': 'WebPage', '@id': `${url}#pagina`, url, name: titulo.replace(/\s*\|.*$/, ''), description: descricao, inLanguage: 'pt-BR',
       isPartOf: { '@id': `${SITE}/#site` }, about: { '@id': APP_ID }, mainEntity: { '@id': p.apk ? `${url}#apk` : APP_ID }, dateModified: p.atualizado || ATUALIZADO, primaryImageOfPage: ENTIDADE.imagem, publisher: { '@id': ORG_ID } });
     if (p.apk) grafo.push(apkEntidade(url, descricao));
@@ -377,6 +384,7 @@ for (const p of [...TODAS, { caminho: '/404' }]) {
   html = preencher(html, 'rodape', rodape());
   if (p.caminho === '/') html = preencher(html, 'faq', duvidas(PERGUNTAS));
   if (p.apk) html = preencher(html, 'faq', duvidas(PERGUNTAS_APK));
+  if (p.ig) html = preencher(html, 'faq', duvidas(p.ig.faq));
   if (p.caminho !== '/404') html = preencher(html, 'jsonld', jsonld(p, html, titulo, descricao));
   if (p.caminho !== '/404' && (titulo.length > 62 || descricao.length < 110 || descricao.length > 162)) longos.push(`${p.caminho}: título ${titulo.length}, descrição ${descricao.length}`);
   fs.writeFileSync(arq, html);
@@ -443,7 +451,7 @@ ${PLANOS.map((p) => `- ${p.nome}${p.selo ? ` (${p.selo.toLowerCase()})` : ''}: $
 Produtor rural brasileiro de qualquer tamanho: do sítio com 12 vacas de leite à granja com 1 milhão de aves, pecuária de corte, piscicultura, apicultura, suinocultura, horta e grãos.
 
 ## Páginas
-${[...PAGINAS, HUB].map((p) => `- [${p.titulo}](${SITE}${p.caminho}): ${p.resumo}`).join('\n')}
+${[...PAGINAS, ...IG, HUB].map((p) => `- [${p.titulo}](${SITE}${p.caminho}): ${p.resumo}`).join('\n')}
 ${Object.entries(GRUPOS).filter(([k]) => GUIAS.some((g) => g.grupo === k)).map(([k, [nome]]) => `
 ### ${nome}
 ${GUIAS.filter((g) => g.grupo === k).map((g) => `- [${g.titulo}](${SITE}${g.caminho}) (${TIPOS[g.tipo].toLowerCase()}): ${g.resumo}`).join('\n')}`).join('\n')}
@@ -490,7 +498,7 @@ const versaoDe = (rel) => {
 };
 const RE_ATIVO = /(?<=["'(\s,=])\/(assets\/[\w./-]+\.(?:avif|webp|png|jpe?g|svg|mp4|webm|woff2))(?:\?v=[0-9a-f]+)?/g;
 const semArquivo = []; let versionados = 0;
-for (const f of [...fs.readdirSync(RAIZ).filter((x) => x.endsWith('.html')), 'styles.css', 'assets/artigo.css', 'assets/captacao.css', 'script.js', 'assets/captacao.js']) {
+for (const f of [...fs.readdirSync(RAIZ).filter((x) => x.endsWith('.html')), ...IG.filter((g) => g.caminho.lastIndexOf('/') > 0).map((g) => arquivoDe(g.caminho)), 'assets/instagram.css', 'assets/instagram.js', 'styles.css', 'assets/artigo.css', 'assets/captacao.css', 'script.js', 'assets/captacao.js']) {
   const arq = path.join(RAIZ, f);
   if (!fs.existsSync(arq)) continue;
   const antes = fs.readFileSync(arq, 'utf8');
