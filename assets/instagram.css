@@ -50,8 +50,9 @@
 /* par de ações: criar conta (o maior controle da dobra) + entrar, lado a lado */
 .ig-acoes { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .5rem 1.25rem; }
 .ig-criar.botao { --altura: 3.5rem; min-height: 3.5rem; padding-inline: 1.9rem; font-size: 1.125rem; }
-.ig-entrar { display: inline-flex; align-items: center; min-height: 44px; padding-inline: .5rem; color: rgb(255 255 255 / .86); font-size: 1rem; }
-.ig-entrar strong { margin-left: .3rem; color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+/* o link é só a palavra "Entrar" (como o .heroi__entrar da home), com alvo de 44px: o portão hero-capta procura esse texto */
+.ig-entrar { display: inline-flex; align-items: center; min-height: 44px; padding-left: .5rem; color: rgb(255 255 255 / .86); font-size: 1rem; }
+.ig-entrar a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: .3rem .5rem; color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .ig-selos { display: flex; justify-content: center; align-items: center; gap: .75rem; }
 .ig-selo { display: inline-flex; align-items: center; min-height: 44px; border-radius: .6rem; transition: transform .18s var(--saida); }
 .ig-selo img { display: block; height: 2.75rem; width: auto; }
@@ -67,7 +68,8 @@
 /* ---------- seções ---------- */
 .ig-secao { padding-block: var(--sp-sec); }
 .ig-h2 { font-family: var(--f-titulo); font-weight: 650; font-size: clamp(1.875rem, 1.2rem + 3vw, 3rem); line-height: 1.06; letter-spacing: -.025em; text-wrap: balance; }
-.ig-secao .ig-h2 span, .ig-secao .ig-h2 em { color: var(--verde); }
+/* destaque do título nas seções claras: o --verde da marca um tom abaixo (matiz 118°), 5,7:1 sobre o --verde-claro; o --verde puro dava 4,26 no pixel */
+.ig-secao .ig-h2 span, .ig-secao .ig-h2 em { color: #036f01; }
 .ig-dor .ig-h2, .ig-prova .ig-h2, .ig-criacoes .ig-h2, .ig-perguntas .ig-h2, .ig-chamada .ig-h2 { text-align: center; margin-inline: auto; max-width: 20ch; }
 
 /* a dor em número: no celular, número ao lado do texto (linha); no computador, três colunas */

@@ -64,7 +64,7 @@ function pagina(pg) {
     <p class="ig-heroi__sub">${esc(pg.sub)}</p>
     <div class="ig-acoes">
       <a class="botao botao--cheio ig-criar" href="${UTM(pg.slug, 'heroi')}">Criar conta grátis</a>
-      <a class="ig-entrar" href="${UTM(pg.slug, 'heroi-entrar')}">Já tem conta? <strong>Entrar</strong></a>
+      <span class="ig-entrar">Já tem conta? <a href="${UTM(pg.slug, 'heroi-entrar')}">Entrar</a></span>
     </div>
     ${selos('heroi')}
   </div>
@@ -144,7 +144,7 @@ ${criacoes.map(([href, nome, linha, foto]) => `      <li class="revelar"><a clas
     <p class="revelar">${TESTE_DIAS} dias com tudo liberado, sem cartão. Depois, o plano Grátis continua seu.</p>
     <div class="ig-acoes revelar">
       <a class="botao botao--cheio ig-criar" href="${UTM(pg.slug, 'final')}">Criar conta grátis</a>
-      <a class="ig-entrar" href="${UTM(pg.slug, 'final-entrar')}">Já tem conta? <strong>Entrar</strong></a>
+      <span class="ig-entrar">Já tem conta? <a href="${UTM(pg.slug, 'final-entrar')}">Entrar</a></span>
     </div>
     ${selos('final')}
   </div>
