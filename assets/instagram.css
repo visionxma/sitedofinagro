@@ -50,12 +50,39 @@
 /* par de ações: criar conta (o maior controle da dobra) + entrar, lado a lado */
 .ig-acoes { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .5rem 1.25rem; }
 .ig-criar.botao { --altura: 3.5rem; min-height: 3.5rem; padding-inline: 1.9rem; font-size: 1.125rem; }
-/* o link é só a palavra "Entrar" (como o .heroi__entrar da home), com alvo de 44px: o portão hero-capta procura esse texto */
-.ig-entrar { display: inline-flex; align-items: center; min-height: 44px; padding-left: .5rem; color: rgb(255 255 255 / .86); font-size: 1rem; }
-.ig-entrar a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: .3rem .5rem; color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
-.ig-selos { display: flex; justify-content: center; align-items: center; gap: .75rem; }
-.ig-selo { display: inline-flex; align-items: center; min-height: 44px; border-radius: .6rem; transition: transform .18s var(--saida); }
-.ig-selo img { display: block; height: 2.75rem; width: auto; }
+/* "Já tem conta? Entrar": botão secundário de VIDRO (09/12/2026, correção do Victor: a palavra sublinhada parecia texto).
+   Contorno claro, ícone de entrada num disco verde e duas linhas como os selos ("Já tem conta?" em cima, "Entrar" forte);
+   alvo de 52px. Pesa menos que o "Criar conta grátis": sem cor cheia, letra menor, nenhum brilho próprio. */
+.ig-entrar {
+  position: relative; display: inline-grid; grid-template-columns: auto auto; grid-template-rows: auto auto; align-items: center; justify-content: start;
+  column-gap: .6rem; min-height: 3.25rem; padding: .35rem 1.15rem .35rem .4rem; border-radius: 999px; text-align: left;
+  color: #fff; background: rgb(255 255 255 / .08); border: 1.5px solid rgb(255 255 255 / .42);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .16), 0 10px 24px -16px rgb(0 0 0 / .7);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); -webkit-tap-highlight-color: transparent;
+  transition: transform .18s var(--saida), background-color .2s ease, border-color .2s ease;
+}
+.ig-entrar::before { content: attr(data-pre); grid-column: 2; grid-row: 1; align-self: end; font-size: .8125rem; font-weight: 500; line-height: 1.1; color: rgb(255 255 255 / .86); white-space: nowrap; }
+.ig-entrar__icone { grid-column: 1; grid-row: 1 / 3; box-sizing: content-box; width: 1.25rem; height: 1.25rem; padding: .55rem; border-radius: 50%; color: #fff; background: rgb(95 227 90 / .2); box-shadow: inset 0 0 0 1px rgb(95 227 90 / .45); }
+.ig-entrar__seta { transition: transform .2s var(--saida); }
+.ig-entrar__txt { grid-column: 2; grid-row: 2; align-self: start; font-family: var(--f-titulo); font-size: 1.0625rem; font-weight: 700; line-height: 1.15; letter-spacing: -.005em; white-space: nowrap; }
+
+/* selos das lojas: a MESMA caixa nos dois (altura, raio, fundo preto, contorno e brilho), o selo oficial dentro.
+   O contorno da caixa (::after, opaco) cobre a borda fina própria de cada arquivo, que não tinham a mesma cor nem raio;
+   o brilho verde passa por cima uma vez ao chegar e de novo no hover. */
+.ig-selos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .75rem; }
+.ig-selo {
+  --h: 3rem; position: relative; display: block; height: var(--h); border-radius: .625rem; overflow: clip; background: #000;
+  box-shadow: 0 0 0 1px rgb(95 227 90 / .18), 0 12px 28px -14px rgb(5 131 1 / .75);
+  transition: transform .2s var(--saida), box-shadow .25s ease;
+}
+.ig-selo picture { display: contents; }
+.ig-selo img { display: block; height: 100%; width: auto; }
+.ig-selo::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; box-shadow: inset 0 0 0 1.5px #8d9a8c; transition: box-shadow .25s ease; }
+.ig-selo::before {
+  content: ""; position: absolute; z-index: 1; inset: -10% auto -10% 0; width: 45%; pointer-events: none;
+  background: linear-gradient(100deg, transparent, rgb(140 240 135 / .42) 45%, rgb(255 255 255 / .55) 50%, rgb(140 240 135 / .42) 55%, transparent);
+  transform: translateX(-120%) skewX(-12deg); opacity: 0;
+}
 
 /* leque de três iPhones: o do meio à frente, os dos lados inclinados para o centro (olham para o leitor) */
 .ig-leque { position: relative; min-height: 0; margin-top: clamp(1.25rem, 3vh, 2.5rem); }
@@ -128,9 +155,13 @@
 .ig-chamada p { max-width: 34rem; color: rgb(255 255 255 / .84); font-size: var(--t-apoio); }
 
 /* ---------- toque e hover ---------- */
-.ig-criar:active, .ig-selo:active, .ig-cartao:active { transform: scale(.98); }
+.ig-criar:active, .ig-selo:active, .ig-entrar:active, .ig-cartao:active { transform: scale(.98); }
+.ig-entrar:active { background-color: rgb(255 255 255 / .16); }
 @media (hover: hover) and (pointer: fine) {
-  .ig-selo:hover { transform: translateY(-2px); }
+  .ig-selo:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px rgb(95 227 90 / .55), 0 0 26px -2px rgb(95 227 90 / .5), 0 16px 30px -14px rgb(5 131 1 / .9); }
+  .ig-selo:hover::after { box-shadow: inset 0 0 0 1.5px var(--verde-luz); }
+  .ig-entrar:hover { transform: translateY(-2px); background-color: rgb(255 255 255 / .14); border-color: var(--verde-luz); }
+  .ig-entrar:hover .ig-entrar__seta { transform: translateX(2px); }
   .ig-cartao:hover { transform: translateY(-4px); box-shadow: 0 30px 50px -28px rgb(0 0 0 / .55); }
   .ig-cartao:hover img { scale: 1.05; }
   .ig-link:hover svg { translate: .25rem 0; }
@@ -140,6 +171,14 @@
 /* ---------- entrada dos celulares da 1ª tela (sobem do pé) ---------- */
 @media (prefers-reduced-motion: no-preference) {
   .ig-leque .ig-iphone { animation: ig-sobe .9s var(--saida) both; }
+  /* o brilho verde atravessa os selos uma vez ao chegar (o da Play logo depois) e de novo a cada hover */
+  .ig-selo::before { animation: ig-reflexo 1.1s var(--saida) 1s both; }
+  .ig-selo--play::before { animation-delay: 1.18s; }
+  @keyframes ig-reflexo { 0% { opacity: 1; transform: translateX(-120%) skewX(-12deg); } 100% { opacity: 1; transform: translateX(260%) skewX(-12deg); } }
+  @media (hover: hover) and (pointer: fine) {
+    .ig-selo:hover::before { animation: ig-reflexo-2 .75s var(--saida) both; }
+    @keyframes ig-reflexo-2 { 0% { opacity: 1; transform: translateX(-120%) skewX(-12deg); } 100% { opacity: 1; transform: translateX(260%) skewX(-12deg); } }
+  }
   .ig-iphone--esq, .ig-iphone--dir { animation-delay: .12s; }
   @keyframes ig-sobe { from { opacity: 0; transform: translateY(3rem); } to { opacity: 1; transform: none; } }
   /* paralaxe: o leque sobe mais devagar que a página enquanto a 1ª tela sai (só onde o navegador sabe fazer) */
@@ -160,8 +199,16 @@
   .ig-kicker { font-size: .875rem; padding: .35rem .8rem; gap: .35rem; }
   .ig-kicker__estrelas { letter-spacing: 0; font-size: .75rem; }
   .ig-criar.botao { --altura: 3.25rem; min-height: 3.25rem; padding-inline: 1.5rem; font-size: 1.0625rem; }
-  .ig-acoes { gap: .25rem .75rem; }
-  .ig-selo img { height: 2.75rem; }
+  /* criar e entrar lado a lado (doutrina: par de CTAs), os dois com 52px; o criar fica com a sobra da linha */
+  .ig-acoes { flex-wrap: nowrap; gap: .5rem; width: 100%; max-width: 24rem; }
+  .ig-acoes .ig-criar.botao { flex: 1 1 auto; min-width: 0; padding-inline: 1rem; }
+  .ig-entrar { flex: none; padding-right: .9rem; column-gap: .45rem; }
+  .ig-entrar::before { font-size: .75rem; }
+  .ig-entrar__icone { width: 1.125rem; height: 1.125rem; padding: .5rem; }
+  .ig-entrar__txt { font-size: 1rem; }
+  /* selos lado a lado com a mesma altura */
+  .ig-selos { flex-wrap: nowrap; gap: .625rem; }
+  .ig-selo { --h: 2.75rem; border-radius: .5625rem; }
   .ig-numeros li { grid-template-columns: 5.5rem minmax(0, 1fr); padding: 1rem; gap: .85rem; }
   .ig-recurso { gap: .9rem; }
   .ig-recurso .ig-h2 { font-size: clamp(1.375rem, .9rem + 2.4vw, 1.75rem); }
@@ -169,6 +216,11 @@
   .ig-cartoes { gap: .45rem; }
   .ig-cartao { border-radius: 1.1rem; }
   .ig-cartao__texto { padding: 2rem .55rem .7rem; }
+}
+/* celular estreito (até 359px): o par de ações quebra em duas linhas e os selos baixam para 40px, ainda lado a lado */
+@media (max-width: 22.4375rem) {
+  .ig-acoes { flex-wrap: wrap; }
+  .ig-selo { --h: 2.5rem; }
 }
 /* tablet e computador */
 @media (min-width: 48rem) {

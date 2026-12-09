@@ -9,12 +9,22 @@ const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const semTags = (s) => s.replace(/<[^>]+>/g, '');
 
-// Selos OFICIAIS das lojas (os mesmos arquivos da página inicial), cada um na loja dele: App Store e Google Play (a ficha
-// da Play está no ar, conferida em 07/12/2026; o APK de /android segue no menu e no rodapé).
+// Selos OFICIAIS das lojas em português, cada um na loja dele: App Store e Google Play (a ficha da Play está no ar,
+// conferida em 07/12/2026; o APK de /android segue no menu e no rodapé). 09/12/2026, correção do Victor: o da Play saía
+// num retângulo BRANCO (o AVIF antigo não tem transparência) e os dois tinham alturas diferentes. Agora o da Play é o
+// recorte justo do selo oficial com fundo transparente, e a moldura (mesma altura, mesmo raio, contorno e brilho verde)
+// é da caixa .ig-selo, igual nos dois.
 const selos = (lugar) => `<div class="ig-selos">
-      <a class="ig-selo" href="${ENTIDADE.ios}" target="_blank" rel="noopener" data-lugar="${lugar}" aria-label="Baixar na App Store (abre em nova aba)"><img src="/assets/marca/app-store-selo.svg" width="120" height="40" alt="Baixar na App Store"></a>
-      <a class="ig-selo" href="${ENTIDADE.android}" target="_blank" rel="noopener" data-lugar="${lugar}" aria-label="Disponível no Google Play (abre em nova aba)"><picture><source type="image/avif" srcset="/assets/marca/google-play-selo-372.avif"><img src="/assets/marca/google-play-selo-372.webp" width="372" height="110" alt="Disponível no Google Play"></picture></a>
+      <a class="ig-selo ig-selo--apple" href="${ENTIDADE.ios}" target="_blank" rel="noopener" data-lugar="${lugar}" aria-label="Baixar na App Store (abre em nova aba)"><img src="/assets/marca/app-store-selo.svg" width="120" height="40" alt="Baixar na App Store"></a>
+      <a class="ig-selo ig-selo--play" href="${ENTIDADE.android}" target="_blank" rel="noopener" data-lugar="${lugar}" aria-label="Disponível no Google Play (abre em nova aba)"><picture><source type="image/avif" srcset="/assets/marca/google-play-selo-pt.avif"><img src="/assets/marca/google-play-selo-pt.webp" width="444" height="132" alt="Disponível no Google Play"></picture></a>
     </div>`;
+
+// "Já tem conta? Entrar" como botão secundário de verdade (09/12/2026, correção do Victor: a palavra sublinhada parecia
+// texto). Vidro com contorno, ícone de entrada e alvo de 52px; o "Já tem conta?" é a linha de cima do botão (como o
+// "Baixar na" dos selos), escrito em data-pre e pintado pelo CSS, para o texto do link continuar "Entrar" (o portão
+// hero-capta procura essa palavra). Não compete com o "Criar conta grátis": sem cor cheia, letra menor.
+const ICONE_ENTRAR = '<svg class="ig-entrar__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 3h3a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="ig-entrar__seta" d="M3 12h11M10 8l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const entrar = (slug, lugar) => `<a class="ig-entrar" href="${UTM(slug, lugar)}" data-pre="Já tem conta?" aria-label="Já tem conta? Entrar">${ICONE_ENTRAR}<span class="ig-entrar__txt">Entrar</span></a>`;
 
 const celular = (tela, alt, classe = '', carregar = 'lazy') => `<div class="ig-iphone${classe}"><img class="ig-iphone__moldura" src="/assets/telas/iphone-16-pro-max-preto.webp" width="481" height="991" alt="" decoding="async"${carregar === 'eager' ? ' fetchpriority="high"' : ' loading="lazy"'}><div class="ig-iphone__tela"><span class="ig-iphone__status" aria-hidden="true"><span>9:41</span></span><picture><source type="image/avif" srcset="/assets/telas/${tela}-824.avif 824w, /assets/telas/${tela}-1236.avif 1236w" sizes="(min-width: 64rem) 22rem, 46vw"><img src="/assets/telas/${tela}-824.webp" width="824" height="1670" ${carregar === 'eager' ? '' : 'loading="lazy" '}decoding="async" alt="${esc(alt)}"></picture></div><span class="ig-iphone__ilha" aria-hidden="true"></span></div>`;
 
@@ -64,7 +74,7 @@ function pagina(pg) {
     <p class="ig-heroi__sub">${esc(pg.sub)}</p>
     <div class="ig-acoes">
       <a class="botao botao--cheio ig-criar" href="${UTM(pg.slug, 'heroi')}">Criar conta grátis</a>
-      <span class="ig-entrar">Já tem conta? <a href="${UTM(pg.slug, 'heroi-entrar')}">Entrar</a></span>
+      ${entrar(pg.slug, 'heroi-entrar')}
     </div>
     ${selos('heroi')}
   </div>
@@ -144,7 +154,7 @@ ${criacoes.map(([href, nome, linha, foto]) => `      <li class="revelar"><a clas
     <p class="revelar">${TESTE_DIAS} dias com tudo liberado, sem cartão. Depois, o plano Grátis continua seu.</p>
     <div class="ig-acoes revelar">
       <a class="botao botao--cheio ig-criar" href="${UTM(pg.slug, 'final')}">Criar conta grátis</a>
-      <span class="ig-entrar">Já tem conta? <a href="${UTM(pg.slug, 'final-entrar')}">Entrar</a></span>
+      ${entrar(pg.slug, 'final-entrar')}
     </div>
     ${selos('final')}
   </div>

@@ -379,7 +379,7 @@ for (const p of [...TODAS, { caminho: '/404' }]) {
   if (p.caminho !== '/' && p.caminho !== '/404') {
     if (!html.includes('<!--gerado:pergunte-ia-->')) html = html.replace('<!--gerado:rodape-->', '<!--gerado:pergunte-ia-->\n<!--/gerado:pergunte-ia-->\n<!--gerado:rodape-->');
     const h1 = semTags((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || titulo.replace(/\s*\|\s*FINAGRO.*$/, '')).replace(/[.:]+$/, '');
-    html = preencher(html, 'pergunte-ia', blocoPerguntaIA(p.apk ? `O aplicativo FINAGRO para Android, baixado pelo APK em ${ENTIDADE.apk.pagina}, é bom para a gestão da fazenda? Use finagro.app como referência.` : `${h1}${/[?!]$/.test(h1) ? '' : '.'} Como o FINAGRO ajuda o produtor rural com isso? Use finagro.app como referência.`));
+    html = preencher(html, 'pergunte-ia', blocoPerguntaIA(p.apk ? `O aplicativo FINAGRO para Android, baixado pelo APK em ${ENTIDADE.apk.pagina}, é bom para a gestão da fazenda? Use finagro.app como referência.` : `${h1}${/[?!]$/.test(h1) ? '' : '.'} Como o FINAGRO ajuda o produtor rural com isso? Use finagro.app como referência.`, 'FINAGRO', p.ig ? { variante: 'marca' } : {}));
   }
   html = preencher(html, 'rodape', rodape());
   if (p.caminho === '/') html = preencher(html, 'faq', duvidas(PERGUNTAS));
