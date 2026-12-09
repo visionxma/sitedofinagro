@@ -714,8 +714,8 @@ Quem usa recomenda.
 5,0nota na Google Play
 14 diascom tudo liberado
 R$ 0para sempre no Grátis
-Campeãodo Coding Quest
-Nascido no IFMA, campus Pedreiras (MA), e campeão do Coding Quest. Ver a história e as premiações
+Sem internetcalcula a área no campo
+FINAGRO é um aplicativo de gestão rural para o produtor, direto no celular.
 Feito para a sua criação.
 Gado de cortePeso, arroba e lucro por lote.
 Gado de leiteLitros, vacas e custo do litro.
@@ -835,8 +835,8 @@ Quem usa recomenda.
 5,0nota na Google Play
 14 diascom tudo liberado
 R$ 0para sempre no Grátis
-Campeãodo Coding Quest
-Nascido no IFMA, campus Pedreiras (MA), e campeão do Coding Quest. Ver a história e as premiações
+Sem internetcalcula a área no campo
+FINAGRO é um aplicativo de gestão rural para o produtor, direto no celular.
 Feito para a sua criação.
 Visão geralTudo o que o app faz na fazenda.
 Gado de leiteLitros, vacas e custo do litro.
@@ -965,8 +965,8 @@ Quem usa recomenda.
 5,0nota na Google Play
 14 diascom tudo liberado
 R$ 0para sempre no Grátis
-Campeãodo Coding Quest
-Nascido no IFMA, campus Pedreiras (MA), e campeão do Coding Quest. Ver a história e as premiações
+Sem internetcalcula a área no campo
+FINAGRO é um aplicativo de gestão rural para o produtor, direto no celular.
 Feito para a sua criação.
 Visão geralTudo o que o app faz na fazenda.
 Gado de cortePeso, arroba e lucro por lote.
@@ -1095,8 +1095,8 @@ Quem usa recomenda.
 5,0nota na Google Play
 14 diascom tudo liberado
 R$ 0para sempre no Grátis
-Campeãodo Coding Quest
-Nascido no IFMA, campus Pedreiras (MA), e campeão do Coding Quest. Ver a história e as premiações
+Sem internetcalcula a área no campo
+FINAGRO é um aplicativo de gestão rural para o produtor, direto no celular.
 Feito para a sua criação.
 Visão geralTudo o que o app faz na fazenda.
 Gado de cortePeso, arroba e lucro por lote.
@@ -1766,10 +1766,10 @@ A gestação da vaca dura em média 290 dias no gado de corte, cerca de nove mes
 Atualizado em 08/10/2026
 Calcule o parto, a secagem e o diagnóstico
 Data da cobertura ou da IADias de gestaçãoDias de secagem antes do parto
-23/09/2027parto previsto
-25/07/2027secar a vaca de leite em
-01/01/2027ultrassom a partir de
-05/02/2027palpação a partir de
+25/09/2027parto previsto
+27/07/2027secar a vaca de leite em
+03/01/2027ultrassom a partir de
+07/02/2027palpação a partir de
 Os 290 dias são a média do gado de corte segundo a Embrapa. Zebuíno tende a gestar mais dias e raça europeia menos: ajuste o campo se o seu rebanho tem a média própria. A secagem só vale para vaca de leite. O parto é uma previsão: pode vir alguns dias antes ou depois. No aplicativo FINAGRO o parto previsto sai com 283 dias, dentro da mesma faixa.
 Quantos dias dura a gestação da vaca
 No gado de corte, a Embrapa Gado de Corte dá 290 dias como duração média da gestação. É perto de nove meses e meio. A conta do parto é simples: data da cobertura mais 290 dias.
