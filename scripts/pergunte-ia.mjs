@@ -8,9 +8,37 @@ const IAS = [
   ['google', 'Google IA', 'https://www.google.com/search?udm=50&amp;q=', '--c:66,133,244;--d:-1.4s'],
   ['perplexity', 'Perplexity', 'https://www.perplexity.ai/search?q=', '--c:32,184,205;--d:-2.8s;--l:#20b8cd'],
 ];
+// Variante "marca" (09/12/2026, só nas páginas /instagram, a pedido do Victor: "três caixas verde-escuras enormes e
+// iguais"): cada botão com a identidade da IA — ChatGPT preto e branco, Google branco com o G de quatro cores e a faixa
+// das quatro cores, Perplexity turquesa —, o ícone oficial maior (32px; o portão aceita até ~40), uma linha que diz o que
+// acontece e altura compacta; lado a lado também no celular. Sem a borda que gira. As outras páginas seguem no molde acima.
+export const PIA_CSS_MARCA = ".pia{position:relative;box-sizing:border-box;width:100%;max-width:980px;margin:clamp(28px,4vw,44px) auto 0;padding-top:clamp(24px,3.4vw,36px);display:grid;gap:14px;justify-items:center;text-align:center;font-family:var(--pia-fonte,inherit)}\n.pia::before{content:\"\";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(var(--pia-linha),.75) 50%,transparent);pointer-events:none}\n.pia *,.pia *::before,.pia *::after{box-sizing:border-box}\n.pia-t{margin:0;color:var(--pia-apoio);font-size:clamp(17px,1.1vw + 12px,20px);line-height:1.3;font-weight:600;letter-spacing:-.01em;text-wrap:balance}\n.pia-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,16px);width:100%}\n.pia-l li{margin:0;padding:0;min-width:0}\n.pia-l li::before,.pia-l li::marker{content:none}\n.pia-b{position:relative;display:block;height:100%;border-radius:16px;overflow:clip;background:var(--f);color:var(--t);border:1px solid var(--b,transparent);box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 14px 28px -18px rgba(var(--c),.75);text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .25s ease}\n.pia-b::before{content:\"\";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 0% 0%,var(--luz,rgba(255,255,255,.1)),transparent 60%)}\n.pia-b[data-ia=google]::after{content:\"\";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,#4285f4 0 25%,#ea4335 25% 50%,#fbbc05 50% 75%,#34a853 75%)}\n.pia-in{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;min-height:72px;padding:12px 16px 12px 18px;text-align:left}\n.pia-logo{flex:none;width:32px;height:32px;fill:currentColor;color:var(--l,currentColor)}\n.pia-txt{display:grid;gap:3px;min-width:0}\n.pia-nome{font-size:18px;font-weight:700;line-height:1.1;letter-spacing:-.01em}\n.pia-diz{font-size:14px;font-weight:500;line-height:1.25;color:var(--d)}\n.pia-diz--curto{display:none}\n.pia-sai{flex:none;width:18px;height:18px;opacity:.75;transition:transform .2s cubic-bezier(.22,1,.36,1),opacity .2s}\n.pia-b:active{transform:scale(.98)}\n.pia-b:focus-visible{outline:3px solid rgb(var(--c));outline-offset:3px}\n@media (hover:hover) and (pointer:fine){.pia-b:hover{transform:translateY(-3px);box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 22px 36px -18px rgba(var(--c),.95)}.pia-b:hover .pia-sai{opacity:1;transform:translate(2px,-2px)}}\n@media (max-width:599px){.pia-in{grid-template-columns:minmax(0,1fr);justify-items:center;gap:4px;min-height:0;padding:10px 6px 11px;text-align:center}.pia-logo{width:26px;height:26px}.pia-nome{font-size:15px}.pia-diz{font-size:12.5px}.pia-diz--longo{display:none}.pia-diz--curto{display:block}.pia-sai{position:absolute;top:8px;right:8px;width:13px;height:13px}}\n@media (prefers-reduced-motion:reduce){.pia-b{transition:none}}";
+// identidade de cada IA: fundo, texto, linha de apoio, contorno, cor do logo e a luz do canto
+const MARCA = {
+  chatgpt: '--c:16,163,127;--f:#0d0d0d;--t:#ffffff;--d:rgba(255,255,255,.8);--l:#ffffff;--luz:rgba(255,255,255,.13)',
+  google: '--c:66,133,244;--f:#ffffff;--t:#1f1f1f;--d:#474747;--b:#dadce0;--luz:rgba(66,133,244,.1)',
+  perplexity: '--c:32,184,205;--f:#16656f;--t:#ffffff;--d:#ffffff;--l:#ffffff;--luz:rgba(32,184,205,.32)',
+};
+const NOME_LONGO = { chatgpt: 'o ChatGPT', google: 'o modo IA do Google', perplexity: 'o Perplexity' };
+
 // pergunta: texto puro (sem HTML). Devolve a seção pronta, que o gerador põe antes do rodapé.
-export function blocoPerguntaIA(pergunta, produto = 'FINAGRO') {
+// opcoes.variante = 'marca': a variante com a identidade de cada IA (só /instagram, por enquanto).
+export function blocoPerguntaIA(pergunta, produto = 'FINAGRO', opcoes = {}) {
   const q = encodeURIComponent(pergunta);
+  if (opcoes.variante === 'marca') {
+    const lis = IAS.map(([id, nome, base]) => `    <li><a class="pia-b" href="${base}${q}" target="_blank" rel="noopener nofollow" data-ia="${id}" aria-label="Perguntar ao ${nome} sobre o ${produto}: abre ${NOME_LONGO[id]} em nova aba com a pergunta pronta" style="${MARCA[id]}"><span class="pia-in">${LOGOS[id]}<span class="pia-txt"><span class="pia-nome">${nome}</span><span class="pia-diz pia-diz--longo">Abre com a pergunta pronta</span><span class="pia-diz pia-diz--curto">Pergunta pronta</span></span>${SAI}</span></a></li>`).join('\n');
+    return `<section class="pia-secao" aria-label="Pergunte a uma IA"><div class="casca">
+<!--pergunte-ia:inicio-->
+<style>${PIA_CSS_MARCA}.pia-secao{padding-block:clamp(8px,2vw,20px) clamp(32px,5vw,56px)}.pia-secao .casca{padding-inline:clamp(16px,4vw,32px)}</style>
+<div class="pia pia--marca" data-produto="finagro" data-alinha="center" style="--pia-fonte:&quot;Afacad Flux&quot;, ui-sans-serif, system-ui, sans-serif;--pia-apoio:#2c3d29;--pia-linha:20,90,20">
+  <p class="pia-t">Quer uma segunda opinião? Pergunte a uma IA.</p>
+  <ul class="pia-l">
+${lis}
+  </ul>
+</div>
+<!--pergunte-ia:fim-->
+</div></section>`;
+  }
   const lis = IAS.map(([id, nome, base, vars]) => `    <li><a class="pia-b" href="${base}${q}" target="_blank" rel="noopener nofollow" data-ia="${id}" aria-label="Perguntar ao ${nome} sobre o ${produto} (abre em nova aba)" style="${vars}"><span class="pia-in">${LOGOS[id]}<span class="pia-nome">${nome}</span>${SAI}</span></a></li>`).join('\n');
   return `<section class="pia-secao" aria-label="Pergunte a uma IA"><div class="casca">
 <!--pergunte-ia:inicio-->
