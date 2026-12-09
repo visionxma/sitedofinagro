@@ -110,7 +110,7 @@ ${pg.recursos.map(([tela, rotulo, titulo, texto], k) => `    <article class="ig-
   </div>
 </section>
 
-<!-- PROVA: nota real da loja, depoimento real e o prêmio real -->
+<!-- PROVA: nota real da loja e depoimento real -->
 <section class="ig-secao ig-prova" id="avaliacoes" aria-labelledby="prova-titulo">
   <div class="ig-casca">
     <h2 class="ig-h2 revelar" id="prova-titulo">Quem usa <span>recomenda.</span></h2>
@@ -118,13 +118,13 @@ ${pg.recursos.map(([tela, rotulo, titulo, texto], k) => `    <article class="ig-
       <li class="revelar"><strong>5,0</strong><span>nota na Google Play</span></li>
       <li class="revelar"><strong>${TESTE_DIAS} dias</strong><span>com tudo liberado</span></li>
       <li class="revelar"><strong>R$ 0</strong><span>para sempre no Grátis</span></li>
-      <li class="revelar"><strong>Campeão</strong><span>do Coding Quest</span></li>
+      <li class="revelar"><strong>Sem internet</strong><span>calcula a área no campo</span></li>
     </ul>
     <figure class="ig-depoimento revelar">
       <blockquote cite="https://play.google.com/store/apps/details?id=com.raykkony.fblogin&amp;showAllReviews=true"><p>“Calcula a área sem Internet perfeitamente bem e de maneira interessante.”</p></blockquote>
       <figcaption><strong>Arthur Azevedo</strong> · avaliação de 5 estrelas na Google Play, 10/03/2026</figcaption>
     </figure>
-    <p class="ig-origem revelar">Nascido no IFMA, campus Pedreiras (MA), e campeão do Coding Quest. <a href="https://projeto.finagro.app/premia%C3%A7%C3%B5es">Ver a história e as premiações</a></p>
+    <p class="ig-origem revelar">FINAGRO é um aplicativo de gestão rural para o produtor, direto no celular.</p>
   </div>
 </section>
 
