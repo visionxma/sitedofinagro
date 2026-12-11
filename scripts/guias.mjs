@@ -57,7 +57,7 @@ export function rico(s) {
 const id = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const seta = '<svg aria-hidden="true" width="18" height="18"><use href="#i-seta"/></svg>';
 
-function celular(tela) {
+export function celular(tela) {
   return `<div class="celular celular--artigo"><span class="celular__botao celular__botao--volume" aria-hidden="true"></span><span class="celular__botao celular__botao--liga" aria-hidden="true"></span><div class="celular__corpo"><div class="celular__tela"><div class="celular__status" aria-hidden="true"><span class="celular__hora"></span><span class="celular__icones"><svg class="i-wifi" viewBox="0 0 16 12"><path fill="currentColor" d="M8 2.4c2.1 0 4 .8 5.5 2.1l1.1-1.2A9.6 9.6 0 0 0 8 .7 9.6 9.6 0 0 0 1.4 3.3l1.1 1.2A8 8 0 0 1 8 2.4Zm0 3.4c1.2 0 2.3.5 3.1 1.2l1.1-1.2A6.2 6.2 0 0 0 8 4.1 6.2 6.2 0 0 0 3.8 5.8l1.1 1.2A4.5 4.5 0 0 1 8 5.8Zm0 3.3c-.6 0-1.2.3-1.6.7L8 11.6l1.6-1.8c-.4-.4-1-.7-1.6-.7Z"/></svg><svg class="i-rede" viewBox="0 0 16 12"><path fill="currentColor" d="M15 .5v11H.9L15 .5Z"/></svg><svg class="i-bateria" viewBox="0 0 24 12"><rect x=".6" y=".6" width="20" height="10.8" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.4" y="2.4" width="14.2" height="7.2" rx="1.4" fill="currentColor"/><path d="M22.2 4v4c.7-.2 1.2-1 1.2-2s-.5-1.8-1.2-2Z" fill="currentColor"/></svg></span></div><div class="celular__app"><picture><source type="image/avif" srcset="/assets/telas/${tela}-824.avif 824w, /assets/telas/${tela}-1236.avif 1236w" sizes="16rem"><img src="/assets/telas/${tela}-824.webp" width="824" height="1670" alt="${esc(TELAS[tela])}" loading="lazy" decoding="async"></picture></div><div class="celular__gestos" aria-hidden="true"></div></div><span class="celular__camera" aria-hidden="true"></span></div></div>`;
 }
 
@@ -95,6 +95,11 @@ function saidasCalc(c) {
   const fmt = (v, s) => (!Number.isFinite(v) ? '–' : s.formato === 'data' ? new Date(v * 864e5).toLocaleDateString('pt-BR', { timeZone: 'UTC' })
     : (s.prefixo || '') + v.toLocaleString('pt-BR', { minimumFractionDigits: s.casas ?? 2, maximumFractionDigits: s.casas ?? 2 }));
   return c.saidas.map((s) => ({ ...s, inicial: fmt(r0[s.id], s), atributos: `data-saida="${s.id}" data-casas="${s.casas ?? 2}" data-prefixo="${esc(s.prefixo || '')}"${s.formato === 'data' ? ' data-formato="data"' : ''}` }));
+}
+// Calculadora de arroba para outras famílias de página (ex.: /gado/<uf>/<cidade>), com o mesmo molde do guia.
+export async function calculadoraArroba(titulo) {
+  const g = (await import('../conteudo/guias/calculadora-de-arroba.mjs')).default;
+  return calculadora({ ...g.calc, titulo }, g.slug);
 }
 function calculadora(c, slug) {
   const p = `c-${slug.slice(0, 18)}`;

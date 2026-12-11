@@ -1,0 +1,396 @@
+{
+ "data": "2026-12-11",
+ "candidatas": 200,
+ "aprovadas": 126,
+ "reprovadas": 74,
+ "regra": {
+  "minPalavras": 400,
+  "maxSemelhanca": 0.3,
+  "shingle": 5,
+  "medida": "Jaccard entre os conjuntos de shingles do texto próprio"
+ },
+ "palavras": {
+  "min": 400,
+  "mediana": 424,
+  "max": 485
+ },
+ "semelhancaMaxima": {
+  "valor": 0.3216,
+  "entre": [
+   "Rondonópolis (MT)",
+   "Ribeirão Cascalheira (MT)"
+  ]
+ },
+ "listaReprovadas": [
+  {
+   "caminho": "/gado/mt/caceres",
+   "cidade": "Cáceres (MT)",
+   "motivo": "396 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/pa/maraba",
+   "cidade": "Marabá (PA)",
+   "motivo": "394 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/pa/altamira",
+   "cidade": "Altamira (PA)",
+   "motivo": "397 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/pa/pacaja",
+   "cidade": "Pacajá (PA)",
+   "motivo": "394 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/mt/juina",
+   "cidade": "Juína (MT)",
+   "motivo": "398 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/am/labrea",
+   "cidade": "Lábrea (AM)",
+   "motivo": "393 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ac/rio-branco",
+   "cidade": "Rio Branco (AC)",
+   "motivo": "397 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ro/jaru",
+   "cidade": "Jaru (RO)",
+   "motivo": "395 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ro/ariquemes",
+   "cidade": "Ariquemes (RO)",
+   "motivo": "388 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/mt/pocone",
+   "cidade": "Poconé (MT)",
+   "motivo": "399 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/pa/xinguara",
+   "cidade": "Xinguara (PA)",
+   "motivo": "392 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/to/araguacu",
+   "cidade": "Araguaçu (TO)",
+   "motivo": "393 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ro/cacoal",
+   "cidade": "Cacoal (RO)",
+   "motivo": "393 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/pa/picarra",
+   "cidade": "Piçarra (PA)",
+   "motivo": "396 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/go/caiaponia",
+   "cidade": "Caiapônia (GO)",
+   "motivo": "394 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ma/acailandia",
+   "cidade": "Açailândia (MA)",
+   "motivo": "395 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/pa/tucuma",
+   "cidade": "Tucumã (PA)",
+   "motivo": "397 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ac/bujari",
+   "cidade": "Bujari (AC)",
+   "motivo": "397 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/go/aruana",
+   "cidade": "Aruanã (GO)",
+   "motivo": "392 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/pa/paragominas",
+   "cidade": "Paragominas (PA)",
+   "motivo": "396 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ac/brasileia",
+   "cidade": "Brasiléia (AC)",
+   "motivo": "391 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/go/mineiros",
+   "cidade": "Mineiros (GO)",
+   "motivo": "386 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/go/crixas",
+   "cidade": "Crixás (GO)",
+   "motivo": "392 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ac/xapuri",
+   "cidade": "Xapuri (AC)",
+   "motivo": "396 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ro/cacaulandia",
+   "cidade": "Cacaulândia (RO)",
+   "motivo": "399 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ro/corumbiara",
+   "cidade": "Corumbiara (RO)",
+   "motivo": "398 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/go/goias",
+   "cidade": "Goiás (GO)",
+   "motivo": "391 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/to/araguaina",
+   "cidade": "Araguaína (TO)",
+   "motivo": "395 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/am/apui",
+   "cidade": "Apuí (AM)",
+   "motivo": "397 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/pa/redencao",
+   "cidade": "Redenção (PA)",
+   "motivo": "396 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ac/feijo",
+   "cidade": "Feijó (AC)",
+   "motivo": "394 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/pa/uruara",
+   "cidade": "Uruará (PA)",
+   "motivo": "395 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/go/niquelandia",
+   "cidade": "Niquelândia (GO)",
+   "motivo": "393 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/pa/alenquer",
+   "cidade": "Alenquer (PA)",
+   "motivo": "395 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ac/tarauaca",
+   "cidade": "Tarauacá (AC)",
+   "motivo": "395 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/pa/curionopolis",
+   "cidade": "Curionópolis (PA)",
+   "motivo": "393 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ro/theobroma",
+   "cidade": "Theobroma (RO)",
+   "motivo": "391 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/to/peixe",
+   "cidade": "Peixe (TO)",
+   "motivo": "388 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/pa/bannach",
+   "cidade": "Bannach (PA)",
+   "motivo": "392 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ro/cujubim",
+   "cidade": "Cujubim (RO)",
+   "motivo": "396 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/to/parana",
+   "cidade": "Paranã (TO)",
+   "motivo": "392 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/to/arraias",
+   "cidade": "Arraias (TO)",
+   "motivo": "391 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/go/itapirapua",
+   "cidade": "Itapirapuã (GO)",
+   "motivo": "394 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ro/seringueiras",
+   "cidade": "Seringueiras (RO)",
+   "motivo": "394 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/go/itaruma",
+   "cidade": "Itarumã (GO)",
+   "motivo": "393 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ac/acrelandia",
+   "cidade": "Acrelândia (AC)",
+   "motivo": "397 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/go/formosa",
+   "cidade": "Formosa (GO)",
+   "motivo": "393 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/go/jatai",
+   "cidade": "Jataí (GO)",
+   "motivo": "397 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/ma/grajau",
+   "cidade": "Grajaú (MA)",
+   "motivo": "394 palavras próprias (mínimo 400)"
+  },
+  {
+   "caminho": "/gado/mt/colniza",
+   "cidade": "Colniza (MT)",
+   "motivo": "semelhança 30,4% com Araputanga (MT)"
+  },
+  {
+   "caminho": "/gado/ms/camapua",
+   "cidade": "Camapuã (MS)",
+   "motivo": "semelhança 31,0% com Água Clara (MS)"
+  },
+  {
+   "caminho": "/gado/ms/coxim",
+   "cidade": "Coxim (MS)",
+   "motivo": "semelhança 31,5% com Miranda (MS)"
+  },
+  {
+   "caminho": "/gado/mt/brasnorte",
+   "cidade": "Brasnorte (MT)",
+   "motivo": "semelhança 30,1% com Jauru (MT)"
+  },
+  {
+   "caminho": "/gado/ms/agua-clara",
+   "cidade": "Água Clara (MS)",
+   "motivo": "semelhança 31,0% com Camapuã (MS)"
+  },
+  {
+   "caminho": "/gado/ro/monte-negro",
+   "cidade": "Monte Negro (RO)",
+   "motivo": "semelhança 30,6% com Pimenta Bueno (RO)"
+  },
+  {
+   "caminho": "/gado/mt/nova-monte-verde",
+   "cidade": "Nova Monte Verde (MT)",
+   "motivo": "semelhança 31,9% com Rondonópolis (MT)"
+  },
+  {
+   "caminho": "/gado/ro/pimenta-bueno",
+   "cidade": "Pimenta Bueno (RO)",
+   "motivo": "semelhança 30,6% com Monte Negro (RO)"
+  },
+  {
+   "caminho": "/gado/mt/rondonopolis",
+   "cidade": "Rondonópolis (MT)",
+   "motivo": "semelhança 32,2% com Ribeirão Cascalheira (MT)"
+  },
+  {
+   "caminho": "/gado/ms/nioaque",
+   "cidade": "Nioaque (MS)",
+   "motivo": "semelhança 32,1% com Miranda (MS)"
+  },
+  {
+   "caminho": "/gado/ms/bela-vista",
+   "cidade": "Bela Vista (MS)",
+   "motivo": "semelhança 31,7% com Bonito (MS)"
+  },
+  {
+   "caminho": "/gado/ms/miranda",
+   "cidade": "Miranda (MS)",
+   "motivo": "semelhança 32,1% com Nioaque (MS)"
+  },
+  {
+   "caminho": "/gado/mt/apiacas",
+   "cidade": "Apiacás (MT)",
+   "motivo": "semelhança 30,1% com Colniza (MT)"
+  },
+  {
+   "caminho": "/gado/rs/dom-pedrito",
+   "cidade": "Dom Pedrito (RS)",
+   "motivo": "semelhança 31,0% com São Gabriel (RS)"
+  },
+  {
+   "caminho": "/gado/ms/bonito",
+   "cidade": "Bonito (MS)",
+   "motivo": "semelhança 31,7% com Bela Vista (MS)"
+  },
+  {
+   "caminho": "/gado/mt/ribeirao-cascalheira",
+   "cidade": "Ribeirão Cascalheira (MT)",
+   "motivo": "semelhança 32,2% com Rondonópolis (MT)"
+  },
+  {
+   "caminho": "/gado/ms/alcinopolis",
+   "cidade": "Alcinópolis (MS)",
+   "motivo": "semelhança 30,5% com Miranda (MS)"
+  },
+  {
+   "caminho": "/gado/ms/paraiso-das-aguas",
+   "cidade": "Paraíso das Águas (MS)",
+   "motivo": "semelhança 30,4% com Figueirão (MS)"
+  },
+  {
+   "caminho": "/gado/ms/figueirao",
+   "cidade": "Figueirão (MS)",
+   "motivo": "semelhança 30,4% com Paraíso das Águas (MS)"
+  },
+  {
+   "caminho": "/gado/ms/caracol",
+   "cidade": "Caracol (MS)",
+   "motivo": "semelhança 31,5% com Bonito (MS)"
+  },
+  {
+   "caminho": "/gado/mt/araputanga",
+   "cidade": "Araputanga (MT)",
+   "motivo": "semelhança 30,4% com Colniza (MT)"
+  },
+  {
+   "caminho": "/gado/rs/sao-gabriel",
+   "cidade": "São Gabriel (RS)",
+   "motivo": "semelhança 31,0% com Dom Pedrito (RS)"
+  },
+  {
+   "caminho": "/gado/mt/jauru",
+   "cidade": "Jauru (MT)",
+   "motivo": "semelhança 30,1% com Brasnorte (MT)"
+  },
+  {
+   "caminho": "/gado/ms/terenos",
+   "cidade": "Terenos (MS)",
+   "motivo": "semelhança 30,8% com Anastácio (MS)"
+  },
+  {
+   "caminho": "/gado/ms/anastacio",
+   "cidade": "Anastácio (MS)",
+   "motivo": "semelhança 30,8% com Terenos (MS)"
+  }
+ ]
+}

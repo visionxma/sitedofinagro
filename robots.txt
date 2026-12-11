@@ -51,4 +51,6 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
+Sitemap: https://finagro.app/sitemap-index.xml
 Sitemap: https://finagro.app/sitemap.xml
+Sitemap: https://finagro.app/sitemap-gado.xml
