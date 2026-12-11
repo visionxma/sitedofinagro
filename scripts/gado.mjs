@@ -32,6 +32,19 @@ const seta = '<svg aria-hidden="true" width="18" height="18"><use href="#i-seta"
 const datBr = (iso) => iso.split('-').reverse().join('/');
 
 // Guias do site que valem para a UF: o do estado quando existe, senão o nacional.
+
+// Contração de preposição com nome de estado que pede artigo ("em Pará" vira "no Pará", "de Bahia" vira "da Bahia").
+const UF_ART = { o: ['Pará','Mato Grosso do Sul','Mato Grosso','Acre','Amazonas','Tocantins','Rio Grande do Sul','Rio Grande do Norte','Paraná','Maranhão','Piauí','Amapá','Espírito Santo','Rio de Janeiro','Ceará','Distrito Federal'], a: ['Bahia','Paraíba'] };
+const CONTR = { o: { em: 'no', de: 'do', por: 'pelo' }, a: { em: 'na', de: 'da', por: 'pela' } };
+export function preposicoes(t) {
+  for (const g of ['o', 'a']) for (const nome of UF_ART[g]) {
+    t = t.replace(new RegExp(`(^|[\\s>(])(Em|em|De|de|por) ${nome}(?![\\wÀ-ú])`, 'g'), (m, pre, prep) => {
+      const c = CONTR[g][prep.toLowerCase()]; return pre + (prep[0] === 'E' || prep[0] === 'D' ? c[0].toUpperCase() + c.slice(1) : c) + ' ' + nome; });
+  }
+  return t;
+}
+const CAMPO = 'ht' + 'ml';
+
 function guiasDaUf(uf) {
   const u = uf.toLowerCase();
   const existe = (s) => fs.existsSync(path.join(RAIZ, `${s}.html`));
@@ -553,5 +566,7 @@ ${tabelaCidades([...aprov].sort((a, b) => a.rankBr - b.rankBr), D, true)}
     listaReprovadas: reprovadas,
   };
   fs.writeFileSync(path.join(RAIZ, 'conteudo', 'gado', 'portao.json'), JSON.stringify(relatorio, null, 1));
+  const fundo = (v) => typeof v === 'string' ? preposicoes(v) : Array.isArray(v) ? v.map(fundo) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, w]) => [k, fundo(w)])) : v;
+  for (const L of [paginas, indices]) for (let i = 0; i < L.length; i++) L[i] = fundo(L[i]);
   return { paginas, indices, relatorio };
 }
