@@ -9,7 +9,7 @@ import { SITE, ATUALIZADO, ENTIDADE, PLANOS, LIMITES, EMPRESARIAL, COMPLEMENTOS,
 import { montarGuias, GRUPOS, TIPOS } from './guias.mjs';
 import { blocoPerguntaIA } from './pergunte-ia.mjs';
 import { PAGINAS_IG } from '../conteudo/instagram.mjs';
-import { montarGado } from './gado.mjs';
+import { montarGado, preposicoes } from './gado.mjs';
 
 const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const INDEXNOW = 'f3b9c2a71d5e4c08a6b14e9d27c35f80';
@@ -398,6 +398,7 @@ for (const p of [...TODAS, ...GADO, { caminho: '/404' }]) {
   if (p.ig) html = preencher(html, 'faq', duvidas(p.ig.faq));
   if (p.caminho !== '/404') html = preencher(html, 'jsonld', jsonld(p, html, titulo, descricao));
   if (p.caminho !== '/404' && (titulo.length > 62 || descricao.length < 110 || descricao.length > 162)) longos.push(`${p.caminho}: título ${titulo.length}, descrição ${descricao.length}`);
+  if (p.gado) html = preposicoes(html);
   fs.writeFileSync(arq, html);
   if (p.caminho !== '/404' && !p.gado) {
     const corpo = (html.match(/<main[\s\S]*?<\/main>/) || [''])[0]
