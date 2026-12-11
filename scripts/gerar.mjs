@@ -9,6 +9,7 @@ import { SITE, ATUALIZADO, ENTIDADE, PLANOS, LIMITES, EMPRESARIAL, COMPLEMENTOS,
 import { montarGuias, GRUPOS, TIPOS } from './guias.mjs';
 import { blocoPerguntaIA } from './pergunte-ia.mjs';
 import { PAGINAS_IG } from '../conteudo/instagram.mjs';
+import { montarGado } from './gado.mjs';
 
 const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const INDEXNOW = 'f3b9c2a71d5e4c08a6b14e9d27c35f80';
@@ -26,6 +27,12 @@ const { indice: HUB, guias: GUIAS, todos: TODOS_GUIAS } = await montarGuias({ SI
 // blocos gerados (cabeça, topo, perguntas, IA, rodapé e JSON-LD) saem daqui, como em toda página de captação.
 const IG = PAGINAS_IG.map((g) => ({ caminho: g.caminho, titulo: g.titulo, resumo: g.resumo, curto: g.curto, heroi: true, captacao: true, ig: g }));
 const TODAS = [...PAGINAS, ...IG, HUB, ...GUIAS];
+// Pecuária no município (/gado, /gado/<uf>, /gado/<uf>/<cidade>): o HTML sai do scripts/gado.mjs, que só escreve a página
+// que passou no portão (dado completo, 400+ palavras próprias, semelhança até 30% com as irmãs). Ficam fora do sitemap.xml
+// e do llms-full.txt (têm o sitemap-gado.xml e uma seção no llms.txt) para não afogar o resto do site.
+const { paginas: GADO_CIDADES, indices: GADO_INDICES, relatorio: GADO_PORTAO } = await montarGado({ SITE });
+const GADO = [...GADO_INDICES, ...GADO_CIDADES];
+if (GADO_PORTAO) console.log(`gado: ${GADO_PORTAO.aprovadas} páginas de cidade aprovadas no portão, ${GADO_PORTAO.reprovadas} reprovadas; ${GADO_INDICES.length} índices`);
 // O que vai na coluna "Guias" do rodapé: as páginas de quem está escolhendo um aplicativo e as mais procuradas.
 const RODAPE_GUIAS = ['aplicativo-para-controle-de-gado', 'software-de-gestao-rural', 'planilha-de-controle-de-gado', 'calculadora-de-arroba', 'como-emitir-gta', 'controle-de-rebanho', 'fluxo-de-caixa-rural', 'caderno-de-campo']
   .map((s) => TODOS_GUIAS.get(s)).filter(Boolean).slice(0, 6);
@@ -104,6 +111,7 @@ const rodape = () => `<footer class="rodape">
       <div><h2>Guias</h2><ul>
         ${RODAPE_GUIAS.map((g) => `<li><a href="/${g.slug}">${esc(g.curto)}</a></li>`).join('')}
         <li><a href="/guias">Todos os guias e calculadoras</a></li>
+        <li><a href="/gado">Rebanho bovino por município</a></li>
       </ul></div>
       <div class="rodape__contato"><h2>Contato</h2><ul>
         <li><a href="${ZAP}" rel="noopener">WhatsApp ${ENTIDADE.whatsapp.exibicao}</a></li>
@@ -322,6 +330,8 @@ function jsonld(p, html, titulo, descricao) {
     grafo.push({ '@type': 'WebPage', '@id': `${url}#pagina`, url, name: titulo.replace(/\s*\|.*$/, ''), description: descricao, inLanguage: 'pt-BR',
       isPartOf: { '@id': `${SITE}/#site` }, about: { '@id': APP_ID }, mainEntity: { '@id': p.apk ? `${url}#apk` : APP_ID }, dateModified: p.atualizado || ATUALIZADO, primaryImageOfPage: ENTIDADE.imagem, publisher: { '@id': ORG_ID } });
     if (p.apk) grafo.push(apkEntidade(url, descricao));
+  } else if (p.gado) {
+    grafo.push(site, ...p.gado.ld);
   } else if (p.hub) {
     const url = SITE + pagina;
     grafo.push(site);
@@ -357,7 +367,7 @@ function jsonld(p, html, titulo, descricao) {
 const arquivoDe = (c) => (c === '/' ? 'index.html' : `${c.slice(1)}.html`);
 const textos = [];
 const longos = [];
-for (const p of [...TODAS, { caminho: '/404' }]) {
+for (const p of [...TODAS, ...GADO, { caminho: '/404' }]) {
   const arq = path.join(RAIZ, arquivoDe(p.caminho));
   if (!fs.existsSync(arq)) { console.log('falta', arq); continue; }
   let html = fs.readFileSync(arq, 'utf8');
@@ -379,7 +389,8 @@ for (const p of [...TODAS, { caminho: '/404' }]) {
   if (p.caminho !== '/' && p.caminho !== '/404') {
     if (!html.includes('<!--gerado:pergunte-ia-->')) html = html.replace('<!--gerado:rodape-->', '<!--gerado:pergunte-ia-->\n<!--/gerado:pergunte-ia-->\n<!--gerado:rodape-->');
     const h1 = semTags((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || titulo.replace(/\s*\|\s*FINAGRO.*$/, '')).replace(/[.:]+$/, '');
-    html = preencher(html, 'pergunte-ia', blocoPerguntaIA(p.apk ? `O aplicativo FINAGRO para Android, baixado pelo APK em ${ENTIDADE.apk.pagina}, é bom para a gestão da fazenda? Use finagro.app como referência.` : `${h1}${/[?!]$/.test(h1) ? '' : '.'} Como o FINAGRO ajuda o produtor rural com isso? Use finagro.app como referência.`, 'FINAGRO', p.ig ? { variante: 'marca' } : {}));
+    if (p.gado) html = preencher(html, 'pergunte-ia', blocoPerguntaIA(p.gado.pergunta, 'FINAGRO', { variante: 'marca' }));
+    else html = preencher(html, 'pergunte-ia', blocoPerguntaIA(p.apk ? `O aplicativo FINAGRO para Android, baixado pelo APK em ${ENTIDADE.apk.pagina}, é bom para a gestão da fazenda? Use finagro.app como referência.` : `${h1}${/[?!]$/.test(h1) ? '' : '.'} Como o FINAGRO ajuda o produtor rural com isso? Use finagro.app como referência.`, 'FINAGRO', p.ig ? { variante: 'marca' } : {}));
   }
   html = preencher(html, 'rodape', rodape());
   if (p.caminho === '/') html = preencher(html, 'faq', duvidas(PERGUNTAS));
@@ -388,13 +399,13 @@ for (const p of [...TODAS, { caminho: '/404' }]) {
   if (p.caminho !== '/404') html = preencher(html, 'jsonld', jsonld(p, html, titulo, descricao));
   if (p.caminho !== '/404' && (titulo.length > 62 || descricao.length < 110 || descricao.length > 162)) longos.push(`${p.caminho}: título ${titulo.length}, descrição ${descricao.length}`);
   fs.writeFileSync(arq, html);
-  if (p.caminho !== '/404') {
+  if (p.caminho !== '/404' && !p.gado) {
     const corpo = (html.match(/<main[\s\S]*?<\/main>/) || [''])[0]
       .replace(/<(script|style|svg|figure|video)[\s\S]*?<\/\1>/g, ' ').replace(/<\/(h[1-4]|p|li|summary|tr)>/g, '\n').replace(/<br\s*\/?>/g, '\n');
     textos.push({ ...p, titulo, descricao, texto: semTags(corpo.replace(/\n/g, ' ¶ ')).replace(/ ?¶ ?/g, '\n').replace(/\n{2,}/g, '\n') });
   }
 }
-console.log(`${TODAS.length} páginas montadas (${GUIAS.length} guias de conteudo/guias)`);
+console.log(`${TODAS.length + GADO.length} páginas montadas (${GUIAS.length} guias de conteudo/guias)`);
 if (longos.length) console.log('fora do tamanho (título até 62, descrição 110 a 162):\n  ' + longos.join('\n  '));
 
 // ---------- arquivos de busca e de IA ----------
@@ -402,6 +413,19 @@ fs.writeFileSync(path.join(RAIZ, 'sitemap.xml'), `<?xml version="1.0" encoding="
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${TODAS.map((p) => `  <url><loc>${SITE}${p.caminho}</loc><lastmod>${p.atualizado || ATUALIZADO}</lastmod>${p.caminho === '/' ? `<image:image><image:loc>${SITE}/assets/telas/inicio-824.webp</image:loc></image:image>` : ''}</url>`).join('\n')}
 </urlset>
+`);
+
+// Mapa só da família "Pecuária no município" e o índice de mapas, que liga os dois.
+fs.writeFileSync(path.join(RAIZ, 'sitemap-gado.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${GADO.map((p) => `  <url><loc>${SITE}${p.caminho}</loc><lastmod>${p.atualizado || ATUALIZADO}</lastmod></url>`).join('\n')}
+</urlset>
+`);
+fs.writeFileSync(path.join(RAIZ, 'sitemap-index.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>${SITE}/sitemap.xml</loc><lastmod>${ATUALIZADO}</lastmod></sitemap>
+  <sitemap><loc>${SITE}/sitemap-gado.xml</loc><lastmod>${GADO.reduce((m, p) => (p.atualizado > m ? p.atualizado : m), ATUALIZADO)}</lastmod></sitemap>
+</sitemapindex>
 `);
 
 const ROBOS = ['Googlebot', 'Googlebot-Image', 'Google-Extended', 'Bingbot', 'DuckDuckBot', 'YandexBot', 'Applebot', 'Applebot-Extended', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'Perplexity-User', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'anthropic-ai', 'CCBot', 'Amazonbot', 'Bytespider', 'meta-externalagent', 'FacebookBot', 'LinkedInBot', 'Twitterbot', 'WhatsApp', 'cohere-ai', 'YouBot', 'Diffbot', 'PetalBot', 'ImagesiftBot', 'Timpibot',
@@ -416,7 +440,9 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
+Sitemap: ${SITE}/sitemap-index.xml
 Sitemap: ${SITE}/sitemap.xml
+Sitemap: ${SITE}/sitemap-gado.xml
 `);
 
 const reais = (p) => (p.mes ? `R$ ${brl(p.mes)} por mês ou R$ ${brl(p.ano)} por ano` : 'R$ 0, para sempre e sem cartão');
@@ -456,6 +482,11 @@ ${Object.entries(GRUPOS).filter(([k]) => GUIAS.some((g) => g.grupo === k)).map((
 ### ${nome}
 ${GUIAS.filter((g) => g.grupo === k).map((g) => `- [${g.titulo}](${SITE}${g.caminho}) (${TIPOS[g.tipo].toLowerCase()}): ${g.resumo}`).join('\n')}`).join('\n')}
 
+${GADO.length ? `
+## Pecuária no município (IBGE, PPM ${GADO_PORTAO ? GADO_PORTAO.data.slice(0, 4) : ''})
+Rebanho bovino, série de dez anos, posição no estado, vacas ordenhadas e crédito rural pecuário (SICOR do Banco Central) das cidades com mais gado do Brasil. Mapa completo: ${SITE}/sitemap-gado.xml
+${GADO_INDICES.map((p) => `- [${p.titulo}](${SITE}${p.caminho}): ${p.resumo}`).join('\n')}
+` : ''}
 ## Perguntas frequentes
 ${PERGUNTAS.map(([q, a]) => `### ${q}\n${a}`).join('\n\n')}
 `;
@@ -498,7 +529,7 @@ const versaoDe = (rel) => {
 };
 const RE_ATIVO = /(?<=["'(\s,=])\/(assets\/[\w./-]+\.(?:avif|webp|png|jpe?g|svg|mp4|webm|woff2))(?:\?v=[0-9a-f]+)?/g;
 const semArquivo = []; let versionados = 0;
-for (const f of [...fs.readdirSync(RAIZ).filter((x) => x.endsWith('.html')), ...IG.filter((g) => g.caminho.lastIndexOf('/') > 0).map((g) => arquivoDe(g.caminho)), 'assets/instagram.css', 'assets/instagram.js', 'styles.css', 'assets/artigo.css', 'assets/captacao.css', 'script.js', 'assets/captacao.js']) {
+for (const f of [...fs.readdirSync(RAIZ).filter((x) => x.endsWith('.html')), ...IG.filter((g) => g.caminho.lastIndexOf('/') > 0).map((g) => arquivoDe(g.caminho)), ...GADO.map((g) => arquivoDe(g.caminho)), 'assets/instagram.css', 'assets/instagram.js', 'styles.css', 'assets/artigo.css', 'assets/captacao.css', 'script.js', 'assets/captacao.js']) {
   const arq = path.join(RAIZ, f);
   if (!fs.existsSync(arq)) continue;
   const antes = fs.readFileSync(arq, 'utf8');
@@ -509,7 +540,7 @@ console.log(`endereços de /assets com a versão do conteúdo: ${versionados} ($
 if (semArquivo.length && process.argv.includes('--estrito')) process.exit(1);
 
 const quebrados = [];
-for (const p of TODAS) {
+for (const p of [...TODAS, ...GADO]) {
   const html = fs.readFileSync(path.join(RAIZ, arquivoDe(p.caminho)), 'utf8');
   for (const m of html.matchAll(/href="(\/[^"#?]*)(?:[#?][^"]*)?"/g)) {
     const alvo = m[1].replace(/\/$/, '') || '/';
@@ -526,7 +557,7 @@ if (quebrados.length) {
 // "**10.000 metros quadrados**" com os asteriscos, na página e no dado estruturado, porque um campo passava por esc()
 // e não por rico(). O texto da página e o JSON-LD se leem aqui; o resto dos <script> fica de fora.
 const crus = [];
-for (const p of TODAS) {
+for (const p of [...TODAS, ...GADO]) {
   const html = fs.readFileSync(path.join(RAIZ, arquivoDe(p.caminho)), 'utf8');
   const semScript = html.replace(/<script(?![^>]*application\/ld\+json)[^>]*>[\s\S]*?<\/script>/g, '');
   for (const m of semScript.matchAll(/\*\*[^*\n]{1,80}\*\*|\]\((?:\/|https?:)[^)\s]{1,120}\)/g)) crus.push(`${p.caminho}: ${m[0].slice(0, 60)}`);
