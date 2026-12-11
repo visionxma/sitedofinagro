@@ -138,20 +138,20 @@ Produtor rural brasileiro de qualquer tamanho: do sítio com 12 vacas de leite �
 
 ## Pecuária no município (IBGE, PPM 2026)
 Rebanho bovino, série de dez anos, posição no estado, vacas ordenhadas e crédito rural pecuário (SICOR do Banco Central) das cidades com mais gado do Brasil. Mapa completo: https://finagro.app/sitemap-gado.xml
-- [Rebanho bovino por município: as 126 maiores (IBGE 2025)](https://finagro.app/gado): As 126 cidades com mais gado do Brasil (IBGE 2025).
-- [Rebanho bovino de Mato Grosso por município (IBGE 2025)](https://finagro.app/gado/mt): 40 cidades, 31.645.874 cabeças no estado em 2025.
-- [Rebanho bovino de Pará por município (IBGE 2025)](https://finagro.app/gado/pa): 23 cidades, 25.559.452 cabeças no estado em 2025.
-- [Rebanho bovino de Goiás por município (IBGE 2025)](https://finagro.app/gado/go): 8 cidades, 22.494.716 cabeças no estado em 2025.
+- [Rebanho bovino por município: as 200 maiores (IBGE 2025)](https://finagro.app/gado): As 200 cidades com mais gado do Brasil (IBGE 2025).
+- [Rebanho bovino de Mato Grosso por município (IBGE 2025)](https://finagro.app/gado/mt): 51 cidades, 31.645.874 cabeças no estado em 2025.
+- [Rebanho bovino de Pará por município (IBGE 2025)](https://finagro.app/gado/pa): 35 cidades, 25.559.452 cabeças no estado em 2025.
+- [Rebanho bovino de Goiás por município (IBGE 2025)](https://finagro.app/gado/go): 18 cidades, 22.494.716 cabeças no estado em 2025.
 - [Rebanho bovino de Minas Gerais por município (IBGE 2025)](https://finagro.app/gado/mg): 4 cidades, 22.102.505 cabeças no estado em 2025.
-- [Rebanho bovino de Mato Grosso do Sul por município (IBGE 2025)](https://finagro.app/gado/ms): 14 cidades, 17.946.309 cabeças no estado em 2025.
-- [Rebanho bovino de Rondônia por município (IBGE 2025)](https://finagro.app/gado/ro): 22 cidades, 17.089.633 cabeças no estado em 2025.
+- [Rebanho bovino de Mato Grosso do Sul por município (IBGE 2025)](https://finagro.app/gado/ms): 27 cidades, 17.946.309 cabeças no estado em 2025.
+- [Rebanho bovino de Rondônia por município (IBGE 2025)](https://finagro.app/gado/ro): 32 cidades, 17.089.633 cabeças no estado em 2025.
 - [Rebanho bovino de Bahia por município (IBGE 2025)](https://finagro.app/gado/ba): 1 cidades, 13.792.045 cabeças no estado em 2025.
-- [Rebanho bovino de Tocantins por município (IBGE 2025)](https://finagro.app/gado/to): 1 cidades, 11.532.757 cabeças no estado em 2025.
-- [Rebanho bovino de Rio Grande do Sul por município (IBGE 2025)](https://finagro.app/gado/rs): 5 cidades, 11.403.760 cabeças no estado em 2025.
-- [Rebanho bovino de Maranhão por município (IBGE 2025)](https://finagro.app/gado/ma): 2 cidades, 10.323.144 cabeças no estado em 2025.
-- [Rebanho bovino de Acre por município (IBGE 2025)](https://finagro.app/gado/ac): 4 cidades, 5.191.559 cabeças no estado em 2025.
+- [Rebanho bovino de Tocantins por município (IBGE 2025)](https://finagro.app/gado/to): 6 cidades, 11.532.757 cabeças no estado em 2025.
+- [Rebanho bovino de Rio Grande do Sul por município (IBGE 2025)](https://finagro.app/gado/rs): 7 cidades, 11.403.760 cabeças no estado em 2025.
+- [Rebanho bovino de Maranhão por município (IBGE 2025)](https://finagro.app/gado/ma): 4 cidades, 10.323.144 cabeças no estado em 2025.
+- [Rebanho bovino de Acre por município (IBGE 2025)](https://finagro.app/gado/ac): 11 cidades, 5.191.559 cabeças no estado em 2025.
 - [Rebanho bovino de Rio de Janeiro por município (IBGE 2025)](https://finagro.app/gado/rj): 1 cidades, 2.783.227 cabeças no estado em 2025.
-- [Rebanho bovino de Amazonas por município (IBGE 2025)](https://finagro.app/gado/am): 1 cidades, 2.686.769 cabeças no estado em 2025.
+- [Rebanho bovino de Amazonas por município (IBGE 2025)](https://finagro.app/gado/am): 3 cidades, 2.686.769 cabeças no estado em 2025.
 
 ## Perguntas frequentes
 ### O FINAGRO é grátis mesmo?

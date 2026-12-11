@@ -28,7 +28,6 @@ const milhoes = (v) => (v >= 1e9 ? `R$ ${(v / 1e9).toLocaleString('pt-BR', { max
 const curto = (v) => (v >= 1e6 ? `${(v / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 2 })} mi` : `${Math.round(v / 1e3).toLocaleString('pt-BR')} mil`);
 const ord = (k) => `${k}º`;
 const ordF = (k) => `${k}ª`; // quando o sujeito é a cidade ("é a 16ª de Goiás")
-const escolhe = (lista, semente) => lista[Math.abs(semente) % lista.length];
 const seta = '<svg aria-hidden="true" width="18" height="18"><use href="#i-seta"/></svg>';
 const datBr = (iso) => iso.split('-').reverse().join('/');
 
@@ -49,10 +48,15 @@ function guiasDaUf(uf) {
 }
 
 // ---------- texto da cidade, a partir do dado ----------
+// Cada frase tem mais de uma redação; a escolha sai de um hash determinístico (FNV-1a) do código IBGE da cidade com o
+// nome da frase, então a mesma cidade sempre recebe o mesmo texto e duas cidades do mesmo estado raramente coincidem
+// na redação (o que mantém a semelhança entre páginas irmãs abaixo do teto do portão sem inventar nenhum número).
 function textoDaCidade(c, D, ctx) {
   const A = D.ano, A0 = D.anos[0];
   const s = c.serie, uf = D.ufs[c.uf], br = D.brasil;
-  const ufN = uf.nome, semente = Number(c.cod);
+  const ufN = uf.nome;
+  const hash = (chave) => { let x = 2166136261; for (const ch of `${c.cod}|${chave}`) { x ^= ch.codePointAt(0); x = Math.imul(x, 16777619); } return x >>> 0; };
+  const V = (chave, lista) => lista[hash(chave) % lista.length];
   const v25 = s[A], v15 = s[A0], v24 = s[A - 1];
   const var10 = v25 / v15 - 1, var1 = v25 / v24 - 1;
   const varUf = uf.serie[A] / uf.serie[A0] - 1, varBr = br.serie[A] / br.serie[A0] - 1;
@@ -63,44 +67,80 @@ function textoDaCidade(c, D, ctx) {
   for (let k = 1; k < anos.length; k++) { const d = s[anos[k]] - s[anos[k - 1]]; if (!salto || Math.abs(d) > Math.abs(salto.d)) salto = { de: anos[k - 1], para: anos[k], d }; }
   const cagr = Math.pow(v25 / v15, 1 / (A - A0)) - 1;
   const fatia = v25 / uf.serie[A];
+  const sinal = (d) => `${d >= 0 ? '+' : '−'}${n(Math.abs(d))}`;
+  // As outras cidades do mesmo estado nesta lista (dado completo): base das comparações com o grupo.
+  const grupo = D.cidades.filter((x) => x.uf === c.uf && x.serie[A] > 0 && x.serie[A0] > 0);
   const P = {};
 
   // Resposta do topo
   P.resposta = c.rankUf === 1
-    ? `${c.nome} fechou ${A} com ${n(v25)} cabeças de gado bovino, o maior rebanho de ${ufN} e o ${ord(c.rankBr)} do Brasil, segundo a Pesquisa da Pecuária Municipal (PPM) do IBGE. São ${pct(fatia)} de todo o gado do estado.`
-    : `${c.nome} (${c.uf}) contou ${n(v25)} cabeças de gado bovino em ${A}, pela Pesquisa da Pecuária Municipal (PPM) do IBGE: ${ord(c.rankUf)} rebanho entre os ${c.nMunUf} municípios de ${ufN} e ${ord(c.rankBr)} do país.`;
+    ? V('resp', [
+      `${c.nome} fechou ${A} com ${n(v25)} cabeças de gado bovino, o maior rebanho de ${ufN} e o ${ord(c.rankBr)} do Brasil, segundo a Pesquisa da Pecuária Municipal (PPM) do IBGE. São ${pct(fatia)} de todo o gado do estado.`,
+      `Pela Pesquisa da Pecuária Municipal (PPM) do IBGE, ${c.nome} tinha ${n(v25)} cabeças de gado bovino em ${A}: nenhum município de ${ufN} tem mais, e no Brasil a cidade é a ${ordF(c.rankBr)}. Ali está ${pct(fatia)} do rebanho estadual.`])
+    : V('resp', [
+      `${c.nome} (${c.uf}) contou ${n(v25)} cabeças de gado bovino em ${A}, pela Pesquisa da Pecuária Municipal (PPM) do IBGE: ${ord(c.rankUf)} rebanho entre os ${c.nMunUf} municípios de ${ufN} e ${ord(c.rankBr)} do país.`,
+      `Pela Pesquisa da Pecuária Municipal (PPM) do IBGE, ${c.nome} (${c.uf}) tinha ${n(v25)} cabeças de gado bovino em ${A}. É o ${ord(c.rankUf)} rebanho de ${ufN}, estado de ${c.nMunUf} municípios, e o ${ord(c.rankBr)} do Brasil.`,
+      `São ${n(v25)} cabeças de gado bovino em ${c.nome} (${c.uf}) no levantamento de ${A} da Pesquisa da Pecuária Municipal (PPM), do IBGE. No estado, a cidade fica em ${ord(c.rankUf)} lugar de ${c.nMunUf}; no país, em ${ord(c.rankBr)}.`]);
 
   // Dez anos
   const classe = var10 > 0.3 ? 'forte-alta' : var10 > 0.05 ? 'alta' : var10 >= -0.05 ? 'estavel' : var10 >= -0.2 ? 'queda' : 'forte-queda';
   const abre = {
-    'forte-alta': [`O gado de ${c.nome} cresceu ${pct(var10, 0)} entre ${A0} e ${A}: de ${n(v15)} para ${n(v25)} cabeças, ${n(v25 - v15)} animais a mais.`, `Em ${A0} eram ${n(v15)} bois e vacas em ${c.nome}; em ${A}, ${n(v25)}. A alta de ${pct(var10, 0)} em dez anos soma ${n(v25 - v15)} cabeças.`],
-    alta: [`Entre ${A0} e ${A} o rebanho de ${c.nome} subiu ${pct(var10)}, de ${n(v15)} para ${n(v25)} cabeças (${n(v25 - v15)} a mais).`, `${c.nome} ganhou ${n(v25 - v15)} cabeças na década: ${n(v15)} em ${A0}, ${n(v25)} em ${A}, alta de ${pct(var10)}.`],
-    estavel: [`O rebanho de ${c.nome} ficou praticamente no mesmo lugar em dez anos: ${n(v15)} cabeças em ${A0} e ${n(v25)} em ${A}, variação de ${pctS(var10)}.`, `De ${A0} (${n(v15)}) a ${A} (${n(v25)}), ${c.nome} variou só ${pctS(var10)} no número de cabeças.`],
-    queda: [`${c.nome} tem hoje menos gado que em ${A0}: eram ${n(v15)} cabeças e a PPM de ${A} contou ${n(v25)}, queda de ${pct(-var10)}.`, `O rebanho de ${c.nome} encolheu ${pct(-var10)} na década, de ${n(v15)} para ${n(v25)} cabeças (${n(v15 - v25)} a menos).`],
-    'forte-queda': [`A queda foi forte em ${c.nome}: ${n(v15)} cabeças em ${A0} contra ${n(v25)} em ${A}, ${pct(-var10, 0)} a menos.`, `${c.nome} perdeu ${n(v15 - v25)} cabeças em dez anos (${pct(-var10, 0)}): de ${n(v15)} em ${A0} para ${n(v25)} em ${A}.`],
+    'forte-alta': [`O gado de ${c.nome} cresceu ${pct(var10, 0)} entre ${A0} e ${A}: de ${n(v15)} para ${n(v25)} cabeças, ${n(v25 - v15)} animais a mais.`, `Em ${A0} eram ${n(v15)} bois e vacas em ${c.nome}; em ${A}, ${n(v25)}. A alta de ${pct(var10, 0)} em dez anos soma ${n(v25 - v15)} cabeças.`, `${c.nome} saiu de ${n(v15)} cabeças em ${A0} para ${n(v25)} em ${A}, um salto de ${pct(var10, 0)} (${n(v25 - v15)} animais).`],
+    alta: [`Entre ${A0} e ${A} o rebanho de ${c.nome} subiu ${pct(var10)}, de ${n(v15)} para ${n(v25)} cabeças (${n(v25 - v15)} a mais).`, `${c.nome} ganhou ${n(v25 - v15)} cabeças na década: ${n(v15)} em ${A0}, ${n(v25)} em ${A}, alta de ${pct(var10)}.`, `Na comparação entre ${A0} e ${A}, ${c.nome} foi de ${n(v15)} a ${n(v25)} cabeças: ${pctS(var10)}, ou ${n(v25 - v15)} bovinos a mais.`],
+    estavel: [`O rebanho de ${c.nome} ficou praticamente no mesmo lugar em dez anos: ${n(v15)} cabeças em ${A0} e ${n(v25)} em ${A}, variação de ${pctS(var10)}.`, `De ${A0} (${n(v15)}) a ${A} (${n(v25)}), ${c.nome} variou só ${pctS(var10)} no número de cabeças.`, `Dez anos depois, o número de cabeças em ${c.nome} quase não se mexeu: ${n(v15)} em ${A0}, ${n(v25)} em ${A} (${pctS(var10)}).`],
+    queda: [`${c.nome} tem hoje menos gado que em ${A0}: eram ${n(v15)} cabeças e a PPM de ${A} contou ${n(v25)}, queda de ${pct(-var10)}.`, `O rebanho de ${c.nome} encolheu ${pct(-var10)} na década, de ${n(v15)} para ${n(v25)} cabeças (${n(v15 - v25)} a menos).`, `Na década, ${c.nome} recuou de ${n(v15)} para ${n(v25)} cabeças: ${n(v15 - v25)} a menos, ${pct(-var10)} abaixo de ${A0}.`],
+    'forte-queda': [`A queda foi forte em ${c.nome}: ${n(v15)} cabeças em ${A0} contra ${n(v25)} em ${A}, ${pct(-var10, 0)} a menos.`, `${c.nome} perdeu ${n(v15 - v25)} cabeças em dez anos (${pct(-var10, 0)}): de ${n(v15)} em ${A0} para ${n(v25)} em ${A}.`, `De ${A0} a ${A}, o rebanho de ${c.nome} caiu de ${n(v15)} para ${n(v25)} cabeças, recuo de ${pct(-var10, 0)}.`],
   };
-  const frases10 = [escolhe(abre[classe], semente)];
+  const frases10 = [V('abre', abre[classe])];
   frases10.push(pico === A
-    ? `${A} é o maior número da série que começa em ${A0}; o ponto mais baixo foi ${fundo}, com ${n(s[fundo])}.`
-    : `O auge foi ${pico}, com ${n(s[pico])} cabeças; de lá para ${A} saíram ${n(s[pico] - v25)}${fundo !== pico ? `, e o menor número da década foi o de ${fundo} (${n(s[fundo])})` : ''}.`);
+    ? V('pico', [`${A} é o maior número da série que começa em ${A0}; o ponto mais baixo foi ${fundo}, com ${n(s[fundo])}.`, `Nenhum ano desde ${A0} superou ${A}; o vale da série foi em ${fundo}, com ${n(s[fundo])} cabeças.`, `${A} marca o recorde da série; o menor número veio em ${fundo} (${n(s[fundo])}).`])
+    : V('pico', [`O auge foi ${pico}, com ${n(s[pico])} cabeças; de lá para ${A} saíram ${n(s[pico] - v25)}${fundo !== pico ? `, e o menor número da década foi o de ${fundo} (${n(s[fundo])})` : ''}.`,
+      `O maior rebanho da série foi o de ${pico} (${n(s[pico])} cabeças); desde então, ${c.nome} perdeu ${n(s[pico] - v25)}${fundo !== pico ? `, e o ano mais fraco foi ${fundo}, com ${n(s[fundo])}` : ''}.`,
+      `${pico} foi o topo, ${n(s[pico])} cabeças, e ${A} ficou ${n(s[pico] - v25)} abaixo dele${fundo !== pico ? `; o piso da década veio em ${fundo} (${n(s[fundo])})` : ''}.`]));
   const contra = Math.sign(var10) !== Math.sign(varUf);
   frases10.push(contra
-    ? `Na mesma década ${ufN} ${varUf >= 0 ? 'aumentou' : 'reduziu'} o rebanho em ${pct(Math.abs(varUf))} e o Brasil em ${pctS(varBr)}: ${c.nome} andou na direção oposta à do estado.`
-    : `${ufN} ${varUf >= 0 ? 'cresceu' : 'caiu'} ${pct(Math.abs(varUf))} no período e o Brasil ${pctS(varBr)}; ${c.nome} foi ${Math.abs(var10) > Math.abs(varUf) ? 'mais longe' : 'menos longe'} que o estado, ${pct(Math.abs(var10 - varUf))} de diferença.`);
-  frases10.push(`Em média, ${pctS(cagr, 2)} ao ano. A maior virada de um ano para o seguinte foi de ${salto.de} para ${salto.para}, ${salto.d >= 0 ? 'mais' : 'menos'} ${n(Math.abs(salto.d))} cabeças, e de ${A - 1} para ${A} a conta deu ${pctS(var1)} (${var1 >= 0 ? '+' : '−'}${n(Math.abs(v25 - v24))}).`);
+    ? V('uf', [`Na mesma década ${ufN} ${varUf >= 0 ? 'aumentou' : 'reduziu'} o rebanho em ${pct(Math.abs(varUf))} e o Brasil em ${pctS(varBr)}: ${c.nome} andou na direção oposta à do estado.`,
+      `${c.nome} foi na contramão: enquanto ${ufN} ${varUf >= 0 ? 'ganhou' : 'perdeu'} ${pct(Math.abs(varUf))} do rebanho em dez anos (o Brasil, ${pctS(varBr)}), a cidade ${var10 >= 0 ? 'cresceu' : 'encolheu'}.`,
+      `O estado ${varUf >= 0 ? 'subiu' : 'desceu'} ${pct(Math.abs(varUf))} no período e o país ${pctS(varBr)}, direção contrária à de ${c.nome}.`])
+    : V('uf', [`${ufN} ${varUf >= 0 ? 'cresceu' : 'caiu'} ${pct(Math.abs(varUf))} no período e o Brasil ${pctS(varBr)}; ${c.nome} foi ${Math.abs(var10) > Math.abs(varUf) ? 'mais longe' : 'menos longe'} que o estado, ${pct(Math.abs(var10 - varUf))} de diferença.`,
+      `A variação de ${c.nome} (${pctS(var10)}) foi ${Math.abs(var10) > Math.abs(varUf) ? 'mais intensa' : 'mais branda'} que a de ${ufN} (${pctS(varUf)}) no mesmo intervalo; o Brasil registrou ${pctS(varBr)}.`,
+      `Para comparar: o estado teve ${pctS(varUf)} e o país ${pctS(varBr)} nesses dez anos, ${pct(Math.abs(var10 - varUf))} de distância para o resultado de ${c.nome}.`]));
+  frases10.push(V('ritmo', [`Em média, ${pctS(cagr, 2)} ao ano. A maior virada de um ano para o seguinte foi de ${salto.de} para ${salto.para}, ${salto.d >= 0 ? 'mais' : 'menos'} ${n(Math.abs(salto.d))} cabeças, e de ${A - 1} para ${A} a conta deu ${pctS(var1)} (${sinal(v25 - v24)}).`,
+    `A taxa média foi de ${pctS(cagr, 2)} por ano. O maior pulo anual aconteceu entre ${salto.de} e ${salto.para} (${sinal(salto.d)} cabeças); só no último ano, ${A - 1} para ${A}, foram ${pctS(var1)}, ou ${sinal(v25 - v24)}.`,
+    `Ano a ano, o ritmo médio ficou em ${pctS(cagr, 2)}. De ${A - 1} para ${A}, ${c.nome} teve ${pctS(var1)} (${sinal(v25 - v24)} cabeças); a mudança mais brusca da série foi a de ${salto.de} para ${salto.para}, com ${n(Math.abs(salto.d))} cabeças ${salto.d >= 0 ? 'a mais' : 'a menos'}.`]));
+  if (grupo.length >= 3) {
+    const vs = grupo.map((x) => x.serie[A] / x.serie[A0] - 1), media = vs.reduce((t, v) => t + v, 0) / vs.length;
+    const r = 1 + vs.filter((v) => v > var10).length, k = grupo.length;
+    frases10.push(V('grupo', [`Entre as ${k} cidades de ${ufN} que estão nesta lista das ${ctx.total} maiores do Brasil, ${c.nome} teve a ${r === 1 ? "" : `${ordF(r)} `}melhor variação em dez anos; a média delas foi ${pctS(media)}.`,
+      `Comparada às outras ${k - 1} cidades de ${c.uf} entre as ${ctx.total} maiores do país, ${c.nome} fica em ${ord(r)} lugar na variação da década, e a média do grupo é ${pctS(media)}.`,
+      `Na década, a média de variação das ${k} cidades de ${ufN} desta lista foi ${pctS(media)}; com ${pctS(var10)}, ${c.nome} ficou ${var10 > media ? 'acima' : 'abaixo'} dela, em ${ord(r)} lugar no grupo.`]));
+  }
   P.dezAnos = frases10;
 
-  // Posição na UF
+  // Posição na UF e no Brasil
   const pos = [];
-  pos.push(`As ${n(v25)} cabeças são ${pct(fatia, 2)} das ${n(uf.serie[A])} de ${ufN}${c.rankUf <= 3 ? `, ${c.rankUf === 1 ? 'a maior fatia do estado' : `a ${c.rankUf === 2 ? 'segunda' : 'terceira'} maior fatia do estado`}` : ''}.`);
-  if (c.acima && c.abaixo) pos.push(`Na fila de ${ufN}, ${c.nome} vem logo depois de ${c.acima.nome} (${n(c.acima.cabecas)}, ${n(c.acima.cabecas - v25)} a mais) e antes de ${c.abaixo.nome} (${n(c.abaixo.cabecas)}, ${n(v25 - c.abaixo.cabecas)} a menos).`);
+  const top3 = c.rankUf <= 3 ? `, ${c.rankUf === 1 ? 'a maior fatia do estado' : `a ${c.rankUf === 2 ? 'segunda' : 'terceira'} maior fatia do estado`}` : '';
+  pos.push(V('fatia', [`As ${n(v25)} cabeças são ${pct(fatia, 2)} das ${n(uf.serie[A])} de ${ufN}${top3}.`,
+    `Do rebanho total de ${ufN} (${n(uf.serie[A])} cabeças), ${pct(fatia, 2)} estão em ${c.nome}${top3}.`,
+    `${c.nome} responde por ${pct(fatia, 2)} do gado de ${ufN}, que somou ${n(uf.serie[A])} cabeças em ${A}${top3}.`]));
+  if (c.acima && c.abaixo) pos.push(V('fila', [`Na fila de ${ufN}, ${c.nome} vem logo depois de ${c.acima.nome} (${n(c.acima.cabecas)}, ${n(c.acima.cabecas - v25)} a mais) e antes de ${c.abaixo.nome} (${n(c.abaixo.cabecas)}, ${n(v25 - c.abaixo.cabecas)} a menos).`,
+    `Logo acima de ${c.nome} no ranking estadual está ${c.acima.nome}, com ${n(c.acima.cabecas)} cabeças (${n(c.acima.cabecas - v25)} a mais); logo abaixo, ${c.abaixo.nome}, com ${n(c.abaixo.cabecas)} (${n(v25 - c.abaixo.cabecas)} a menos).`,
+    `Os vizinhos de ranking são ${c.acima.nome}, uma posição acima com ${n(c.acima.cabecas)} cabeças, e ${c.abaixo.nome}, uma abaixo com ${n(c.abaixo.cabecas)}: diferenças de ${n(c.acima.cabecas - v25)} e ${n(v25 - c.abaixo.cabecas)} animais.`]));
   else if (c.abaixo) pos.push(`O segundo colocado, ${c.abaixo.nome}, tem ${n(c.abaixo.cabecas)} cabeças: ${n(v25 - c.abaixo.cabecas)} a menos que ${c.nome}.`);
   if (c.rankUfIni) {
     const d = c.rankUfIni - c.rankUf;
-    pos.push(d > 0 ? `Em ${A0} a cidade era a ${ordF(c.rankUfIni)} do estado; subiu ${d} ${d === 1 ? 'posição' : 'posições'} até ${A}${c.rankBrIni ? ` e, no ranking nacional, foi de ${ord(c.rankBrIni)} a ${ord(c.rankBr)}` : ''}.`
-      : d < 0 ? `Em ${A0} ${c.nome} ocupava o ${ord(c.rankUfIni)} lugar em ${ufN}; desceu ${-d} ${d === -1 ? 'posição' : 'posições'}${c.rankBrIni ? `, e no Brasil passou de ${ord(c.rankBrIni)} a ${ord(c.rankBr)}` : ''}.`
-      : `A posição no estado é a mesma de ${A0}${c.rankBrIni && c.rankBrIni !== c.rankBr ? `; no Brasil, ${c.rankBrIni > c.rankBr ? 'subiu' : 'desceu'} de ${ord(c.rankBrIni)} para ${ord(c.rankBr)}` : ''}.`);
+    const noBr = c.rankBrIni ? ` e, no ranking nacional, foi de ${ord(c.rankBrIni)} a ${ord(c.rankBr)}` : '';
+    pos.push(d > 0 ? V('subiu', [`Em ${A0} a cidade era a ${ordF(c.rankUfIni)} do estado; subiu ${d} ${d === 1 ? 'posição' : 'posições'} até ${A}${noBr}.`,
+      `${c.nome} ganhou ${d} ${d === 1 ? 'posição' : 'posições'} no estado desde ${A0}, quando era a ${ordF(c.rankUfIni)}${c.rankBrIni ? `; no Brasil, saiu de ${ord(c.rankBrIni)} para ${ord(c.rankBr)}` : ''}.`])
+      : d < 0 ? V('desceu', [`Em ${A0} ${c.nome} ocupava o ${ord(c.rankUfIni)} lugar em ${ufN}; desceu ${-d} ${d === -1 ? 'posição' : 'posições'}${c.rankBrIni ? `, e no Brasil passou de ${ord(c.rankBrIni)} a ${ord(c.rankBr)}` : ''}.`,
+        `Desde ${A0}, ${c.nome} perdeu ${-d} ${d === -1 ? 'posição' : 'posições'} no ranking estadual, onde era a ${ordF(c.rankUfIni)}${c.rankBrIni ? `; na lista do país, o lugar mudou de ${ord(c.rankBrIni)} para ${ord(c.rankBr)}` : ''}.`])
+      : V('igual', [`A posição no estado é a mesma de ${A0}${c.rankBrIni && c.rankBrIni !== c.rankBr ? `; no Brasil, ${c.rankBrIni > c.rankBr ? 'subiu' : 'desceu'} de ${ord(c.rankBrIni)} para ${ord(c.rankBr)}` : ''}.`,
+        `${c.nome} segura em ${ufN} o mesmo lugar de ${A0}, o ${ord(c.rankUf)}${c.rankBrIni && c.rankBrIni !== c.rankBr ? `; no país, ${c.rankBrIni > c.rankBr ? 'subiu' : 'desceu'} de ${ord(c.rankBrIni)} para ${ord(c.rankBr)}` : ''}.`]));
   }
+  const fatiaBr = v25 / br.serie[A];
+  pos.push(V('brasil', [`No Brasil, a cidade aparece em ${ord(c.rankBr)} lugar entre os ${n(br.municipios)} municípios da PPM, com ${pct(fatiaBr, 2)} do rebanho bovino nacional.`,
+    `As ${curto(v25)} cabeças de ${c.nome} equivalem a ${pct(fatiaBr, 2)} do gado do Brasil (${curto(br.serie[A])}), o que a põe em ${ord(c.rankBr)} lugar entre ${n(br.municipios)} municípios.`,
+    `Em escala nacional, ${c.nome} fica à frente de ${n(br.municipios - c.rankBr)} dos ${n(br.municipios)} municípios pesquisados pela PPM e reúne ${pct(fatiaBr, 2)} das cabeças do país.`]));
   P.posicao = pos;
 
   // Vacas ordenhadas e leite
@@ -108,12 +148,19 @@ function textoDaCidade(c, D, ctx) {
   const leite = [];
   const perfil = razao < 0.03 ? 'corte' : razao < 0.1 ? 'misto' : 'leite';
   leite.push(vac === 0
-    ? `A PPM não registrou vacas ordenhadas em ${c.nome} em ${A}: o rebanho é todo de corte, cria, recria ou engorda.`
-    : `${n(vac)} vacas foram ordenhadas em ${c.nome} em ${A}, ${pct(razao)} do rebanho${perfil === 'corte' ? '. É gado de corte quase por inteiro' : perfil === 'misto' ? ', mistura em que o corte ainda pesa mais' : '. O leite tem peso grande na pecuária local'}.`);
-  leite.push(`Em ${ufN} essa proporção é de ${pct(razaoUf)} e no Brasil de ${pct(razaoBr)}; ${razao > razaoUf ? `${c.nome} ordenha mais que a média do estado` : `${c.nome} ordenha menos que a média do estado`}${vac ? `, e é a ${ordF(c.rankVacasUf)} de ${ufN} em vacas ordenhadas` : ''}.`);
+    ? V('vac', [`A PPM não registrou vacas ordenhadas em ${c.nome} em ${A}: o rebanho é todo de corte, cria, recria ou engorda.`, `Nenhuma vaca ordenhada aparece na PPM de ${A} para ${c.nome}; o gado local é de corte, entre cria, recria e engorda.`])
+    : V('vac', [`${n(vac)} vacas foram ordenhadas em ${c.nome} em ${A}, ${pct(razao)} do rebanho${perfil === 'corte' ? '. É gado de corte quase por inteiro' : perfil === 'misto' ? ', mistura em que o corte ainda pesa mais' : '. O leite tem peso grande na pecuária local'}.`,
+      `Em ${A}, a PPM contou ${n(vac)} vacas ordenhadas em ${c.nome}, ou ${pct(razao)} das cabeças${perfil === 'corte' ? '; o perfil é de corte quase por inteiro' : perfil === 'misto' ? '; o corte ainda pesa mais que o leite' : '; o leite pesa muito na pecuária local'}.`,
+      `A ordenha em ${c.nome} envolveu ${n(vac)} vacas em ${A}, ${pct(razao)} do total de bovinos${perfil === 'corte' ? ', sinal de uma pecuária voltada ao corte' : perfil === 'misto' ? ', perfil misto com mais corte que leite' : ', fatia alta para o leite'}.`]));
+  leite.push(V('vacUf', [`Em ${ufN} essa proporção é de ${pct(razaoUf)} e no Brasil de ${pct(razaoBr)}; ${razao > razaoUf ? `${c.nome} ordenha mais que a média do estado` : `${c.nome} ordenha menos que a média do estado`}${vac ? `, e é a ${ordF(c.rankVacasUf)} de ${ufN} em vacas ordenhadas` : ''}.`,
+    `Na média de ${ufN}, ${pct(razaoUf)} do gado é de vacas ordenhadas (no país, ${pct(razaoBr)}). ${c.nome} ${razao > razaoUf ? 'supera' : 'não chega a'} essa média${vac ? ` e ocupa o ${ord(c.rankVacasUf)} lugar do estado em vacas ordenhadas` : ''}.`,
+    `A fatia de vacas ordenhadas no rebanho de ${c.nome} fica ${razao > razaoUf ? 'acima' : 'abaixo'} da estadual, de ${pct(razaoUf)}, e da brasileira, de ${pct(razaoBr)}${vac ? `; no número de vacas ordenhadas, a cidade é a ${ordF(c.rankVacasUf)} de ${c.uf}` : ''}.`]));
   if (vac && c.leite) {
     const lpv = (c.leite * 1000) / vac, lpvUf = uf.leite && uf.vacas ? (uf.leite * 1000) / uf.vacas : null;
-    leite.push(`Saíram ${n(Math.round(c.leite * 1000))} litros de leite no ano, ${n(Math.round(lpv))} por vaca (${(lpv / 365).toLocaleString('pt-BR', { maximumFractionDigits: 1 })} por dia)${lpvUf ? `, contra ${n(Math.round(lpvUf))} por vaca na média de ${ufN}` : ''}.`);
+    const L = n(Math.round(c.leite * 1000)), dia = (lpv / 365).toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+    leite.push(V('litros', [`Saíram ${L} litros de leite no ano, ${n(Math.round(lpv))} por vaca (${dia} por dia)${lpvUf ? `, contra ${n(Math.round(lpvUf))} por vaca na média de ${ufN}` : ''}.`,
+      `A produção foi de ${L} litros de leite em ${A}: ${n(Math.round(lpv))} por vaca no ano, ou ${dia} por dia${lpvUf ? `; a média de ${ufN} é ${n(Math.round(lpvUf))} litros por vaca` : ''}.`,
+      `Cada vaca ordenhada rendeu em média ${n(Math.round(lpv))} litros no ano (${dia} por dia), num total de ${L} litros${lpvUf ? `; no estado, a média por vaca foi ${n(Math.round(lpvUf))}` : ''}.`]));
   }
   P.leite = leite;
 
@@ -122,31 +169,68 @@ function textoDaCidade(c, D, ctx) {
   const cred = [];
   if (tot === 0) cred.push(`O SICOR não traz nenhum contrato de crédito rural para a atividade pecuária com o código de ${c.nome} em ${A}.`);
   else {
-    cred.push(`Produtores de ${c.nome} contrataram ${milhoes(tot)} em crédito rural para a pecuária em ${A}: ${milhoes(cr.custeio)} de custeio e ${milhoes(cr.investimento)} de investimento, segundo o SICOR do Banco Central.`);
-    cred.push(`Dá ${reais(porCab)} por cabeça do rebanho; a mediana das ${ctx.total} cidades desta lista é ${reais(ctx.medianaPorCab)}, então ${c.nome} fica ${porCab > ctx.medianaPorCab * 1.1 ? 'acima' : porCab < ctx.medianaPorCab * 0.9 ? 'abaixo' : 'perto'} ${porCab > ctx.medianaPorCab * 1.1 || porCab < ctx.medianaPorCab * 0.9 ? 'dela' : 'do meio'}.`);
-    if (cr.principal) cred.push(`A linha que mais levou dinheiro foi "${cr.principal.produto.toLowerCase()}", com ${milhoes(cr.principal.valor)}, e houve contrato em ${cr.meses} dos 12 meses.`);
+    const med = ctx.medianaPorCab, lado = porCab > med * 1.1 ? 'acima' : porCab < med * 0.9 ? 'abaixo' : 'perto';
+    cred.push(V('cred', [`Produtores de ${c.nome} contrataram ${milhoes(tot)} em crédito rural para a pecuária em ${A}: ${milhoes(cr.custeio)} de custeio e ${milhoes(cr.investimento)} de investimento, segundo o SICOR do Banco Central.`,
+      `Pelo SICOR, do Banco Central, o crédito rural pecuário contratado em ${c.nome} somou ${milhoes(tot)} em ${A}, sendo ${milhoes(cr.custeio)} em custeio e ${milhoes(cr.investimento)} em investimento.`,
+      `Em ${A}, a pecuária de ${c.nome} tomou ${milhoes(tot)} de crédito rural (${milhoes(cr.custeio)} para custeio, ${milhoes(cr.investimento)} para investimento), conforme o SICOR do Banco Central.`]));
+    cred.push(V('porCab', [`Dá ${reais(porCab)} por cabeça do rebanho; a mediana das ${ctx.total} cidades desta lista é ${reais(med)}, então ${c.nome} fica ${lado} ${lado === 'perto' ? 'do meio' : 'dela'}.`,
+      `Por cabeça, são ${reais(porCab)}. Entre as ${ctx.total} cidades desta lista, a mediana fica em ${reais(med)}, e ${c.nome} está ${lado === 'perto' ? 'perto desse meio' : `${lado} dela`}.`,
+      `Dividido pelo rebanho, o crédito dá ${reais(porCab)} por animal, contra ${reais(med)} na cidade mediana das ${ctx.total} desta lista (${c.nome} fica ${lado === 'perto' ? 'perto do meio' : lado}).`]));
+    const doGrupo = grupo.filter((x) => x.credito).map((x) => (x.credito.custeio + x.credito.investimento) / x.serie[A]).sort((a, b) => a - b);
+    if (doGrupo.length >= 3) {
+      const medUf = doGrupo[Math.floor(doGrupo.length / 2)], r = 1 + doGrupo.filter((v) => v > porCab).length;
+      cred.push(V('credUf', [`Só entre as ${doGrupo.length} cidades de ${ufN} nesta lista, a mediana é ${reais(medUf)} por cabeça, e ${c.nome} é a ${ordF(r)} em crédito por animal.`,
+        `No recorte de ${c.uf}, ${doGrupo.length} cidades da lista, o meio da fila está em ${reais(medUf)} por cabeça; ${c.nome} ocupa o ${ord(r)} lugar nesse critério.`]));
+    }
+    if (cr.principal) cred.push(V('linha', [`A linha que mais levou dinheiro foi "${cr.principal.produto.toLowerCase()}", com ${milhoes(cr.principal.valor)}, e houve contrato em ${cr.meses} dos 12 meses.`,
+      `"${cr.principal.produto.toLowerCase()}" foi a linha com mais recursos (${milhoes(cr.principal.valor)}), e os contratos apareceram em ${cr.meses} dos 12 meses do ano.`,
+      `O maior volume foi para "${cr.principal.produto.toLowerCase()}", ${milhoes(cr.principal.valor)}; ${cr.meses === 12 ? 'todos os 12 meses tiveram contrato' : `${cr.meses} dos 12 meses tiveram contrato`}.`]));
   }
   P.credito = cred;
 
   // Vizinhas
   const maior = [...c.vizinhas].sort((a, b) => b.cabecas - a.cabecas)[0];
+  const prox = [...c.vizinhas].sort((a, b) => a.km - b.km)[0];
   const somaViz = c.vizinhas.reduce((t, v) => t + v.cabecas, 0);
-  P.vizinhas = `As três sedes mais próximas em ${ufN} somam ${n(somaViz)} cabeças; a de maior rebanho é ${maior.nome}, com ${n(maior.cabecas)}, a ${maior.km} km.`;
+  const viz = [V('viz', [`As três sedes mais próximas em ${ufN} somam ${n(somaViz)} cabeças; a de maior rebanho é ${maior.nome}, com ${n(maior.cabecas)}, a ${maior.km} km.`,
+    `${maior.nome} é a vizinha de maior rebanho, com ${n(maior.cabecas)} cabeças a ${maior.km} km; somadas, as três sedes mais próximas chegam a ${n(somaViz)}.`,
+    `Somando as três sedes municipais mais perto de ${c.nome}, são ${n(somaViz)} cabeças; a maior é ${maior.nome} (${n(maior.cabecas)}, ${maior.km} km).`])];
+  if (maior.cabecas > v25) {
+    const razaoViz = maior.cabecas / v25;
+    viz.push(razaoViz >= 1.5
+      ? V('vizMaior', [`${maior.nome} tem ${razaoViz.toLocaleString('pt-BR', { maximumFractionDigits: 1 })} vezes o gado de ${c.nome}.`, `O rebanho de ${maior.nome} equivale a ${razaoViz.toLocaleString('pt-BR', { maximumFractionDigits: 1 })} vezes o de ${c.nome}.`])
+      : V('vizMaior', [`${maior.nome} tem ${n(maior.cabecas - v25)} cabeças a mais que ${c.nome} (${pct(razaoViz - 1)} acima).`, `A diferença para ${maior.nome} é de ${n(maior.cabecas - v25)} cabeças, ${pct(razaoViz - 1)} a mais que ${c.nome}.`]));
+  } else viz.push(V('vizMaior', [`${c.nome} tem mais gado que qualquer uma das três vizinhas: ${n(v25 - maior.cabecas)} cabeças a mais que ${maior.nome}.`, `Nenhuma das três vizinhas alcança ${c.nome}; a maior delas, ${maior.nome}, fica ${n(v25 - maior.cabecas)} cabeças atrás.`]));
+  if (prox.cod !== maior.cod) viz.push(V('prox', [`A sede mais próxima é ${prox.nome}, a ${prox.km} km, com ${n(prox.cabecas)} cabeças.`, `${prox.nome}, a vizinha mais perto (${prox.km} km), contou ${n(prox.cabecas)} cabeças em ${A}.`]));
+  const bloco = somaViz + v25;
+  viz.push(V('bloco', [`Juntas, ${c.nome} e as três vizinhas somam ${n(bloco)} cabeças, ${pct(bloco / uf.serie[A])} do rebanho de ${ufN}.`, `O bloco formado por ${c.nome} e essas três cidades reúne ${n(bloco)} bovinos, ou ${pct(bloco / uf.serie[A])} do gado do estado.`]));
+  P.vizinhas = viz;
 
-  // FAQ com dado da própria cidade
+  // FAQ com dado da própria cidade (a primeira pergunta fica fixa; as outras mudam de ordem e de redação pela cidade)
+  const lider = ctx.liderUf[c.uf];
+  const resto = [
+    V('fq2', [[`${c.nome} tem o maior rebanho de ${ufN}?`, c.rankUf === 1 ? `Sim. Com ${n(v25)} cabeças em ${A}, ${c.nome} lidera ${ufN}, à frente de ${c.abaixo ? `${c.abaixo.nome} (${n(c.abaixo.cabecas)})` : 'todos os outros municípios'}.` : `Não. ${c.nome} é a ${ordF(c.rankUf)} de ${ufN} em ${A}. A líder do estado tem ${n(lider.cabecas)} cabeças: ${lider.nome}.`],
+      [`Qual a posição de ${c.nome} no rebanho de ${ufN}?`, c.rankUf === 1 ? `Primeira. ${c.nome} lidera o estado com ${n(v25)} cabeças em ${A}${c.abaixo ? `; a segunda é ${c.abaixo.nome}, com ${n(c.abaixo.cabecas)}` : ''}.` : `${ord(c.rankUf)} lugar entre ${c.nMunUf} municípios em ${A}. Quem lidera é ${lider.nome}, com ${n(lider.cabecas)} cabeças.`]]),
+    V('fq3', [[`O rebanho de ${c.nome} está crescendo?`, `${var10 >= 0 ? 'Na década, sim' : 'Na década, não'}: ${pctS(var10)} de ${A0} a ${A}. No último ano, de ${A - 1} para ${A}, a variação foi de ${pctS(var1)}.`],
+      [`O gado de ${c.nome} aumentou ou diminuiu?`, `${var10 >= 0 ? 'Aumentou' : 'Diminuiu'} em dez anos: ${pctS(var10)} entre ${A0} e ${A}. Só de ${A - 1} para ${A}, ${pctS(var1)}.`]]),
+    V('fq4', [[`Quantas vacas são ordenhadas em ${c.nome}?`, vac ? `${n(vac)} vacas em ${A}, ${pct(razao)} do rebanho bovino do município${c.leite ? `, com ${n(Math.round(c.leite * 1000))} litros de leite no ano` : ''}.` : `Nenhuma registrada pela PPM em ${A}.`],
+      [`${c.nome} produz leite?`, vac ? `Sim: a PPM de ${A} contou ${n(vac)} vacas ordenhadas, ${pct(razao)} do gado local${c.leite ? `, e ${n(Math.round(c.leite * 1000))} litros no ano` : ''}.` : `A PPM de ${A} não registrou vacas ordenhadas no município.`]]),
+    V('fq5', [[`Quanto crédito rural para pecuária foi contratado em ${c.nome}?`, tot ? `${milhoes(tot)} em ${A} (custeio e investimento da atividade pecuária), pelo SICOR do Banco Central: ${reais(porCab)} por cabeça.` : `Nenhum contrato pecuário com o código do município em ${A}, pelo SICOR.`],
+      [`Quanto o SICOR registra de crédito pecuário em ${c.nome}?`, tot ? `Em ${A}, ${milhoes(tot)} entre custeio e investimento, o que dá ${reais(porCab)} por cabeça de gado.` : `Nenhum contrato pecuário em ${A} com o código do município.`]]),
+  ];
+  const giro = hash('faq') % resto.length;
   P.faq = [
-    [`Quantas cabeças de gado tem ${c.nome}?`, `${n(v25)} cabeças de gado bovino em ${A}, pela Pesquisa da Pecuária Municipal do IBGE (tabela 3939 do SIDRA). Em ${A0} eram ${n(v15)}.`],
-    [`${c.nome} tem o maior rebanho de ${ufN}?`, c.rankUf === 1 ? `Sim. Com ${n(v25)} cabeças em ${A}, ${c.nome} lidera ${ufN}, à frente de ${c.abaixo ? `${c.abaixo.nome} (${n(c.abaixo.cabecas)})` : 'todos os outros municípios'}.` : `Não. ${c.nome} é a ${ordF(c.rankUf)} de ${ufN} em ${A}. A líder do estado tem ${n(ctx.liderUf[c.uf].cabecas)} cabeças: ${ctx.liderUf[c.uf].nome}.`],
-    [`O rebanho de ${c.nome} está crescendo?`, `${var10 >= 0 ? 'Na década, sim' : 'Na década, não'}: ${pctS(var10)} de ${A0} a ${A}. No último ano, de ${A - 1} para ${A}, a variação foi de ${pctS(var1)}.`],
-    [`Quantas vacas são ordenhadas em ${c.nome}?`, vac ? `${n(vac)} vacas em ${A}, ${pct(razao)} do rebanho bovino do município${c.leite ? `, com ${n(Math.round(c.leite * 1000))} litros de leite no ano` : ''}.` : `Nenhuma registrada pela PPM em ${A}.`],
-    [`Quanto crédito rural para pecuária foi contratado em ${c.nome}?`, tot ? `${milhoes(tot)} em ${A} (custeio e investimento da atividade pecuária), pelo SICOR do Banco Central: ${reais(porCab)} por cabeça.` : `Nenhum contrato pecuário com o código do município em ${A}, pelo SICOR.`],
+    [`Quantas cabeças de gado tem ${c.nome}?`, V('fq1', [`${n(v25)} cabeças de gado bovino em ${A}, pela Pesquisa da Pecuária Municipal do IBGE (tabela 3939 do SIDRA). Em ${A0} eram ${n(v15)}.`,
+      `Pela PPM do IBGE (SIDRA, tabela 3939), ${n(v25)} cabeças de gado bovino em ${A}, contra ${n(v15)} em ${A0}.`,
+      `Em ${A}, ${n(v25)} bovinos, segundo a tabela 3939 do SIDRA (Pesquisa da Pecuária Municipal, IBGE); em ${A0}, ${n(v15)}.`])],
+    ...resto.slice(giro), ...resto.slice(0, giro),
   ];
   return { P, v25, v15, var10, var1, varUf, cagr, fatia, razao, tot, porCab, pico, classe };
 }
 
 // Texto que o portão mede: o que é da cidade (sem menu, rodapé, calculadora, listas de link e chamadas fixas).
 function textoProprio(P) {
-  return [P.resposta, ...P.dezAnos, ...P.posicao, ...P.leite, ...P.credito, P.vizinhas, ...P.faq.flat()].join(' ');
+  return [P.resposta, ...P.dezAnos, ...P.posicao, ...P.leite, ...P.credito, ...P.vizinhas, ...P.faq.flat()].join(' ');
 }
 const tokens = (t) => t.toLowerCase().normalize('NFC').replace(/[“”"(),;:!?]/g, ' ').replace(/(\d)\.(\d)/g, '$1$2').replace(/\.(\s|$)/g, ' ').split(/\s+/).filter(Boolean);
 const palavras = (t) => tokens(t).filter((w) => /\p{L}/u.test(w)).length;
@@ -256,7 +340,7 @@ ${ps(P.leite)}
 ${ps(P.credito)}
 
       <h2 id="vizinhas">Cidades vizinhas</h2>
-      <p>${esc(P.vizinhas)}</p>
+${ps(P.vizinhas)}
       <div class="gd-vizinhas">${vizinhas}</div>
 
       <div class="cta-artigo"><p><strong>${n(t.v25)} cabeças em ${esc(c.nome)}. Quantas são as suas?</strong><br>Brinco, pesagem, vacina, GTA e o caixa da fazenda no FINAGRO, no celular e no computador. Grátis para sempre, sem cartão.</p><a class="botao botao--cheio" href="${utm}">Controlar meu rebanho ${seta}</a></div>
