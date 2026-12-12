@@ -244,7 +244,9 @@ for (const p of [...TODAS, { caminho: '/404' }]) {
   const titulo = semTags((html.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '');
   const descricao = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '';
   html = preencher(html, 'cabeca', cabeca(p.caminho, titulo, descricao, p.captacao));
-  html = preencher(html, 'topo', topo(p.caminho === '/' || p.heroi));
+  // Página de SEO clonada (main com data-molde) tem hero de tela inteira: o topo nasce estendido e vira cápsula ao rolar,
+  // como na página inicial. As outras internas continuam nascendo na cápsula.
+  html = preencher(html, 'topo', topo(p.caminho === '/' || p.heroi || /<main[^>]*data-molde=/.test(html)));
   if (p.captacao) html = preencher(html, 'cap-planos', capPlanos());
   html = preencher(html, 'rodape', rodape());
   if (p.caminho === '/') html = preencher(html, 'faq', faq(PERGUNTAS));

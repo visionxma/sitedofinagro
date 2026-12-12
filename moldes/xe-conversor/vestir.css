@@ -1,0 +1,249 @@
+/* vestir.css — molde xe-conversor (03/11/2026): a marca FINAGRO sobre a estrutura da xe.com/currencyconverter.
+   Só vale na rota publicada (o [data-molde] do <main>); a prova no modo origem não carrega este arquivo.
+   O que troca: cor papel por papel (azul da xe → verdes do FINAGRO; preto das faixas escuras → verde-noite),
+   a família de letra (Zalando Sans → Afacad Flux; IBM Plex → Outfit) e as peças próprias do guia (mx-*).
+   Tamanho de letra, espaçamento e ordem das seções continuam os da xe, salvo o teto de vão da doutrina. */
+
+/* ---------- cor: os tokens da xe apontando para os do FINAGRO (mesmo elemento, especificidade 0,2,0) ---------- */
+.mx-xe-conversor[data-molde] {
+  --color-blue-850: #012a00;
+  --color-blue-800: var(--verde-fundo);
+  --color-blue-700: #035c01;
+  --color-blue-500: var(--verde-vivo);
+  --color-blue: var(--verde-botao);
+  --color-xe-primary-450: #036b01;
+  --color-xe-primary-500: var(--verde-botao);
+  --color-xe-primary-600: #025a00;
+  --color-xe-primary-900: var(--verde-fundo);
+  --color-greyblue-100: #e9f4e8;
+  --color-gray-150: #f3f8f2;
+  --color-black: #0b1f09;
+  --atlas-content-stays-black: #0b1f09;
+  --atlas-surface-level-02: #edf5eb;
+  --atlas-surface-brand: var(--verde);
+  --atlas-stroke-base: #dbe6d9;
+  --atlas-content-secondary: var(--tinta-3);
+  --sh-string: #c9f5c6;
+  hyphens: manual;
+  /* palavra sem espaço (endereço de fonte, código) quebra em qualquer ponto em vez de abrir rolagem lateral */
+  overflow-wrap: anywhere;
+}
+.mx-xe-conversor[data-molde] * { hyphens: manual !important; }
+
+/* ---------- letra: as variáveis do next/font da xe apontando para as famílias do site ---------- */
+.mx-xe-conversor[data-molde] .__variable_7f08ea { --font-zalando: var(--f-texto); }
+.mx-xe-conversor[data-molde] .__variable_7dcaba { --font-ibm-plex: var(--f-titulo); }
+.mx-xe-conversor[data-molde] .__variable_8e9900 { --font-ibm-plex-serif: var(--f-titulo); --font-serif: var(--f-titulo); }
+.mx-xe-conversor[data-molde] .__className_7f08ea { font-family: var(--f-texto); }
+/* a IBM Plex da xe aperta −0,05em; a Outfit, mais larga no desenho, fica legível em −0,02em */
+.mx-xe-conversor[data-molde] :is(.section-heading, .heading-mixed-font :is(h1, h2, h3)) { letter-spacing: -.02em; font-weight: 600; }
+.mx-xe-conversor[data-molde] .heading-mixed-font em { font-family: inherit; font-style: normal; font-weight: inherit; color: var(--verde); }
+.mx-xe-conversor[data-molde] .mx-heroi h1 { font-family: var(--f-titulo); letter-spacing: -.02em; }
+
+/* ---------- herói: cobre a tela, abaixo do cabeçalho fixo do site, conteúdo no centro ---------- */
+.mx-xe-conversor[data-molde] .mx-heroi { display: flex; flex-direction: column; justify-content: center; min-height: 100svh; padding-top: var(--topo-h); }
+.mx-xe-conversor[data-molde] .mx-heroi__miolo { width: 100%; }
+.mx-xe-conversor[data-molde] .mx-migalhas ol { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 .5rem; margin: 0; padding: 0; list-style: none; font-size: 15px; color: #cfe3cc; }
+.mx-xe-conversor[data-molde] .mx-migalhas li { display: inline-flex; align-items: center; gap: .5rem; }
+.mx-xe-conversor[data-molde] .mx-migalhas li + li::before { content: "/"; opacity: .55; }
+.mx-xe-conversor[data-molde] .mx-migalhas a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: underline; text-underline-offset: .25em; text-decoration-color: rgba(233, 244, 232, .45); }
+.mx-xe-conversor[data-molde] .mx-tipo { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .5rem; margin: 0 0 1rem; font-size: 15px; }
+.mx-xe-conversor[data-molde] .mx-tipo span { padding: .25rem .75rem; border-radius: 999px; background: var(--verde-luz); color: var(--verde-fundo); font-weight: 700; }
+.mx-xe-conversor[data-molde] .mx-tipo a { display: inline-flex; align-items: center; min-height: 44px; color: #cfe3cc; text-decoration: underline; text-underline-offset: .25em; }
+.mx-xe-conversor[data-molde] .mx-resposta { max-width: 52rem; margin-inline: auto; }
+.mx-xe-conversor[data-molde] .mx-resposta .resposta__pergunta { margin: 0 0 .5rem; font: 600 clamp(1.125rem, 1rem + .6vw, 1.5rem)/1.3 var(--f-titulo); color: var(--verde-luz); }
+.mx-xe-conversor[data-molde] .mx-resposta p { margin: 0; font-size: clamp(1.0625rem, 1rem + .3vw, 1.25rem); line-height: 1.5; font-weight: 400; color: #e9f4e8; }
+.mx-xe-conversor[data-molde] .mx-resposta strong { color: #fff; font-weight: 700; }
+
+/* ---------- calculadora (o cartão branco da xe) ---------- */
+.mx-xe-conversor[data-molde] .mx-calc-titulo { margin: 0 0 1rem; font: 700 1.25rem/1.3 var(--f-titulo); color: var(--tinta); text-align: left; }
+.mx-xe-conversor[data-molde] .amount-input { flex: 1 1 auto; min-width: 0; }
+.mx-xe-conversor[data-molde] .mx-entrada { width: 100%; min-width: 0; min-height: 44px; font: inherit; color: var(--tinta); appearance: textfield; }
+.mx-xe-conversor[data-molde] .mx-entrada::-webkit-inner-spin-button, .mx-xe-conversor[data-molde] .mx-entrada::-webkit-outer-spin-button { appearance: none; margin: 0; }
+.mx-xe-conversor[data-molde] .mx-saida { font: inherit; color: var(--tinta); font-variant-numeric: tabular-nums; }
+/* o seletor do tipo fica no lugar do "USD - US Dollar ⌄" da xe: a sigla, o nome escolhido e a seta da xe por cima */
+.mx-xe-conversor[data-molde] .mx-moeda { position: relative; max-width: 55%; }
+.mx-xe-conversor[data-molde] .mx-moeda > div { flex: 0 0 auto; }
+.mx-xe-conversor[data-molde] .mx-moeda > svg { order: 2; margin-left: -1.75rem; pointer-events: none; color: var(--tinta-2); }
+.mx-xe-conversor[data-molde] .mx-seletor { order: 1; min-width: 0; max-width: 100%; min-height: 44px; padding: .5rem 2rem .5rem .375rem; border: 0; border-radius: 10px; background: transparent; font: 600 17px/1.2 var(--f-texto); color: var(--tinta); appearance: none; cursor: pointer; text-overflow: ellipsis; }
+.mx-xe-conversor[data-molde] .mx-seletor:focus-visible { outline: 3px solid var(--verde-vivo); outline-offset: 0; }
+.mx-xe-conversor[data-molde] .mx-aviso { font-size: 15px; line-height: 1.45; }
+.mx-xe-conversor[data-molde] .mx-aviso a { color: inherit; text-decoration: underline; }
+
+/* ---------- siglas no lugar das bandeiras (o mesmo círculo da xe) ---------- */
+.mx-xe-conversor[data-molde] .mx-sigla { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; border-radius: 50%; background: var(--verde-fundo); color: var(--verde-luz); font: 700 10px/1 var(--f-titulo); letter-spacing: -.01em; white-space: nowrap; }
+.mx-xe-conversor[data-molde] :is(.mx-faixa, .mx-destinos) .mx-sigla { width: 100%; height: 100%; }
+@media (min-width: 48rem) { .mx-xe-conversor[data-molde] .mx-faixa .mx-sigla { font-size: 12px; } }
+
+/* ---------- tabelas de conversão ---------- */
+.mx-xe-conversor[data-molde] .mx-bloco-tabela + .mx-bloco-tabela { margin-top: 2.5rem; }
+.mx-xe-conversor[data-molde] .mx-legenda { margin: 0 0 .75rem; font-size: 16px; line-height: 1.5; color: var(--tinta-2); text-align: center; }
+.mx-xe-conversor[data-molde] .mx-linha a { min-height: 44px; }
+.mx-xe-conversor[data-molde] .mx-nota { font-size: 15px; }
+@media (max-width: 47.99rem) {
+  /* A xe dá 100 px ao nome e 30 % (mín. 80 px) a cada valor: com três colunas de valor a linha pedia 474 px em 342.
+     No celular a tabela continua tabela (a composição do computador): nome curto, valores divididos por igual,
+     a ação só com o ícone, num alvo de 44 px. */
+  .mx-xe-conversor[data-molde] .mx-faixa .mx-tr > span { flex: 1 1 0; min-width: 0; padding-inline: 2px !important; white-space: nowrap; }
+  /* o nome ("10 alq", "Norte") leva o círculo + a sigla: 5,5rem; os valores dividem o resto; a ação, 48 px */
+  .mx-xe-conversor[data-molde] .mx-faixa .mx-tr > span:first-child { flex: 0 0 5.5rem; padding-left: 8px !important; }
+  .mx-xe-conversor[data-molde] .mx-faixa .mx-tr > span:last-child { flex: 0 0 48px; justify-content: center; }
+  .mx-xe-conversor[data-molde] .mx-faixa .mx-tr > span:first-child .gap-2\.5 { gap: 6px; }
+  /* a faixa-base não tem a coluna de ação: o último valor divide igual e reserva os 48 px dela no recuo, alinhado às linhas */
+  .mx-xe-conversor[data-molde] .mx-tabela-xe tbody:first-of-type .mx-tr > span:last-child { flex: 1 1 0; padding-right: 50px !important; }
+  .mx-xe-conversor[data-molde] .mx-tabela-xe thead .mx-tr > span { white-space: normal; }
+  .mx-xe-conversor[data-molde] .mx-faixa .mx-tr > span:first-child > span { min-width: 0; }
+  .mx-xe-conversor[data-molde] .mx-linha a { width: 44px; min-width: 44px; padding: 0; }
+  .mx-xe-conversor[data-molde] .mx-tabela-xe thead :is(.truncate, span) { white-space: normal; overflow: visible; text-overflow: clip; }
+  .mx-xe-conversor[data-molde] .mx-tabela-xe thead .mx-faixa { padding-block: .5rem; }
+  .mx-xe-conversor[data-molde] .mx-tabela-xe .mx-base-valor { font-size: 15px; }
+}
+
+/* ---------- faixas de chamada (1 e 10): o campo do FINAGRO sob um véu verde reto, no lugar das ondas da xe ---------- */
+.mx-xe-conversor[data-molde] .mx-banda {
+  background-color: var(--verde-fundo);
+  background-image: linear-gradient(rgba(1, 42, 0, .86), rgba(1, 42, 0, .86)), url(/assets/heroi/pasto-1280.webp);
+  background-image: linear-gradient(rgba(1, 42, 0, .86), rgba(1, 42, 0, .86)), image-set(url(/assets/heroi/pasto-1280.avif) type("image/avif"), url(/assets/heroi/pasto-1280.webp) type("image/webp"));
+}
+.mx-xe-conversor[data-molde] .mx-banda-titulo { margin: 0; font-family: var(--f-titulo); font-weight: 600; letter-spacing: -.02em; }
+.mx-xe-conversor[data-molde] .mx-banda p.text-base { margin: 0; }
+
+/* ---------- 3: o app (texto, lista, lojas e QR à esquerda; a foto da lavoura com a tela real à direita) ---------- */
+.mx-xe-conversor[data-molde] .mx-forte { color: #fff; font-weight: 600; }
+.mx-xe-conversor[data-molde] .mx-lista-app { display: grid; gap: .625rem; margin: 0; padding: 0; list-style: none; }
+.mx-xe-conversor[data-molde] .mx-lista-app li { position: relative; padding-left: 1.75rem; font-size: 17px; line-height: 1.5; color: rgba(255, 255, 255, .8); }
+.mx-xe-conversor[data-molde] .mx-lista-app li::before { content: ""; position: absolute; left: 0; top: .35em; width: 1.125rem; height: 1.125rem; border-radius: 50%; background: var(--verde-luz) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='%23014b00' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 72% no-repeat; }
+.mx-xe-conversor[data-molde] .mx-lista-app strong { color: #fff; }
+.mx-xe-conversor[data-molde] .mx-loja { display: inline-flex; align-items: center; min-height: 54px; }
+.mx-xe-conversor[data-molde] .mx-loja--web { justify-content: center; padding: 0 1.5rem; border: 1px solid rgba(255, 255, 255, .5); border-radius: 12px; color: #fff; font: 600 16px/1 var(--f-texto); text-decoration: none; transition: background-color .16s ease-out, transform .16s cubic-bezier(.22, 1, .36, 1); }
+.mx-xe-conversor[data-molde] .mx-loja--web:active { transform: scale(.98); }
+@media (hover: hover) and (pointer: fine) { .mx-xe-conversor[data-molde] .mx-loja--web:hover { background: rgba(255, 255, 255, .1); } }
+.mx-xe-conversor[data-molde] .mx-qr-link { display: block; padding: 8px; border-radius: 12px; background: #fff; line-height: 0; }
+.mx-xe-conversor[data-molde] .mx-qr-link svg { display: block; width: 100%; height: auto; }
+.mx-xe-conversor[data-molde] .mx-qr-legenda { margin-top: .5rem; font-size: 14px; color: rgba(255, 255, 255, .7); }
+.mx-xe-conversor[data-molde] .mx-palco { position: relative; display: grid; place-items: center; aspect-ratio: 1; }
+.mx-xe-conversor[data-molde] .mx-palco > picture, .mx-xe-conversor[data-molde] .mx-palco > .celular { grid-area: 1 / 1; }
+.mx-xe-conversor[data-molde] .mx-palco > picture { width: 100%; height: 100%; }
+.mx-xe-conversor[data-molde] .mx-palco__foto { display: block; width: 100%; height: 100%; object-fit: cover; }
+.mx-xe-conversor[data-molde] .mx-palco > .celular { display: block; position: relative; z-index: 1; width: min(42%, 15rem); --celular-w: min(42%, 15rem); }
+
+/* ---------- 4: os quatro tamanhos (a figura do alqueire no lugar das ilustrações da xe) ---------- */
+.mx-xe-conversor[data-molde] .mx-ferramentas svg.mx-quadrados { width: 100%; height: auto; color: var(--tinta); }
+.mx-xe-conversor[data-molde] .mx-quadrados--alto { display: none; }
+.mx-xe-conversor[data-molde] .mx-q rect { stroke: var(--verde-fundo); stroke-width: 2; }
+.mx-xe-conversor[data-molde] .mx-q--0 rect { fill: #d6ebd2; }
+.mx-xe-conversor[data-molde] .mx-q--1 rect { fill: #a9dca3; }
+.mx-xe-conversor[data-molde] .mx-q--2 rect { fill: #7fd67a; }
+.mx-xe-conversor[data-molde] .mx-q--3 rect { fill: var(--verde-luz); }
+.mx-xe-conversor[data-molde] .mx-q__nome { fill: var(--tinta-2); font: 500 20px var(--f-texto); }
+.mx-xe-conversor[data-molde] .mx-q__ha { fill: var(--verde-fundo); font: 700 22px var(--f-titulo); }
+.mx-xe-conversor[data-molde] .mx-quadrados--alto :is(.mx-q__nome, .mx-q__ha) { font-size: 17px; }
+.mx-xe-conversor[data-molde] .mx-quadrado { width: 100%; height: auto; align-self: center; }
+.mx-xe-conversor[data-molde] .mx-quadrado__todo { fill: #fff; stroke: #a9c9a4; stroke-width: 2; stroke-dasharray: 6 6; }
+.mx-xe-conversor[data-molde] .mx-quadrado__parte { fill: var(--verde-luz); stroke: var(--verde-fundo); stroke-width: 2.5; }
+.mx-xe-conversor[data-molde] .mx-quadrado__num { fill: var(--verde-fundo); font: 800 22px var(--f-titulo); }
+.mx-xe-conversor[data-molde] .mx-ferramentas a { min-height: 44px; color: var(--verde-botao); }
+.mx-xe-conversor[data-molde] .mx-destaque-xe { display: flex; align-items: flex-start; gap: .75rem; max-width: 52rem; margin: 3rem auto 0; padding: 1rem 1.25rem; border-radius: 16px; background: var(--atlas-surface-level-02); color: var(--tinta); font-size: 17px; line-height: 1.55; }
+.mx-xe-conversor[data-molde] .mx-destaque-xe__icone { flex: 0 0 auto; width: 22px; height: 22px; margin-top: .1em; color: var(--verde); }
+
+/* ---------- 5: como calcular (passos, exemplo, a conta na janela de código, fontes) ---------- */
+.mx-xe-conversor[data-molde] .mx-passos { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; counter-reset: passo; }
+.mx-xe-conversor[data-molde] .mx-passos li { position: relative; padding-left: 2.75rem; font-size: 17px; line-height: 1.5; color: rgba(255, 255, 255, .82); counter-increment: passo; }
+.mx-xe-conversor[data-molde] .mx-passos li::before { content: counter(passo); position: absolute; left: 0; top: -.1em; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--verde-luz); color: var(--verde-fundo); font: 700 1rem/1 var(--f-titulo); }
+.mx-xe-conversor[data-molde] .mx-passos strong, .mx-xe-conversor[data-molde] .mx-exemplo strong { color: #fff; }
+.mx-xe-conversor[data-molde] .mx-exemplo { margin: 1.25rem 0 0; padding: .875rem 1rem; border-radius: 14px; background: rgba(95, 227, 90, .1); color: #e9f4e8; font-size: 17px; line-height: 1.5; }
+.mx-xe-conversor[data-molde] .mx-fonte { display: inline-flex; align-items: center; min-height: 44px; color: rgba(255, 255, 255, .85); font-size: 16px; text-decoration: underline; text-underline-offset: .25em; text-decoration-color: rgba(255, 255, 255, .35); }
+@media (hover: hover) and (pointer: fine) { .mx-xe-conversor[data-molde] .mx-fonte:hover { color: var(--verde-luz); } }
+
+/* ---------- 6: perguntas (os cartões empilhados da xe; o da frente leva o FAQ) ---------- */
+.mx-xe-conversor[data-molde] .mx-placa { object-fit: cover; }
+.mx-xe-conversor[data-molde] .mx-nota-valor { font: 700 20px/1 var(--f-titulo); color: var(--verde); }
+.mx-xe-conversor[data-molde] .mx-faq { display: grid; text-align: left; }
+.mx-xe-conversor[data-molde] .mx-faq details { border-bottom: 1px solid var(--atlas-stroke-base); }
+.mx-xe-conversor[data-molde] .mx-faq details:last-of-type { border-bottom: 0; }
+.mx-xe-conversor[data-molde] .mx-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 56px; padding: .875rem 0; list-style: none; cursor: pointer; font: 600 clamp(1.0625rem, 1rem + .3vw, 1.25rem)/1.35 var(--f-titulo); color: var(--tinta); }
+.mx-xe-conversor[data-molde] .mx-faq summary::-webkit-details-marker { display: none; }
+.mx-xe-conversor[data-molde] .mx-faq summary::after { content: ""; flex: 0 0 auto; width: 32px; height: 32px; border-radius: 50%; background: var(--atlas-surface-level-02) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 3v10M3 8h10' stroke='%23014b00' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / 14px no-repeat; transition: transform .2s cubic-bezier(.22, 1, .36, 1); }
+.mx-xe-conversor[data-molde] .mx-faq details[open] summary::after { transform: rotate(45deg); }
+.mx-xe-conversor[data-molde] .mx-faq details p { margin: 0 0 1rem; font-size: 17px; line-height: 1.6; color: var(--tinta-2); }
+.mx-xe-conversor[data-molde] .mx-faq-oculta { display: none; }
+.mx-xe-conversor[data-molde] .mx-faq-mais[hidden] { display: none; }
+.mx-xe-conversor[data-molde] .mx-faq-mais { min-height: 48px; }
+.mx-xe-conversor[data-molde] .mx-faq-mais [data-n] { margin-left: .25rem; font-variant-numeric: tabular-nums; }
+
+/* ---------- 9: outras medidas ---------- */
+.mx-xe-conversor[data-molde] .mx-titulo-destinos { margin: 0 0 1.5rem; font-family: var(--f-titulo); font-weight: 600; font-size: var(--text-3xl); line-height: var(--text-3xl--line-height); letter-spacing: -.02em; }
+@media (min-width: 48rem) { .mx-xe-conversor[data-molde] .mx-titulo-destinos { font-size: var(--text-5xl); line-height: var(--text-5xl--line-height); } }
+.mx-xe-conversor[data-molde] .mx-destinos a { min-height: 52px; }
+.mx-xe-conversor[data-molde] .mx-destinos .text-sm { font-size: 16px; }
+.mx-xe-conversor[data-molde] .mx-oculto { display: none; }
+
+/* ---------- botões: toque, foco, e a cor que escurece no hover (nunca clareia) ---------- */
+.mx-xe-conversor[data-molde] :is(a, button, summary, select, input):focus-visible { outline: 3px solid var(--verde-vivo); outline-offset: 3px; }
+.mx-xe-conversor[data-molde] .mx-escura :is(a, button):focus-visible, .mx-xe-conversor[data-molde] :is(.mx-banda, .mx-heroi) > div :is(a, button):focus-visible { outline-color: var(--verde-luz); }
+.mx-xe-conversor[data-molde] :is(.rounded-full.inline-flex, .mx-faq-mais):active { transform: scale(.98); }
+
+/* ---------- teto de vão (120 px no computador, 72 no celular; doutrina, 31/10/2026) ----------
+   A xe respira 128 px nas faixas (md:pt-32/pb-32) e na seção do app (md:pt-32); no ar, 96. A prova (modo origem)
+   continua com o da xe. */
+@media (min-width: 48rem) {
+  .mx-xe-conversor[data-molde] .mx-banda { padding-block: 96px; }
+  .mx-xe-conversor[data-molde] [data-mx-secao="3"] { padding-top: 96px; }
+}
+@media (max-width: 47.99rem) {
+  .mx-xe-conversor[data-molde] :is([data-mx-secao="2"], [data-mx-secao="4"], [data-mx-secao="5"]) { padding-block: 56px; }
+  .mx-xe-conversor[data-molde] [data-mx-secao="7"] > div { padding-block: 56px; gap: 40px; }
+  .mx-xe-conversor[data-molde] [data-mx-secao="9"] .mt-20 { margin-top: 32px; }
+  .mx-xe-conversor[data-molde] [data-mx-secao="9"] .pt-12 { padding-top: 32px; }
+  .mx-xe-conversor[data-molde] [data-mx-secao="5"] { gap: 48px; }
+  .mx-xe-conversor[data-molde] [data-mx-secao="5"] > div { gap: 48px; }
+  .mx-xe-conversor[data-molde] .mx-faq-cartao { padding: 1.25rem 1.25rem .5rem; }
+  /* o quadro 4:3 do celular leva a figura em 2×2 (a fileira de quatro deixava o rótulo com 8 px) */
+  .mx-xe-conversor[data-molde] .mx-quadrados--largo { display: none; }
+  .mx-xe-conversor[data-molde] .mx-ferramentas svg.mx-quadrados--alto { display: block; width: auto; height: 100%; max-width: 100%; margin-inline: auto; }
+  /* os quatro cartões de tamanho ficam lado a lado, 2 + 2, como no computador; o da figura geral ocupa a largura */
+  .mx-xe-conversor[data-molde] .mx-ferramentas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 12px; }
+  .mx-xe-conversor[data-molde] .mx-ferramentas > :first-child { grid-column: 1 / -1; }
+  .mx-xe-conversor[data-molde] .mx-ferramentas > :not(:first-child) h3 p { margin-bottom: .25rem; }
+  .mx-xe-conversor[data-molde] .mx-ferramentas > :not(:first-child) .mt-5 { margin-top: .75rem; }
+}
+/* ---------- acertos medidos na foto do vestido (03/11/2026) ---------- */
+/* a seta de lista só onde HÁ lista: no "Em hectares" e na faixa-base da tabela o valor é fixo (botão cumpre o nome) */
+.mx-xe-conversor[data-molde] .mx-moeda:not(:has(.mx-seletor)) > svg,
+.mx-xe-conversor[data-molde] .mx-tabela-xe tbody:first-of-type .mx-tr > span:first-child svg { display: none; }
+/* botão principal das faixas: o preto da xe vira o verde de ação (branco 5,6:1), escurece no hover */
+.mx-xe-conversor[data-molde] .mx-banda a.bg-black { background: var(--verde-botao); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .22); }
+.mx-xe-conversor[data-molde] .mx-banda a.bg-black:hover { background: #025a00; }
+/* seção 7: parágrafo, lista e parágrafo com respiro e marcador */
+.mx-xe-conversor[data-molde] [data-mx-secao="7"] :is(p, ul) + :is(p, ul) { margin-top: .875rem; }
+.mx-xe-conversor[data-molde] [data-mx-secao="7"] ul { display: grid; gap: .375rem; margin-bottom: 0; padding: 0; list-style: none; }
+.mx-xe-conversor[data-molde] [data-mx-secao="7"] li { position: relative; padding-left: 1.25rem; }
+.mx-xe-conversor[data-molde] [data-mx-secao="7"] li::before { content: ""; position: absolute; left: .25rem; top: .68em; width: 6px; height: 6px; border-radius: 50%; background: var(--verde-luz); }
+.mx-xe-conversor[data-molde] [data-mx-secao="7"] :is(p, li) a { color: #fff; text-decoration: underline; text-underline-offset: .2em; text-decoration-color: rgba(95, 227, 90, .7); }
+/* cartões dos tamanhos: o texto de apoio no piso de leitura */
+.mx-xe-conversor[data-molde] .mx-ferramentas .max-w-130 p { font-size: 16px; line-height: 1.55; }
+.mx-xe-conversor[data-molde] .mx-nota-valor { white-space: nowrap; }
+/* nove destinos: 3 × 3 no computador (a fileira de 4 deixava um sozinho) */
+@media (min-width: 64rem) { .mx-xe-conversor[data-molde] .mx-destinos:has(> :nth-child(9):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 47.99rem) {
+  /* o tipo escolhido inteiro ("Paulista", "Do norte"): o número digitado precisa de pouco */
+  .mx-xe-conversor[data-molde] .mx-moeda { max-width: 68%; }
+  /* par de botões lado a lado, como no computador */
+  .mx-xe-conversor[data-molde] .mx-heroi .flex-col-reverse { flex-direction: row-reverse; }
+  .mx-xe-conversor[data-molde] .mx-heroi .flex-col-reverse > a,
+  .mx-xe-conversor[data-molde] .mx-banda .gap-3 > a { flex: 1 1 0; min-width: 0; width: auto; padding-inline: 12px; }
+  .mx-xe-conversor[data-molde] .mx-banda .gap-3 { flex-direction: row; width: 100%; }
+  /* a ficha do valor dentro da foto (o deslocamento de 90 px da xe a jogava para fora do quadro menor) */
+  .mx-xe-conversor[data-molde] .mx-ficha { top: auto; bottom: 1rem; left: 1rem; translate: none !important; }
+  /* destinos curtos: 2 colunas, o nome quebra em vez de cortar */
+  .mx-xe-conversor[data-molde] .mx-destinos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .mx-xe-conversor[data-molde] .mx-destinos a { padding: .625rem .75rem; gap: .5rem; }
+  .mx-xe-conversor[data-molde] .mx-destinos .truncate { white-space: normal; overflow: visible; text-overflow: clip; font-size: 16px; line-height: 1.3; }
+}
+/* janela de código (seção 5): o cinza translúcido da xe dava 4,18:1 no endereço e nas abas inativas; sobe para leitura */
+.mx-xe-conversor[data-molde] { --sh-sign: #ffffffc7; --sh-line-number: #ffffff99; --sh-comment: #b9f0b4; --sh-identifier: #d6f5d3; }
+.mx-xe-conversor[data-molde] .mx-escura .font-mono.text-\[11px\] { color: rgb(255 255 255 / .8); font-size: 12px; }
+.mx-xe-conversor[data-molde] .mx-escura .font-mono.cursor-pointer { color: rgb(255 255 255 / .8); }
+@media (prefers-reduced-motion: reduce) {
+  .mx-xe-conversor[data-molde] .mx-faq summary::after, .mx-xe-conversor[data-molde] .mx-loja--web { transition: none; }
+}
