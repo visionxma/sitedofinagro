@@ -1,0 +1,20 @@
+/* ponte.css — molde xe-conversor (02/11/2026)
+   O que a marcação do molde precisa para vestir a pele da xe nos DOIS modos (origem, na prova; vestido, no ar).
+   A xe monta a tabela de taxas com <div> em flex; o molde usa <table> de verdade (a tabela do guia é dado e
+   leitor de tela lê como tabela), com as mesmas classes nas linhas e células. */
+
+/* O aparelho do chassi (o .celular) volta a ter o estilo da camada do site: o reset do molde o apagava. */
+:where(.mx-xe-conversor .celular, .mx-xe-conversor .celular *, .mx-xe-conversor .celular ::before, .mx-xe-conversor .celular ::after) { all: revert-layer; }
+
+/* Tabela: a <table> e os grupos viram bloco (linha em flex dentro de layout de tabela mede pelo conteúdo e
+   estoura no celular); a <tr> já é flex pela classe; o invólucro .mx-tr some e as células ficam filhas da faixa. */
+.mx-xe-conversor .mx-tabela-xe,
+.mx-xe-conversor .mx-tabela-xe > thead,
+.mx-xe-conversor .mx-tabela-xe > tbody { display: block; width: 100%; border-collapse: separate; border-spacing: 0; }
+.mx-xe-conversor .mx-tr { display: contents; }
+:where(.mx-xe-conversor .mx-tabela-xe) :is(th, td) { font-weight: inherit; text-align: inherit; vertical-align: middle; }
+/* A zebra da xe é `even:[&>div:first-child]:bg-gray-150` (linha par → a primeira <div>); aqui a faixa é a <td>. */
+.mx-xe-conversor .mx-linhas > .mx-linha:nth-child(even) > .mx-faixa { background-color: var(--color-gray-150); }
+
+/* A seta do seletor de moeda no topo e o "=" de troca não são botão no molde: sem cursor de clique. */
+.mx-xe-conversor .mx-troca { cursor: default; }
