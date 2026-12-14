@@ -1,0 +1,16 @@
+{
+  "url": "https://www.xe.com/currencyconverter/",
+  "quando": "2026-11-02T23:12:27.922Z",
+  "larguras": {
+    "390": {
+      "altura": 10555,
+      "cortada": false
+    },
+    "1440": {
+      "altura": 9349,
+      "cortada": false
+    }
+  },
+  "folhas": 7,
+  "secoesHtml": 7
+}

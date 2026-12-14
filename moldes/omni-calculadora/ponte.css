@@ -1,0 +1,23 @@
+/* ponte.css — molde omni-calculadora (03/11/2026)
+   O que a marcação do molde precisa para vestir a pele da Omni nos DOIS modos (origem, na prova; vestido, no ar).
+   A Omni monta os acordeões ("Based on 2 sources", "Related calculators") com o Accordion do MUI e script; o molde
+   usa <details>/<summary> com as mesmas classes, que abre sem script. */
+
+/* A regra do <html> da Omni (overflow-y: scroll) caiu na raiz do molde pelo escopo: numa <main> isso vira caixa de
+   rolagem própria e a calculadora deixa de ficar presa na tela ao rolar (o sticky passa a contar dentro da caixa). */
+.mx-omni-calculadora { overflow-y: visible; }
+
+/* O <summary> faz o papel do <h3 class="MuiAccordion-heading">: bloco, sem o triângulo do navegador. */
+.mx-omni-calculadora details > summary { display: block; list-style: none; cursor: pointer; }
+.mx-omni-calculadora details > summary::-webkit-details-marker { display: none; }
+.mx-omni-calculadora details > summary :is(.css-95xv7f, .css-q7mezt) { transition: transform 200ms cubic-bezier(.22,1,.36,1); }
+.mx-omni-calculadora details:not([open]) > summary .css-4ggmbg .css-q7mezt { transform: rotate(180deg); }
+.mx-omni-calculadora details[open] > summary .css-95xv7f { transform: rotate(180deg); }
+
+/* A coluna de anúncio da direita (rightAd) é a vaga do cartão lateral; abaixo de 584 px a grade da Omni só tem a
+   área 'content', e um item numa área que não existe abre colunas implícitas (rolagem lateral): sai. */
+.mx-omni-calculadora .mx-lado { grid-area: rightAd; min-width: 0; }
+@media (max-width: 583.98px) { .mx-omni-calculadora .mx-lado { display: none; } }
+
+/* O <select> da unidade fica por cima do rótulo ("ac", "kg"), como na Omni; sem opções no molde, não abre. */
+.mx-omni-calculadora .css-jzzixk > select:empty { pointer-events: none; }
