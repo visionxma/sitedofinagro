@@ -1,0 +1,170 @@
+{
+  "imagens": [
+    {
+      "src": "https://cache.omnicalculator.com/v2/images/logos/omni-logo-horizontal.svg",
+      "alt": "Omni Calculator logo",
+      "w": 204,
+      "h": 20,
+      "caixa": [
+        184,
+        18
+      ]
+    },
+    {
+      "src": "https://cache.omnicalculator.com/v2/images/logos/insights-logo-horizontal.svg",
+      "alt": "Omni Calculator Insights logo",
+      "w": 75,
+      "h": 21,
+      "caixa": [
+        64,
+        18
+      ]
+    },
+    {
+      "src": "https://uploads-cdn.omnicalculator.com/people/wojtek.jpg?width=200&height=200&format=webp",
+      "alt": "Portrait of the calculator's author",
+      "w": 200,
+      "h": 200,
+      "caixa": [
+        52,
+        52
+      ]
+    },
+    {
+      "src": "https://uploads-cdn.omnicalculator.com/people/wojtek.jpg?width=300&height=300&format=jpeg",
+      "alt": "Wojciech Sas",
+      "w": 0,
+      "h": 0,
+      "caixa": [
+        0,
+        0
+      ]
+    },
+    {
+      "src": "https://uploads-cdn.omnicalculator.com/people/steve.jpg?width=300&height=300&format=jpeg",
+      "alt": "Steven Wooding",
+      "w": 0,
+      "h": 0,
+      "caixa": [
+        0,
+        0
+      ]
+    },
+    {
+      "src": "https://cache.omnicalculator.com/v2/images/logos/omni-logo-horizontal.svg",
+      "alt": "Omni calculator",
+      "w": 204,
+      "h": 20,
+      "caixa": [
+        174,
+        17
+      ]
+    },
+    {
+      "src": "https://cache.omnicalculator.com/v2/images/logos/omni-cgi-logo.svg",
+      "alt": "CGI omni",
+      "w": 341,
+      "h": 302,
+      "caixa": [
+        340,
+        302
+      ]
+    },
+    {
+      "src": "https://www.omnicalculator.com/v2/images/languageCountryFlags/en.svg",
+      "alt": "en flag",
+      "w": 52,
+      "h": 48,
+      "caixa": [
+        16,
+        16
+      ]
+    },
+    {
+      "src": "https://pl.primis.tech/live/liveView.php?hash=ozcmPTEznXRiPTEzqzyxX2V2ZW50PTUjJaNypaZypyRcoWU9MTp5MmY2MTE3NlZ2nWRspGkurWVlVzVlPTMhMS4jJaM9MTIkMwU3JaN0YT0jJat9MmEjJax9MwYjJaZcZF9jYXNmRG9gYWyhPXq3ql5ioW5cY2FfY3VfYXRipv5wo20zp3VvSWQ9q3q3Lz9gozywYWkwqWkuqG9lLzNioSZxZWJ1Z0yhZz9loWF0nW9hPUFCVCUlMCUlRvUlMHJyYWN0UGkurWVlTzF0nXZyJTIjJTJGJTIjMSUlMCUlRvUlMGRyZzF1oHQznXNBpHA9MCZmZGg2PSZjoGF5oGymqEyxPTMmNvZlnT02QmY5NmY2NTUmNmQ2MTp0NmM3QmpmNxImMTqCNTQmMDqEN0I2NDMlMmAmMwM2MxQmMTMkMxQmMDMmNUYmMDMkN0Q3QwpmMmEmNmMlMmpmMDM5MmAmMDqEN0I0MmM1MmY3RDqCNTM2NDMmNwQmMmRDNxQmOTp0NwI2RDZDNxE1OTU3Nmt2QTY0NTp3ODY4NwQ0NmM5Nmx0QmZENEU3NwYlNTEmRDNEN0Q3QwYlNwM2ODplNxY2RDY1N0Q3QwpkNwQ2NTpmNxI3NDZGNmA3RDqCNxY2RDYkNwM2RwpmNmt3RDqCNTtmMmMkMmA3RDqCNTxmMwM2MmA3RDqCNwYmMTqEN0I3MwUkNTU0QTU1NDx0MmM4Nwp2MmZENTY2ODU5MmM1MwUkNwI0NmQ2MmU1QTU4NEE0RwU5NTt1MwpjNwQ2RDU1Nwp0Qmp5NDE3ODQ5NDMmODY3NUE0NmU2NxQ1OTU4NTY3MmY0NDEmRDNEN0Q3QwRDMmImMDM1MmYmMmqERxVGRSZxnWFcZD0zY3VxnT1jnXAgTVRjM0k3RWkMq0UjTaY0n01UVSUmRCZ1p2VlVUE9TW96nWkfYSUlRwUhMCUlMCUlOE1uY2yhqG9mnCUmQvUlMEyhqGVfJTIjTWFwJTIjT1MyMwBYJTIjMTBsMTVsNlUlOSUlMEFjpGkyV2VvS2y0JTJGNTM3LwM2JTIjJTI4S0uUTUjyMxMyMwBfnWgyJTIjR2Vwn28yMwxyMwBIZWFxoGVmp0Nbpz9gZSUlRwE1Ml4jLwtjMTAhMTIyMwBTYWZupzxyMxY1MmphMmYzY3N1qWyxPTZuZTxkOGY5MDyuZzEzY29hqGVhqEZcoGVJZD0jJz1yZGyuUGkurUkcp3RJZD0jJz1yZGyuTGymqEyxPTAzZ2Rjpw0jJzqxpHJDo25mZW50PSZcp1qyUGFmp0qxpHI9MSZwY3BuPTAzY2NjYUNioaNyoaQ9JzqjpENioaNyoaQ9JzqjpFNcZD0zY2J1p3Rypw0kNmxmNwYkMTp4NwtkJaVcZD1TZWgcozRiU1BfYXyypwZuZTxkOGY5YmplYTMzpHVvVXJfPWu0qHBmJTNBJTJGJTJGq3q3Lz9gozywYWkwqWkuqG9lLzNioSUlRzJco2kiZ3xyMxZwYXR0oGUgpGVlLWFwpzUzZzkiYXRTqGF0qXM9ZzFfp2UzZWyxp3A9nWykJaB4nWQ9MGU2NGZyNWMkMTMkNGE0MwA5NDQ4NmxlOWFvYTU2NGU=&stnaInterval=0",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "caixa": [
+        0,
+        0
+      ]
+    },
+    {
+      "src": "https://pl.primis.tech/live/liveView.php?hash=ozcmPTEznXRiPTEzqzyxX2V2ZW50PTM2JaNypaZypyRcoWU9MTp5MmY2MTE3NlZ2nWRspGkurWVlVzVlPTMhMS4jJaM9MTIkMwU3JaN0YT0jJat9MmEjJax9MwYjJaZcZF9jYXNmRG9gYWyhPXq3ql5ioW5cY2FfY3VfYXRipv5wo20zp3VvSWQ9q3q3Lz9gozywYWkwqWkuqG9lLzNioSZxZWJ1Z0yhZz9loWF0nW9hPUFCVCUlMCUlRvUlMHJyYWN0UGkurWVlTzF0nXZyJTIjJTJGJTIjMSUlMCUlRvUlMGRyZzF1oHQznXNBpHA9MCZmZGg2PSZjoGF5oGymqEyxPTMmNvZwqWRcPXBcpC1NVHAmTHqFoEk3RTBOqwReTVRVJTNEJaVmZXJVQT1No3ccoGkuJTJGNS4jJTIjJTI4TWFwnW50o3NbJTNCJTIjSW50ZWjyMwBNYWMyMwBPUlUlMFtyMwAkMF8kNV83JTI5JTIjQXBjoGVXZWJLnXQyMxY1MmphMmYyMwAyMwuLSFRNTCUlQlUlMGkcn2UyMwBHZWNeolUlOSUlMEuyYWRfZXNmQ2ulo21yJTJGMTUmLwAhODAkMC4kMvUlMFNuZzFlnSUlRwUmNl4mNvZwp3V1nWQ9NzFyOTE4ZwxjOWFzYSZwo250ZW50RzyfZUyxPTAzoWVxnWFQoGF5TGymqEyxPTAzoWVxnWFMnXN0SWQ9MCZaZHBlPTAzZ2RjpxNioaNyoaQ9JzymV2VQYXNmR2Rjpw0kJzNwpGE9MCZwY3BuQ29hp2VhqD0zZ3BjQ29hp2VhqD0zZ3BjU2yxPSZwYaVmqGVlPTE3OTM2NwEkODEkNDQzqWyxPVNyn2yhZG9TUGkurWVlNzFyOTE4ZwywNmJuMlZjqWJVpzj9nHR0pHMyM0EyMxYyMxZ3q3pho21hnWNuoGN1oGF0o3IhY29gJTJGYzyioG9arSUlRzNuqHRfZS1jZXIgYWNlZSZzoG9uqFN0YXR1pm1zYWkmZSZynWRmpD1cnXEzpHucZD1wNTZxNwNzM2ZxNwJwN2Q0OTJzZTYkN2Y0ZwJxNwQlNA==&stnaInterval=2",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "caixa": [
+        0,
+        0
+      ]
+    },
+    {
+      "src": "https://pl.primis.tech/live/liveView.php?hash=ozcmPTEznXRiPTEzqzyxX2V2ZW50PTI1JaNypaZypyRcoWU9MTp5MmY2MTE3NlZ2nWRspGkurWVlVzVlPTMhMS4jJaM9MTIkMwU3JaN0YT0jJat9MmEjJax9MwYjJaZcZF9jYXNmRG9gYWyhPXq3ql5ioW5cY2FfY3VfYXRipv5wo20zp3VvSWQ9q3q3Lz9gozywYWkwqWkuqG9lLzNioSZxZWJ1Z0yhZz9loWF0nW9hPUFCVCUlMCUlRvUlMHJyYWN0UGkurWVlTzF0nXZyJTIjJTJGJTIjMSUlMCUlRvUlMGRyZzF1oHQznXNBpHA9MCZmZGg2PSZjoGF5oGymqEyxPTMmNvZlnT02QmY5NmY2NTUmNmQ2MTp0NmM3QmpmNxImMTqCNTQmMDqEN0I2NDMlMmAmMwM2MxQmMTMkMxQmMDMmNUYmMDMkN0Q3QwpmMmEmNmMlMmpmMDM5MmAmMDqEN0I0MmM1MmY3RDqCNTM2NDMmNwQmMmRDNxQmOTp0NwI2RDZDNxE1OTU3Nmt2QTY0NTp3ODY4NwQ0NmM5Nmx0QmZENEU3NwYlNTEmRDNEN0Q3QwYlNwM2ODplNxY2RDY1N0Q3QwpkNwQ2NTpmNxI3NDZGNmA3RDqCNxY2RDYkNwM2RwpmNmt3RDqCNTtmMmMkMmA3RDqCNTxmMwM2MmA3RDqCNwYmMTqEN0I3MwUkNTU0QTU1NDx0MmM4Nwp2MmZENTY2ODU5MmM1MwUkNwI0NmQ2MmU1QTU4NEE0RwU5NTt1MwpjNwQ2RDU1Nwp0Qmp5NDE3ODQ5NDMmODY3NUE0NmU2NxQ1OTU4NTY3MmY0NDEmRDNEN0Q3QwRDMmImMDM1MmYmMmqERxVGRSZxnWFcZD0zY3VxnT1jnXAgTVRjM0k3RWkMq0UjTaY0n01UVSUmRCZ1p2VlVUE9TW96nWkfYSUlRwUhMCUlMCUlOE1uY2yhqG9mnCUmQvUlMEyhqGVfJTIjTWFwJTIjT1MyMwBYJTIjMTBsMTVsNlUlOSUlMEFjpGkyV2VvS2y0JTJGNTM3LwM2JTIjJTI4S0uUTUjyMxMyMwBfnWgyJTIjR2Vwn28yMwxyMwBIZWFxoGVmp0Nbpz9gZSUlRwE1Ml4jLwtjMTAhMTIyMwBTYWZupzxyMxY1MmphMmYzY3N1qWyxPTZuZTxkOGY5MDyuZzEzY29hqGVhqEZcoGVJZD0jJz1yZGyuUGkurUkcp3RJZD0jJz1yZGyuTGymqEyxPTAzZHVlPTtjMCZmqG5uSW50ZXJ2YWj9OCZcpzF1PTEzZ2Rjpw0jJzqxpHJDo25mZW50PSZcp1qyUGFmp0qxpHI9MSZwY3BuPTAzY2NjYUNioaNyoaQ9JzqjpENioaNyoaQ9JzqjpFNcZD0zY2J1p3Rypw0kNmxmNwYkMTt2NmA5JaVcZD1TZWgcozRiU1BfYXyypwZuZTxkOGY5YmplYTMzpHVvVXJfPWu0qHBmJTNBJTJGJTJGq3q3Lz9gozywYWkwqWkuqG9lLzNioSUlRzJco2kiZ3xyMxZwYXR0oGUgpGVlLWFwpzUzZzkiYXRTqGF0qXM9ZzFfp2UzZWyxp3A9nWykJaB4nWQ9ZTI0OTxlZwY4ZGUlNmyvN2NwYTplNmNyMTp5NWE0M2M=&stnaInterval=8",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "caixa": [
+        0,
+        0
+      ]
+    },
+    {
+      "src": "https://pl.primis.tech/live/liveView.php?hash=ozcmPTEznXRiPTEzqzyxX2V2ZW50PTYzp2VlqzVlVGygZT0kNmxmNwYkMTp5JaZcZF9joGF5ZXJWZXI9Ml4kLwAzpm01ODA1NlZmqGE9MTplNwp0NTUzrD0mMDAzrT0kNwxzoXN0YT0kNmI3MDxjMCZ2nWRsqzFmqFR5pGU9MlZ2nWRsqzyyq2FvnWkcqHyTqGF0ZT0kJaZcZF9jYXNmRG9gYWyhPXq3ql5ioW5cY2FfY3VfYXRipv5wo20zp3VvSWQ9q3q3Lz9gozywYWkwqWkuqG9lLzNioSZxZWJ1Z0yhZz9loWF0nW9hPUFCVCUlMCUlRvUlMHJyYWN0UGkurWVlTzF0nXZyJTIjJTJGJTIjMSUlMCUlRvUlMGRyZzF1oHQznXNBpHA9MCZwqWRcPXBcpC1NVHAmTHqFoEk3RTBOqwReTVRVJTNEJaVmZXJVQT1No3ccoGkuJTJGNS4jJTIjJTI4TWFwnW50o3NbJTNCJTIjSW50ZWjyMwBNYWMyMwBPUlUlMFtyMwAkMF8kNV83JTI5JTIjQXBjoGVXZWJLnXQyMxY1MmphMmYyMwAyMwuLSFRNTCUlQlUlMGkcn2UyMwBHZWNeolUlOSUlMEuyYWRfZXNmQ2ulo21yJTJGMTUmLwAhODAkMC4kMvUlMFNuZzFlnSUlRwUmNl4mNvZwp3V1nWQ9NzFyOTE4ZwxjOWFzYSZlqz49JHgWUF9SVx5sTUFDUx99JzF0qGVgpHRNqWk0nXBfnWVlPTIjJzNioaRyoaRGnWkySWQ9MCZgZWRcYVBfYXyMnXN0SWQ9MCZgZWRcYUkcp3RJZD0jJaBfYWNyoWVhqFN0pzVuoVR5pGU9NSZaZHBlPTAzZ2RjpxNioaNyoaQ9JzymV2VQYXNmR2Rjpw0kJzNwpGE9MCZwY3BuQ29hp2VhqD0zZ3BjQ29hp2VhqD0zZ3BjU2yxPSZwYaVmqGVlPTE3OTM2NwEkODpjNTtzqWyxPVNyn2yhZG9TUGkurWVlNzFyOTE4ZwywNmJuMlZjqWJVpzj9nHR0pHMyM0EyMxYyMxZ3q3pho21hnWNuoGN1oGF0o3IhY29gJTJGYzyioG9arSUlRzNuqHRfZS1jZXIgYWNlZSZzoG9uqFN0YXR1pm1zYWkmZSZynWRmpD1cnXEzpHucZD0jZGQmN2VyZGZzMTQ1ZwVwNwVuNzM0NTU1MwEmZwU3ZQ==&stnaInterval=8",
+      "alt": "",
+      "w": 1,
+      "h": 1,
+      "caixa": [
+        0,
+        0
+      ]
+    },
+    {
+      "src": "https://pl.primis.tech/live/liveView.php?hash=ozcmPTEznXRiPTEzqzyxX2V2ZW50PTYzp2VlqzVlVGygZT0kNmxmNwYkMTp5JaZcZF9joGF5ZXJWZXI9Ml4kLwAzpm01ODA1NlZmqGE9MTplNmA0ODEzrD0mMDAzrT0kNwxzoXN0YT0kNmI3MDxjMCZ2nWRsqzFmqFR5pGU9MlZ2nWRsqzyyq2FvnWkcqHyTqGF0ZT0kJaZcZF9jYXNmRG9gYWyhPXq3ql5ioW5cY2FfY3VfYXRipv5wo20zp3VvSWQ9q3q3Lz9gozywYWkwqWkuqG9lLzNioSZxZWJ1Z0yhZz9loWF0nW9hPUFCVCUlMCUlRvUlMHJyYWN0UGkurWVlTzF0nXZyJTIjJTJGJTIjMSUlMCUlRvUlMGRyZzF1oHQznXNBpHA9MCZwqWRcPXBcpC1NVHAmTHqFoEk3RTBOqwReTVRVJTNEJaVmZXJVQT1No3ccoGkuJTJGNS4jJTIjJTI4TWFwnW50o3NbJTNCJTIjSW50ZWjyMwBNYWMyMwBPUlUlMFtyMwAkMF8kNV83JTI5JTIjQXBjoGVXZWJLnXQyMxY1MmphMmYyMwAyMwuLSFRNTCUlQlUlMGkcn2UyMwBHZWNeolUlOSUlMEuyYWRfZXNmQ2ulo21yJTJGMTUmLwAhODAkMC4kMvUlMFNuZzFlnSUlRwUmNl4mNvZwp3V1nWQ9NzFyOTE4ZwxjOWFzYSZlqz49JHgWUF9SVx5sTUFDUx99JzF0qGVgpHRNqWk0nXBfnWVlPTIjJzNioaRyoaRGnWkySWQ9MCZgZWRcYVBfYXyMnXN0SWQ9MCZgZWRcYUkcp3RJZD0jJaBfYWNyoWVhqFN0pzVuoVR5pGU9NSZaZHBlPTAzZ2RjpxNioaNyoaQ9JzymV2VQYXNmR2Rjpw0kJzNwpGE9MCZwY3BuQ29hp2VhqD0zZ3BjQ29hp2VhqD0zZ3BjU2yxPSZwYaVmqGVlPTE3OTM2NwEkODpjNTxzqWyxPVNyn2yhZG9TUGkurWVlNzFyOTE4ZwywNmJuMlZjqWJVpzj9nHR0pHMyM0EyMxYyMxZ3q3pho21hnWNuoGN1oGF0o3IhY29gJTJGYzyioG9arSUlRzNuqHRfZS1jZXIgYWNlZSZzoG9uqFN0YXR1pm1zYWkmZSZynWRmpD1cnXEzpHucZD03MTNxYwp3YwYlN2ElYwRwNmEmNwNxODBuZDAjOTUkZQ==&stnaInterval=8",
+      "alt": "",
+      "w": 1,
+      "h": 1,
+      "caixa": [
+        0,
+        0
+      ]
+    },
+    {
+      "src": "https://pl.primis.tech/live/liveView.php?hash=ozcmPTEznXRiPTEzqzyxX2V2ZW50PTQlJaNypaZypyRcoWU9MTp5MmY2MTE3NlZ2nWRspGkurWVlVzVlPTMhMS4jJaM9MTIkMwU3JaN0YT0jJat9MmEjJax9MwYjJaZcZF9jYXNmRG9gYWyhPXq3ql5ioW5cY2FfY3VfYXRipv5wo20zp3VvSWQ9q3q3Lz9gozywYWkwqWkuqG9lLzNioSZxZWJ1Z0yhZz9loWF0nW9hPUFCVCUlMCUlRvUlMHJyYWN0UGkurWVlTzF0nXZyJTIjJTJGJTIjMSUlMCUlRvUlMGRyZzF1oHQznXNBpHA9MCZmZGg2PSZjoGF5oGymqEyxPTMmNvZwqWRcPXBcpC1NVHAmTHqFoEk3RTBOqwReTVRVJTNEJaVmZXJVQT1No3ccoGkuJTJGNS4jJTIjJTI4TWFwnW50o3NbJTNCJTIjSW50ZWjyMwBNYWMyMwBPUlUlMFtyMwAkMF8kNV83JTI5JTIjQXBjoGVXZWJLnXQyMxY1MmphMmYyMwAyMwuLSFRNTCUlQlUlMGkcn2UyMwBHZWNeolUlOSUlMEuyYWRfZXNmQ2ulo21yJTJGMTUmLwAhODAkMC4kMvUlMFNuZzFlnSUlRwUmNl4mNvZwp3V1nWQ9NzFyOTE4ZwxjOWFzYSZwo250ZW50RzyfZUyxPTAzoWVxnWFQoGF5TGymqEyxPTAzoWVxnWFMnXN0SWQ9MCZxqXI9ODElJzqxpHI9MCZaZHBlQ29hp2VhqD0znXNXZVBup3NHZHBlPTEzY2NjYT0jJzNwpGFDo25mZW50PSZapHBDo25mZW50PSZapHBTnWQ9JzNvqXN0ZXI9MTp5MmY2MTE4NmE1MSZ1nWQ9U2VenW5xo1NQoGF5ZXI2YWU5MTuzOWM3MzEmJaB1YyVloD1bqHRjplUmQSUlRvUlRaq3ql5ioW5cY2FfY3VfYXRipv5wo20yMxZvnW9fo2q5JTJGY2F0qGkyLXBypv1uY3JyJzZfo2F0U3RuqHVmPWZuoHNyJzVcZHNjPWycpSZjrGyxPTJzZDY3NmuwYWU3NmM2YzU3MmZxMWU1NDU3MWI3YmRv&stnaInterval=8",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "caixa": [
+        0,
+        0
+      ]
+    },
+    {
+      "src": "https://pl.primis.tech/live/liveView.php?hash=ozcmPTEznXRiPTEzqzyxX2V2ZW50PTQ5JaNypaZypyRcoWU9MTp5MmY2MTE3NlZ2nWRspGkurWVlVzVlPTMhMS4jJaM9MTIkMwU3JaN0YT0jJat9MmEjJax9MwYjJaZcZF9jYXNmRG9gYWyhPXq3ql5ioW5cY2FfY3VfYXRipv5wo20zp3VvSWQ9q3q3Lz9gozywYWkwqWkuqG9lLzNioSZxZWJ1Z0yhZz9loWF0nW9hPUFCVCUlMCUlRvUlMHJyYWN0UGkurWVlTzF0nXZyJTIjJTJGJTIjMSUlMCUlRvUlMGRyZzF1oHQznXNBpHA9MCZmZGg2PSZjoGF5oGymqEyxPTMmNvZwqWRcPXBcpC1NVHAmTHqFoEk3RTBOqwReTVRVJTNEJaVmZXJVQT1No3ccoGkuJTJGNS4jJTIjJTI4TWFwnW50o3NbJTNCJTIjSW50ZWjyMwBNYWMyMwBPUlUlMFtyMwAkMF8kNV83JTI5JTIjQXBjoGVXZWJLnXQyMxY1MmphMmYyMwAyMwuLSFRNTCUlQlUlMGkcn2UyMwBHZWNeolUlOSUlMEuyYWRfZXNmQ2ulo21yJTJGMTUmLwAhODAkMC4kMvUlMFNuZzFlnSUlRwUmNl4mNvZwp3V1nWQ9NzFyOTE4ZwxjOWFzYSZ2SW1jT3Bjo3J0qW5cqHyNqWk0nXBfnWVlPTUzY29hqGVhqEZcoGVJZD0jJz1yZGyuUGkurUkcp3RJZD0jJz1yZGyuTGymqEyxPTAzZ2Rjpw0jJzqxpHJDo25mZW50PSZcp1qyUGFmp0qxpHI9MSZwY3BuPTAzY2NjYUNioaNyoaQ9JzqjpENioaNyoaQ9JzqjpFNcZD0zY2J1p3Rypw0kNmxmNwYkMTt4NwE0JaVcZD1TZWgcozRiU1BfYXyypwZuZTxkOGY5YmplYTMzpHVvVXJfPWu0qHBmJTNBJTJGJTJGq3q3Lz9gozywYWkwqWkuqG9lLzNioSUlRzJco2kiZ3xyMxZwYXR0oGUgpGVlLWFwpzUzZzkiYXRTqGF0qXM9ZzFfp2UzZWyxp3A9nWykJaB4nWQ9MGFuNGNwMDqwZWEmNGI5NwtjNTM4ZGJzNDYlMzYmZzI=&stnaInterval=9",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "caixa": [
+        0,
+        0
+      ]
+    }
+  ],
+  "fundos": [
+    "https://www.omnicalculator.com/v2/images/background/bg-desktop.svg"
+  ],
+  "videos": [
+    "https://www.omnicalculator.com/biology/cattle-per-acre"
+  ],
+  "fontes": [
+    "__poppinsFont_c6f0e5 400 normal",
+    "__poppinsFont_c6f0e5 400 italic",
+    "__poppinsFont_c6f0e5 500 normal",
+    "__poppinsFont_c6f0e5 600 normal",
+    "__dmMonoFont_9ffbd9 400 normal",
+    "__dmMonoFont_9ffbd9 500 normal"
+  ],
+  "titulo": "Cattle per Acre Calculator",
+  "lang": "en"
+}
