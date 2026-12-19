@@ -63,6 +63,9 @@ conferir(igual(prio(r), ['custo', 'estoque', 'imposto']), `lavoura: prioridades 
 // desempate pela ordem fixa: equipe, pasto, estoque e pesagem empatados em 1 → pesagem vem antes (5ª na ordem), depois estoque e pasto
 r = roda({ equipe: 1, pasto: 1, estoque: 1, pesagem: 1 });
 conferir(igual(prio(r), ['pesagem', 'estoque', 'pasto']), `desempate: ${prio(r)}`);
+// empate em que a ordem fixa e a ordem das perguntas discordam: custo é a 2ª pergunta, mas caixa vem antes na importância
+r = roda({ equipe: 1, imposto: 1, custo: 1, caixa: 1 });
+conferir(igual(prio(r), ['caixa', 'custo', 'imposto']), `desempate contra a ordem das perguntas: ${prio(r)}`);
 // pior resposta vence a ordem: equipe em 0 passa na frente do caixa em 1
 r = roda({ caixa: 1, equipe: 0 });
 conferir(igual(prio(r), ['equipe', 'caixa']), `pior vence a ordem: ${prio(r)}`);
