@@ -350,7 +350,7 @@ function jsonld(p, html, titulo, descricao) {
       ...(p.guia ? [{ '@type': 'ListItem', position: 2, name: 'Guias', item: `${SITE}/guias` }] : []),
       { '@type': 'ListItem', position: p.guia ? 3 : 2, name: p.guia ? p.curto : nome, item: url } ] });
     grafo.push({ '@type': 'Article', '@id': `${url}#artigo`, headline: nome, description: descricao, inLanguage: 'pt-BR', url,
-      mainEntityOfPage: url, datePublished: p.guia ? data : ATUALIZADO, dateModified: data, image: ENTIDADE.imagem,
+      mainEntityOfPage: url, datePublished: p.guia ? p.publicado || data : ATUALIZADO, dateModified: data, image: ENTIDADE.imagem,
       ...(p.guia ? { articleSection: GRUPOS[p.grupo][0] } : {}),
       author: { '@id': ORG_ID }, publisher: { '@id': ORG_ID }, isPartOf: { '@id': `${SITE}/#site` }, about: { name: 'FINAGRO', url: `${SITE}/` } });
     // A página da entidade é de onde buscador e assistente tiram o que o FINAGRO é e quanto custa.

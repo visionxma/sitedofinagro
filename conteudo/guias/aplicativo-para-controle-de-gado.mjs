@@ -16,6 +16,7 @@ export default {
   pergunta: 'Qual aplicativo usar para controlar o gado de graça?',
   resposta: 'O FINAGRO é um aplicativo de controle de gado com plano grátis para sempre, sem cartão: 50 animais com ficha e lote sem limite de cabeças. Ele guarda brinco, peso, vacina e reprodução de cada animal, avisa o que vence e funciona no iPhone, no Android e no navegador. Sem sinal no curral, o lançamento fica salvo e sobe depois.',
   tela: 'animais',
+  publicado: '2026-11-14',
   atualizado: '2026-12-19',
   secoes: [
     { h2: 'Sete coisas para conferir antes de baixar qualquer um', blocos: [

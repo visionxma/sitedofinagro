@@ -20,6 +20,7 @@ export default {
   pergunta: 'Como medir terra pelo celular?',
   resposta: 'Para medir terra pelo celular, abra Áreas e GPS no FINAGRO, permita a localização e marque os cantos no mapa ou caminhe pela borda. Feche o polígono e a área aparece em m², hectares ou km². O plano grátis guarda 3 áreas (30 no Produtor e sem limite no Fazenda) e, no Android, o GPS mede sem internet.',
   tela: 'inicio',
+  publicado: '2026-11-14',
   atualizado: '2026-12-19',
   secoes: [
     { h2: 'Como o GPS do celular calcula a área', blocos: [

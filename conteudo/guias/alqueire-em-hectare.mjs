@@ -18,6 +18,7 @@ export default {
   pergunta: 'Quantos hectares dá um alqueire?',
   resposta: 'Um alqueire paulista tem **2,42 hectares** (24.200 m²); o mineiro e o goiano, **4,84 hectares**; o baiano, 9,68 hectares; e o do norte, 2,7225 hectares. O tamanho muda pela região. Escolha o tipo na calculadora e diga se a medida está em alqueires, hectares ou metros quadrados: ela converte para os outros dois.',
   tela: 'inicio',
+  publicado: '2026-11-02',
   atualizado: '2026-12-19',
   calc: {
     titulo: 'Converta alqueire, hectare e m²',

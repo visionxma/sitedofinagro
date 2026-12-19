@@ -450,6 +450,7 @@ export async function carregarMoldes() {
 }
 
 // Escreve as páginas dos guias e o índice /guias; devolve as entradas para o sitemap, o rodapé, o JSON-LD e o llms.txt.
+// `publicado` (opcional no guia) fixa a data de publicação do JSON-LD: sem ele, `datePublished` segue `atualizado`.
 export async function montarGuias({ SITE, ATUALIZADO }) {
   const guias = await carregarGuias();
   const todos = new Map();
@@ -459,7 +460,7 @@ export async function montarGuias({ SITE, ATUALIZADO }) {
   for (const g of guias) fs.writeFileSync(path.join(RAIZ, `${g.slug}.html`), pagina(g, mapa));
   fs.writeFileSync(path.join(RAIZ, 'guias.html'), indice(mapa));
   const ordem = Object.keys(GRUPOS);
-  const entradas = guias.map((g) => ({ caminho: `/${g.slug}`, titulo: g.title, resumo: g.resumo, grupo: g.grupo, tipo: g.tipo, curto: g.curto, atualizado: g.atualizado || ATUALIZADO, guia: true }))
+  const entradas = guias.map((g) => ({ caminho: `/${g.slug}`, titulo: g.title, resumo: g.resumo, grupo: g.grupo, tipo: g.tipo, curto: g.curto, atualizado: g.atualizado || ATUALIZADO, ...(g.publicado ? { publicado: g.publicado } : {}), guia: true }))
     .sort((a, b) => ordem.indexOf(a.grupo) - ordem.indexOf(b.grupo) || a.curto.localeCompare(b.curto));
   return { indice: { caminho: '/guias', titulo: 'Guias, calculadoras e modelos do produtor rural', resumo: 'Todas as páginas gratuitas do FINAGRO, por assunto.', hub: true }, guias: entradas, todos };
 }

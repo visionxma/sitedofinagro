@@ -76,6 +76,7 @@ export default {
   pergunta: 'Quais vacinas o gado precisa tomar?',
   resposta: 'Pela norma federal, a vacina obrigatória do gado é a de brucelose, nas bezerras de 3 a 8 meses. A aftosa não tem mais vacinação, porque o Brasil é livre da doença sem vacina. A raiva depende do estado: é obrigatória onde há foco ou portaria. As demais, como clostridioses, são recomendação do veterinário.',
   tela: 'animais',
+  publicado: '2026-10-08',
   atualizado: '2026-12-19',
   secoes: [
     { h2: 'Calendário 2027 mês a mês', blocos: [
