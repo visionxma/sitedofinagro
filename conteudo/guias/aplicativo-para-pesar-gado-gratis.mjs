@@ -89,7 +89,7 @@ export default {
       { p: 'Intervalo curto engana. Perto de 186 cm, cada centímetro de tórax vale cerca de 6 kg na equação, então 2 cm de leitura errada mudam o peso em uns 11 kg. Em 15 dias, esses 11 kg mudam o GMD em 0,73 kg por dia; em 60 dias, em 0,18. Quanto mais dias entre as medidas, menos o erro de leitura pesa no ganho.' },
     ] },
     { h2: 'E pesar pela foto?', blocos: [
-      { p: 'Pesar pela foto existe, mas é uma estimativa e costuma ser função paga. No FINAGRO, a **pesagem pela câmera** é uma função do plano Fazenda (R$ 69,90 por mês, ou R$ 699 por ano: pague 10 meses, use 12) ou avulsa, por **R$ 14,90 por mês**, em qualquer plano. Ela entrega uma faixa de peso, nunca um número de balança, e o peso estimado fica separado das pesagens de verdade no histórico do animal.' },
+      { p: 'Pesar pela foto existe, mas é uma estimativa e costuma ser função paga. No FINAGRO, a **pesagem pela câmera** é uma função do plano Fazenda (R$ 69,90 por mês, ou R$ 699 por ano: pague 10 meses, use 12) ou avulsa, por **R$ 14,90 por mês**. Ela entrega uma faixa de peso, nunca um número de balança, e o peso estimado fica separado das pesagens de verdade no histórico do animal.' },
       { p: 'O que é grátis para sempre no FINAGRO é a pesagem anotada: você lança o peso da balança ou da fita, e o app guarda e faz a conta do ganho. Conta nova tem 14 dias com tudo liberado, câmera inclusive, para testar antes de decidir.' },
       { destaque: 'Foto e fita estimam. Balança pesa. O histórico mostra se o animal está ganhando.' },
     ] },
