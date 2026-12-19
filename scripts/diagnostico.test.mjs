@@ -12,7 +12,7 @@ const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 let ok = 0, falhas = 0;
 const conferir = (cond, nome) => { if (cond) ok++; else { falhas++; console.log('FAIL', nome); } };
 
-const { perguntas, calcular, niveis, perfil, planos } = guia.diag;
+const { perguntas, calcular, niveis, perfil, planos, indicar, teste } = guia.diag;
 const maximos = perguntas.map((q) => Math.max(...q.opcoes.map((o) => o[1])));
 const ids = perguntas.map((q) => q.id);
 const igual = (a, b) => JSON.stringify(a) === JSON.stringify(b);
@@ -30,6 +30,8 @@ for (const q of perguntas) {
 }
 conferir(perguntas.find((q) => q.id === 'reproducao').na === 'Não tenho cria', 'parição tem "Não tenho cria"');
 conferir(perguntas.find((q) => q.id === 'equipe').na === 'Trabalho sozinho', 'equipe tem "Trabalho sozinho"');
+// equipe: as respostas falam da equipe e não repetem o "Trabalho sozinho" (antes: "Só eu, quando lembro")
+conferir(igual(perguntas.find((q) => q.id === 'equipe').opcoes.map((o) => o[0]), ['A equipe não anota', 'Anota quando lembra', 'A equipe me avisa e eu anoto depois', 'Cada um anota no dia o serviço que fez']), 'equipe: respostas de equipe, sem "Só eu"');
 for (const id of ['caixa', 'imposto', 'custo', 'estoque']) conferir(!perguntas.find((q) => q.id === id).na, `${id} vale para qualquer fazenda (sem Não se aplica)`);
 
 // ---------- 2) combinações contadas à mão ----------
@@ -81,9 +83,39 @@ conferir(nomeDo('Até 50') === 'Grátis', 'até 50 cabeças → Grátis');
 conferir(nomeDo('51 a 300') === 'Produtor', '51 a 300 → Produtor');
 conferir(nomeDo('301 a 1.500') === 'Fazenda', '301 a 1.500 → Fazenda');
 conferir(nomeDo('Acima de 1.500') === 'Grande', 'acima de 1.500 → Grande');
-conferir(planos.find((p) => p.nome === 'Produtor').preco === 'R$ 29,90 por mês, ou R$ 299 no ano', 'preço do Produtor');
-conferir(planos.find((p) => p.nome === 'Fazenda').preco === 'R$ 69,90 por mês, ou R$ 699 no ano', 'preço do Fazenda');
-conferir(planos.find((p) => p.nome === 'Grande').preco === 'R$ 199,90 por mês, ou R$ 1.999 no ano', 'preço do Grande');
+// o anual lidera: preço do ano primeiro, mensal entre parênteses; o Grátis não muda
+conferir(planos.find((p) => p.nome === 'Produtor').preco === 'R$ 299 no ano (ou R$ 29,90 por mês)', 'preço do Produtor, ano na frente');
+conferir(planos.find((p) => p.nome === 'Fazenda').preco === 'R$ 699 no ano (ou R$ 69,90 por mês)', 'preço do Fazenda, ano na frente');
+conferir(planos.find((p) => p.nome === 'Grande').preco === 'R$ 1.999 no ano (ou R$ 199,90 por mês)', 'preço do Grande, ano na frente');
+conferir(planos.find((p) => p.nome === 'Grátis').preco === 'Grátis para sempre, sem cartão' && !planos.find((p) => p.nome === 'Grátis').ano, 'Grátis sem preço de ano');
+conferir(teste === 'Toda conta nova ganha 14 dias com tudo liberado, sem cartão.', 'frase dos 14 dias');
+
+// ---------- 3b) produção × porte → plano (tabela escrita à mão) ----------
+// Lavoura só existe a partir do Produtor (site.mjs: itens do Produtor "Estoque, lavoura e importar KMZ"): com Lavoura
+// marcada o plano é no mínimo o Produtor, e o porte maior continua subindo. Leite e outra criação cabem no Grátis.
+// "*" = a lavoura subiu o plano (motivo 'lavoura').
+const PORTES = [null, 'campo', 'essencial', 'profissional', 'avancado'];
+const TABELA = [
+  [[],                                   ['campo', 'campo', 'essencial', 'profissional', 'avancado']],
+  [['corte'],                            ['campo', 'campo', 'essencial', 'profissional', 'avancado']],
+  [['leite'],                            ['campo', 'campo', 'essencial', 'profissional', 'avancado']],
+  [['outra'],                            ['campo', 'campo', 'essencial', 'profissional', 'avancado']],
+  [['leite', 'outra'],                   ['campo', 'campo', 'essencial', 'profissional', 'avancado']],
+  [['lavoura'],                          ['essencial*', 'essencial*', 'essencial', 'profissional', 'avancado']],
+  [['corte', 'lavoura'],                 ['essencial*', 'essencial*', 'essencial', 'profissional', 'avancado']],
+  [['leite', 'lavoura'],                 ['essencial*', 'essencial*', 'essencial', 'profissional', 'avancado']],
+  [['corte', 'leite', 'lavoura', 'outra'], ['essencial*', 'essencial*', 'essencial', 'profissional', 'avancado']],
+];
+conferir(typeof indicar === 'function', 'diag.indicar existe');
+const ordem = planos.map((p) => p.id);
+for (const [produz, esperado] of TABELA) PORTES.forEach((porte, k) => {
+  const r = indicar({ produz, porte, ordem, minimo: perfil.produz.minimo || {} });
+  const alvo = esperado[k].replace('*', ''), subiu = esperado[k].endsWith('*');
+  conferir(r.id === alvo && r.motivo === (subiu ? 'lavoura' : null), `produção [${produz}] × porte ${porte}: ${r.id}/${r.motivo}, esperado ${esperado[k]}`);
+});
+conferir(planos.find((p) => p.id === 'essencial').nome === 'Produtor' && /Produtor/.test(perfil.produz.motivo.lavoura), 'a frase da lavoura nomeia o Produtor');
+// a promessa de lavoura na página diz o plano
+conferir(/Na lavoura, a partir do plano Produtor/.test(perguntas.find((q) => q.id === 'custo').finagro), 'custo por hectare diz o plano');
 conferir(planos.filter((p) => p.anual).map((p) => p.nome).join() === 'Produtor,Fazenda,Grande', '"pague 10, use 12" só nos pagos');
 conferir(PLANOS.every((p) => !p.mes || p.ano === p.mes * 10), 'anual da página de planos = 10 meses');
 conferir(igual(planos.map((p) => p.lugar), ['resultado-plano-gratis', 'resultado-plano-produtor', 'resultado-plano-fazenda', 'resultado-plano-grande']), 'lugar do rastreio por faixa');
@@ -104,6 +136,11 @@ if (fs.existsSync(html)) {
   for (const p of planos) conferir(p.lugar.length <= 26 && h.includes(`src=diagnostico-de-gestao-da-fazenda:${p.lugar}&`), `lugar inteiro no src: ${p.lugar}`);
   conferir(h.indexOf('data-diag-prio') < h.indexOf('O plano que cabe na sua fazenda'), 'o plano vem DEPOIS das prioridades');
   conferir(/data-diag-voz aria-live="polite"/.test(h) && /voz\.textContent = 'Nota '/.test(h), 'leitor de tela recebe nota, nível e prioridades');
+  conferir(/voz\.textContent = ''; pronto\.hidden = true; return;/.test(h), 'leitor de tela zera ao voltar para "Faltam N"');
+  conferir(h.includes(indicar.toString()), 'a página leva a mesma função do plano indicado');
+  conferir(/<p class="diag__teste">Toda conta nova ganha 14 dias com tudo liberado, sem cartão\.<\/p>/.test(h) && !/data-diag-sem-porte>[^<]*14 dias/.test(h), '14 dias fora da dica que some');
+  conferir(/<span class="diag__ano">R\$ 299 no ano <span class="diag__selo">pague 10, use 12<\/span><\/span> <span class="diag__mes">\(ou R\$ 29,90 por mês\)<\/span>/.test(h), 'selo ao lado do preço do ano');
+  conferir(/@media print \{[^}]*display: none !important/.test(h) && !/@media print \{ body \* \{ visibility: hidden/.test(h), 'impressão com display: none');
   conferir(/<noscript><p class="diag__semjs">/.test(h), 'noscript ensina a conta à mão');
   conferir(/"@id":"https:\/\/finagro\.app\/diagnostico-de-gestao-da-fazenda#diagnostico"/.test(h) && /id="diagnostico"/.test(h), '@id aponta para a âncora #diagnostico, que existe');
   conferir(/artigo__tipo-nome--diagnostico">Diagnóstico</.test(h), 'selo Diagnóstico');

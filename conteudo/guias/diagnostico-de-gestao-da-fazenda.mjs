@@ -5,7 +5,7 @@
 // node scripts/diagnostico.test.mjs.
 // REVISAR quando a Receita publicar os limites do exercício 2027 (costuma ser em março): o limite de R$ 177.920 da
 // pergunta do imposto e as duas provas do IRPF abaixo valem para o exercício 2026.
-import { PLANOS } from '../site.mjs';
+import { PLANOS, TESTE_DIAS } from '../site.mjs';
 
 const BRU = 'https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/programas-de-saude-animal/pncebt/controle-e-erradicacao-da-brucelose-e-tuberculose-pncebt';
 const ARROBA = 'https://cloud.cnpgc.embrapa.br/sac/2012/07/19/454-quais-sao-as-diferencas-entre-peso-expresso-em-quilogramas-e-peso-em-arrobas/';
@@ -17,12 +17,18 @@ const LEI = 'https://www.planalto.gov.br/ccivil_03/leis/l8023.htm';
 // escrito à mão aqui. Faixas de cabeças = animais com ficha de cada plano (50, 300, 1.500, sem limite).
 const reais = (v) => `R$ ${v.toLocaleString('pt-BR', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 })}`;
 const PLANO = Object.fromEntries(PLANOS.map((p) => [p.id, p]));
+// O anual lidera (19/12/2026): o preço do ano vem primeiro, com o selo ao lado, e o mensal entre parênteses.
 const plano = (id, lugar, texto) => {
   const p = PLANO[id];
-  return { id, nome: p.nome, lugar,
-    preco: p.mes ? `${reais(p.mes)} por mês, ou ${reais(p.ano)} no ano` : 'Grátis para sempre, sem cartão',
+  const ano = p.mes ? `${reais(p.ano)} no ano` : '', mes = p.mes ? `(ou ${reais(p.mes)} por mês)` : '';
+  return { id, nome: p.nome, lugar, ano, mes,
+    preco: p.mes ? `${ano} ${mes}` : 'Grátis para sempre, sem cartão',
     anual: p.mes > 0 && Math.abs(p.ano - p.mes * 10) < 0.01, texto, botao: p.mes ? 'Criar conta grátis' : 'Começar grátis' };
 };
+// Produção que só existe a partir de um plano: a lavoura está nos itens do Produtor em conteudo/site.mjs ("Estoque,
+// lavoura e importar KMZ"), então o id vem de lá, nunca digitado. Leite e outra criação cabem no Grátis (lote sem
+// limite, vacinas e dinheiro; reprodução e estoque já dizem "a partir do plano Produtor" no texto da prioridade).
+const LAVOURA = PLANOS.find((p) => p.itens.some((i) => /\blavoura\b/i.test(i))).id;
 
 export const provas = [
   { afirmacao: 'a arroba equivale a 14,788 kg e é arredondada para 15 kg', trecho: 'Equivale a 14,788 kg, mas habitualmente é arredondada para 15 kg', url: ARROBA },
@@ -54,7 +60,10 @@ export default {
     // pergunta já em "Não se aplica" e pode mudar. `porte`: escolhe o bloco do plano no resultado (valor = id do plano).
     perfil: {
       produz: { pergunta: 'O que a fazenda produz?', dica: 'Marque quantas quiser. O que não for da sua fazenda já vem em Não se aplica.',
-        opcoes: [['corte', 'Gado de corte'], ['leite', 'Gado de leite'], ['lavoura', 'Lavoura'], ['outra', 'Outra criação']] },
+        opcoes: [['corte', 'Gado de corte'], ['leite', 'Gado de leite'], ['lavoura', 'Lavoura'], ['outra', 'Outra criação']],
+        // Produção marcada → plano mínimo (id de PLANOS) e a frase que aparece no bloco do plano quando ela sobe o plano.
+        minimo: { lavoura: LAVOURA },
+        motivo: { lavoura: `Com lavoura, o plano começa no ${PLANO[LAVOURA].nome}: a lavoura entra a partir dele.` } },
       porte: { pergunta: 'Quantas cabeças a fazenda tem hoje?', dica: 'Serve só para indicar o plano que cabe.',
         opcoes: [['campo', 'Até 50'], ['essencial', '51 a 300'], ['profissional', '301 a 1.500'], ['avancado', 'Acima de 1.500']] },
     },
@@ -64,6 +73,17 @@ export default {
       plano('profissional', 'resultado-plano-fazenda', 'Até 1.500 animais com ficha, 5 fazendas e você e mais 10 pessoas, com pesagem pela câmera.'),
       plano('avancado', 'resultado-plano-grande', 'Animais com ficha sem limite, 20 fazendas e você e mais 50 pessoas, com a planilha importada por nós.'),
     ],
+    // Fica junto do botão do plano, à vista com qualquer porte (TESTE_DIAS e "sem cartão" vêm de conteudo/site.mjs).
+    teste: `Toda conta nova ganha ${TESTE_DIAS} dias com tudo liberado, sem cartão.`,
+    // Plano indicado: o do porte (sem porte, o 1º da lista) e, se alguma produção marcada pede plano maior
+    // (`perfil.produz.minimo`), esse plano, com a produção que subiu em `motivo`. Função PURA, copiada como texto
+    // para a página, como `calcular`. v = { produz: ['lavoura'], porte: 'campo' | null, ordem: [ids], minimo: {} }.
+    indicar: (v) => {
+      const i = v.ordem.indexOf(v.porte);
+      let k = i < 0 ? 0 : i, motivo = null;
+      v.produz.forEach((x) => { const m = v.ordem.indexOf(v.minimo[x]); if (m > k) { k = m; motivo = x; } });
+      return { id: v.ordem[k], motivo };
+    },
     semScript: 'Sem JavaScript a nota não aparece sozinha. Faça à mão: a primeira resposta de cada pergunta vale 0, a segunda 1, a terceira 2 e a quarta 3. Some os pontos, divida por 3 vezes o número de perguntas que valem para a sua fazenda e multiplique por 10.',
     perguntas: [
       { id: 'pesagem', tema: 'Pesagem e ganho de peso', pergunta: 'Como você acompanha o peso do gado?', vale: ['corte'], na: 'Não crio gado de corte',
@@ -75,7 +95,7 @@ export default {
         opcoes: [['Não sei', 0], ['Tenho uma ideia, sem conta feita', 1], ['Somo as despesas do ano, sem dividir', 2], ['Sei o custo por cabeça, arroba ou hectare', 3]],
         custo: 'Quem não sabe o custo por unidade não sabe se a venda deu lucro ou só girou dinheiro, nem qual é o preço mínimo para aceitar a proposta do comprador.',
         passo: 'Some as despesas do último mês com a atividade (sal, ração, vacina, semente, adubo, mão de obra, combustível) e divida pelo que ela produz: cabeças, arrobas ou hectares.',
-        finagro: 'Cada despesa e cada receita entram com o centro de custo, e os relatórios mostram o total de cada um. Na lavoura, o custo por hectare sai pronto.' },
+        finagro: 'Cada despesa e cada receita entram com o centro de custo, e os relatórios mostram o total de cada um. Na lavoura, a partir do plano Produtor, o custo por hectare sai pronto.' },
       { id: 'sanidade', tema: 'Vacinas e manejo sanitário', pergunta: 'As vacinas e os tratamentos ficam anotados, com data?', vale: ['corte', 'leite'], na: 'Não crio gado',
         opcoes: [['Não anoto', 0], ['Fica com o veterinário ou nas notas da loja', 1], ['Anoto no caderno, às vezes sem data', 2], ['Anoto cada vacina por animal ou lote, com data', 3]],
         custo: 'A vacina contra brucelose é obrigatória nas fêmeas bovinas e bubalinas de três a oito meses, e a GTA só é emitida com essa vacina comprovada na fazenda de origem. Prazo e forma de comprovar mudam de estado para estado: quem diz é a defesa agropecuária do seu. A dose anotada com data é o que evita perder o prazo.',
@@ -95,7 +115,7 @@ export default {
         opcoes: [['Tudo junto, na mesma conta', 0], ['Separo de memória, sem anotar', 1], ['Conta separada, mas a retirada não é anotada', 2], ['Separado, com cada retirada anotada', 3]],
         custo: 'Com o caixa misturado, a fazenda parece dar lucro quando a família está bancando a lida, ou o contrário, e a conta do imposto sai torta.',
         passo: 'Abra hoje um caderno só da fazenda. Toda entrada e saída vai nele, e a retirada para a casa ganha linha própria, com valor e data.',
-        finagro: 'Receitas, despesas, contas a pagar e a receber e o fluxo de caixa com o saldo previsto, com relatório de resultado por fazenda.' },
+        finagro: 'Receitas, despesas, contas a pagar e a receber e o fluxo de caixa com o saldo previsto, e o relatório do mês de cada fazenda.' },
       { id: 'imposto', tema: 'Livro caixa (LCDPR) e imposto', pergunta: 'Na hora do imposto, as notas e as contas estão organizadas?',
         opcoes: [['Não sei o que preciso declarar', 0], ['Junto as notas numa caixa e entrego ao contador', 1], ['Anoto no caderno e guardo as notas', 2], ['Tenho o livro caixa em dia, com as notas', 3]],
         custo: 'No exercício 2026, receita bruta da atividade rural acima de R$ 177.920 obriga a declarar o imposto de renda, e acima de R$ 4,8 milhões o LCDPR é obrigatório. Juntar tudo no fim do ano é quando a nota se perde.',
@@ -111,8 +131,8 @@ export default {
         custo: 'Pasto com gado demais perde capim e o gado para de ganhar peso. Com gado de menos, sobra capim que custou e não virou arroba.',
         passo: 'Escolha um pasto e anote a área, as cabeças que estão nele e o peso médio do lote. Com esses três números, a calculadora de taxa de lotação dá as unidades animais por hectare.',
         finagro: 'A área de cada pasto se mede pelo GPS do celular (3 áreas no Grátis, 30 no Produtor e sem limite no Fazenda), e o lote mostra as cabeças e o peso bruto.' },
-      { id: 'equipe', tema: 'Quem lança os dados', pergunta: 'Quem anota o que acontece na fazenda?', na: 'Trabalho sozinho',
-        opcoes: [['Ninguém anota', 0], ['Só eu, quando lembro', 1], ['A equipe me avisa e eu anoto depois', 2], ['Quem fez o serviço anota na hora', 3]],
+      { id: 'equipe', tema: 'Quem lança os dados', pergunta: 'A equipe anota o serviço que faz na fazenda?', na: 'Trabalho sozinho',
+        opcoes: [['A equipe não anota', 0], ['Anota quando lembra', 1], ['A equipe me avisa e eu anoto depois', 2], ['Cada um anota no dia o serviço que fez', 3]],
         custo: 'O que se anota dias depois chega com data errada ou não chega. E controle que depende de uma pessoa só para quando ela viaja ou adoece.',
         passo: 'Combine com a equipe que anotar faz parte do serviço: data, serviço, lote e quem fez, no caderno do curral.',
         finagro: 'Pessoas da equipe entram com papel e permissão (no Grátis, você e mais 1 pessoa), e o que é lançado sem sinal fica no celular e sobe quando a internet volta.' },
@@ -162,10 +182,10 @@ export default {
     { h2: 'O que cada nível quer dizer', blocos: [
       { tabela: { colunas: ['Nota', 'Nível', 'O que fazer'], linhas: [
         ['0 a 2,9', 'Controle no começo', 'Caderno do caixa e das vacinas'],
-        ['3 a 5,9', 'Controle pela metade', 'Fechar resultado por lote e custo'],
+        ['3 a 5,9', 'Controle pela metade', 'Fechar o resultado de cada atividade'],
         ['6 a 8,4', 'Bem encaminhada', 'Fechar as áreas com nota baixa'],
         ['8,5 a 10', 'Fazenda bem controlada', 'Usar os números para decidir'],
-      ], nota: 'Os níveis são faixas da própria ferramenta, na mesma ordem de importância do desempate.' } },
+      ] } },
       { p: 'Nota baixa não quer dizer fazenda ruim. Tem fazenda de gado bom que vende bem e não anota nada: ela só não sabe de onde vem o lucro nem para onde vai. O diagnóstico olha a **rotina de controle**, que é o que deixa repetir o que deu certo.' },
     ] },
     { h2: 'As 10 áreas que o diagnóstico olha', blocos: [

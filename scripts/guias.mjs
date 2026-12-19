@@ -167,13 +167,13 @@ function diagnostico(d, slug) {
   const p = `d-${slug.slice(0, 18)}`;
   const n = d.perguntas.length;
   const maxDe = (q) => Math.max(...q.opcoes.map((o) => o[1]));
-  const dados = JSON.stringify({ niveis: d.niveis.map(([, nome, texto]) => [nome, texto]), perguntas: d.perguntas.map((q) => [q.tema, q.custo, q.passo, q.finagro, q.vale || null]) }).replace(/</g, '\\u003c');
+  const dados = JSON.stringify({ niveis: d.niveis.map(([, nome, texto]) => [nome, texto]), perguntas: d.perguntas.map((q) => [q.tema, q.custo, q.passo, q.finagro, q.vale || null]), ordem: (d.planos || []).map((pl) => pl.id), minimo: d.perfil?.produz?.minimo || {}, motivo: d.perfil?.produz?.motivo || {} }).replace(/</g, '\\u003c');
   const pergunta = (q, k) => `<li class="diag__q"><fieldset><legend><span class="diag__num" aria-hidden="true">${k + 1}</span><span class="diag__tema">${esc(q.tema)}</span><span class="diag__texto">${esc(q.pergunta)}</span></legend>
       <div class="diag__opcoes diag__opcoes--n${q.opcoes.length}">${q.opcoes.map(([rotulo, pontos]) => `<label class="diag__op"><input type="radio" name="${p}-${q.id}" value="${pontos}" data-max="${maxDe(q)}"><span>${esc(rotulo)}</span></label>`).join('')}${q.na ? `<label class="diag__op diag__op--na"><input type="radio" name="${p}-${q.id}" value="na" data-max="${maxDe(q)}"><span>${esc(q.na)}</span></label>` : ''}</div></fieldset></li>`;
   // Perguntas de perfil: não entram na nota (checkbox da produção, rádio do porte).
   const perfil = (chave, q, tipo) => `<fieldset class="diag__pf" data-diag-${chave}><legend><span class="diag__tema">Não entra na nota</span><span class="diag__texto">${esc(q.pergunta)}</span></legend>
       ${q.dica ? `<p class="diag__dica">${esc(q.dica)}</p>` : ''}<div class="diag__opcoes">${q.opcoes.map(([valor, rotulo]) => `<label class="diag__op"><input type="${tipo}" name="${p}-${chave}" value="${esc(valor)}"><span>${esc(rotulo)}</span></label>`).join('')}</div></fieldset>`;
-  const planos = (d.planos || []).map((pl) => `<div class="diag__plano" data-diag-plano="${esc(pl.id)}" hidden><p class="diag__plano-nome"><strong>${esc(pl.nome)}</strong>${pl.anual ? '<span class="diag__selo">pague 10, use 12</span>' : ''}</p><p class="diag__plano-preco">${esc(pl.preco)}</p><p>${esc(pl.texto)}</p><a class="botao botao--cheio" href="${APP}" data-lugar="${esc(pl.lugar)}">${esc(pl.botao)} ${seta}</a></div>`).join('');
+  const planos = (d.planos || []).map((pl) => `<div class="diag__plano" data-diag-plano="${esc(pl.id)}" hidden><p class="diag__plano-nome"><strong>${esc(pl.nome)}</strong></p><p class="diag__plano-preco">${pl.ano ? `<span class="diag__ano">${esc(pl.ano)}${pl.anual ? ' <span class="diag__selo">pague 10, use 12</span>' : ''}</span> <span class="diag__mes">${esc(pl.mes)}</span>` : esc(pl.preco)}</p><p>${esc(pl.texto)}</p><a class="botao botao--cheio" href="${APP}" data-lugar="${esc(pl.lugar)}">${esc(pl.botao)} ${seta}</a></div>`).join('');
   return `<h2 id="diagnostico">${esc(d.titulo)}</h2>
 <form class="diag" data-diag aria-labelledby="diagnostico" novalidate>
   ${d.aviso ? `<p class="diag__aviso">${rico(d.aviso)}</p>` : ''}
@@ -189,7 +189,7 @@ function diagnostico(d, slug) {
       <div class="diag__placar"><p class="diag__nota"><b data-diag-nota>0</b><span>de 10</span></p><div><strong data-diag-nivel></strong><p data-diag-nivel-texto></p></div></div>
       <h3 class="diag__h3" data-diag-titulo-prio>Por onde começar</h3>
       <ol class="diag__prio" data-diag-prio></ol>
-      ${planos ? `<div class="diag__planos"><h3 class="diag__h3">O plano que cabe na sua fazenda</h3><p class="diag__dica" data-diag-sem-porte>Marque lá em cima quantas cabeças a fazenda tem e o plano certo aparece aqui. Toda conta nova ganha 14 dias com tudo liberado.</p>${planos}</div>` : `<div class="diag__acoes"><a class="botao botao--cheio" href="${APP}" data-lugar="diagnostico-resultado">Começar grátis ${seta}</a></div>`}
+      ${planos ? `<div class="diag__planos"><h3 class="diag__h3">O plano que cabe na sua fazenda</h3><p class="diag__dica" data-diag-sem-porte>Marque lá em cima quantas cabeças a fazenda tem e o plano certo aparece aqui.</p><p class="diag__dica diag__motivo" data-diag-motivo hidden></p>${planos}${d.teste ? `<p class="diag__teste">${esc(d.teste)}</p>` : ''}</div>` : `<div class="diag__acoes"><a class="botao botao--cheio" href="${APP}" data-lugar="diagnostico-resultado">Começar grátis ${seta}</a></div>`}
       <div class="diag__acoes"><button class="botao botao--linha" type="reset">Refazer</button><button class="botao botao--linha" type="button" data-diag-imprimir>Imprimir</button></div>
       ${d.nota ? `<p class="diag__rodape">${rico(d.nota)}</p>` : ''}
     </div>
@@ -248,10 +248,14 @@ function diagnostico(d, slug) {
 .diag__plano { display: grid; gap: .4rem; padding: 1rem; border-radius: .875rem; border: 1.5px solid var(--verde-botao); background: var(--verde-claro); }
 .diag__plano[hidden] { display: none; }
 .diag__plano p { margin: 0; font-size: 1rem; line-height: 1.45; color: var(--tinta-2); }
-.diag__plano-nome { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
 .diag__plano-nome strong { font: 700 var(--t-h3)/1.2 var(--f-titulo); color: var(--tinta); }
-.diag__selo { padding: .2rem .6rem; border-radius: 999px; background: var(--verde-botao); color: #fff; font-size: 1rem; font-weight: 700; }
-.artigo__corpo .diag__plano-preco { font-weight: 700; color: var(--tinta); }
+.diag__selo { display: inline-block; padding: .1rem .6rem; border-radius: 999px; background: var(--verde-botao); color: #fff; font-size: 1rem; font-weight: 700; white-space: nowrap; }
+.artigo__corpo .diag__plano-preco { display: flex; flex-wrap: wrap; align-items: center; column-gap: .5rem; row-gap: .3rem; font-weight: 700; color: var(--tinta); }
+.diag__ano { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem; font-size: var(--t-h3); }
+.diag__ano, .diag__mes { white-space: nowrap; }
+.diag__mes { font-weight: 600; color: var(--tinta-2); }
+.diag__motivo[hidden] { display: none; }
+.artigo__corpo .diag__teste { margin: 0; font-size: 1rem; font-weight: 600; color: var(--verde-fundo); }
 .diag__plano .botao { justify-content: center; min-height: 3rem; margin-top: .3rem; }
 .diag__acoes { display: flex; flex-wrap: wrap; gap: .5rem; }
 .diag__acoes > * { flex: 1 1 8rem; justify-content: center; min-height: 3rem; }
@@ -259,11 +263,23 @@ function diagnostico(d, slug) {
 @media (min-width: 48rem) { .diag__perfil { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: no-preference) { .diag__pronto:not([hidden]) { animation: diag-entra .4s var(--saida) both; } }
 @keyframes diag-entra { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
-@media print { body * { visibility: hidden; } .diag__resultado, .diag__resultado * { visibility: visible; } .diag__resultado { position: absolute; inset: 0 0 auto; box-shadow: none; } .diag__acoes, .diag__plano .botao { display: none; } }
+/* Imprimir: só o resultado, no fluxo normal (1 a 2 páginas A4). Some com display: none tudo o que não é o resultado
+   nem um ancestral dele; visibility: hidden guardava o espaço da página inteira (9 páginas, quase todas em branco). */
+@media print {
+  body :not(:has(.diag__resultado)):not(.diag__resultado):not(.diag__resultado *) { display: none !important; }
+  body *:has(.diag__resultado) { margin: 0 !important; padding: 0 !important; border: 0 !important; box-shadow: none !important; background: none !important; min-height: 0 !important; display: block !important; width: auto !important; max-width: none !important; position: static !important; transform: none !important; }
+  .diag__resultado { box-shadow: none; break-inside: auto; }
+  @page { size: A4; margin: 14mm; }
+  .diag__prio > li, .diag__planos, .diag__placar { break-inside: avoid; }
+  .diag__h3 { break-after: avoid; }
+  .diag__acoes, .diag__plano .botao { display: none !important; }
+  .diag__pronto { animation: none !important; }
+}
 </style>
 <script>
 (() => {
   const calcular = ${d.calcular.toString()};
+  const indicar = ${d.indicar ? d.indicar.toString() : '(v) => ({ id: v.ordem[Math.max(0, v.ordem.indexOf(v.porte))], motivo: null })'};
   const dados = ${dados};
   const caixa = document.querySelector('[data-diag]');
   if (!caixa) return;
@@ -285,10 +301,13 @@ function diagnostico(d, slug) {
     });
   }
   function plano() {
-    const porte = caixa.querySelector('[data-diag-porte] input:checked'), escolhido = porte ? porte.value : 'campo';
-    [].forEach.call(caixa.querySelectorAll('[data-diag-plano]'), (b) => { b.hidden = b.getAttribute('data-diag-plano') !== escolhido; });
-    const aviso = caixa.querySelector('[data-diag-sem-porte]');
+    const porte = caixa.querySelector('[data-diag-porte] input:checked');
+    const produz = [].slice.call(caixa.querySelectorAll('[data-diag-produz] input:checked')).map((i) => i.value);
+    const r = indicar({ produz, porte: porte ? porte.value : null, ordem: dados.ordem, minimo: dados.minimo });
+    [].forEach.call(caixa.querySelectorAll('[data-diag-plano]'), (b) => { b.hidden = b.getAttribute('data-diag-plano') !== r.id; });
+    const aviso = caixa.querySelector('[data-diag-sem-porte]'), motivo = caixa.querySelector('[data-diag-motivo]');
     if (aviso) aviso.hidden = !!porte;
+    if (motivo) { motivo.textContent = r.motivo ? dados.motivo[r.motivo] : ''; motivo.hidden = !r.motivo; }
   }
   function roda(ev) {
     const alvo = ev && ev.target;
@@ -302,7 +321,7 @@ function diagnostico(d, slug) {
     const faltam = pontos.filter((x) => typeof x === 'number' && isNaN(x)).length;
     if (faltam) {
       falta.textContent = faltam === pontos.length ? 'Responda as ' + pontos.length + ' perguntas e a nota aparece aqui. Faltam ' + faltam + '.' : 'Falta' + (faltam > 1 ? 'm ' + faltam + ' perguntas' : ' 1 pergunta') + ' para a nota.';
-      pronto.hidden = true; return;
+      voz.textContent = ''; pronto.hidden = true; return;
     }
     const r = calcular({ pontos, maximos });
     if (r.nota === null) {

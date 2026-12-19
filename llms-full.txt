@@ -5414,27 +5414,27 @@ Não sei o que preciso declararJunto as notas numa caixa e entrego ao contadorAn
 Só vejo quando acabaConfiro olhando o depósitoAnoto a compra, não o usoAnoto entrada e saída de cada insumo
 9Lotação e pastoVocê sabe quantas cabeças cada pasto aguenta?
 Não seiVou pelo olho do capimSei a área, mas não conto a lotaçãoSei a área e a lotação de cada pastoNão tenho gado no pasto
-10Quem lança os dadosQuem anota o que acontece na fazenda?
-Ninguém anotaSó eu, quando lembroA equipe me avisa e eu anoto depoisQuem fez o serviço anota na horaTrabalho sozinho
+10Quem lança os dadosA equipe anota o serviço que faz na fazenda?
+A equipe não anotaAnota quando lembraA equipe me avisa e eu anoto depoisCada um anota no dia o serviço que fezTrabalho sozinho
 Sem JavaScript a nota não aparece sozinha. Faça à mão: a primeira resposta de cada pergunta vale 0, a segunda 1, a terceira 2 e a quarta 3. Some os pontos, divida por 3 vezes o número de perguntas que valem para a sua fazenda e multiplique por 10.
 Responda as 10 perguntas e a nota aparece aqui. Faltam 10.
 0de 10
 Por onde começar
 O plano que cabe na sua fazenda
-Marque lá em cima quantas cabeças a fazenda tem e o plano certo aparece aqui. Toda conta nova ganha 14 dias com tudo liberado.
+Marque lá em cima quantas cabeças a fazenda tem e o plano certo aparece aqui.
 Grátis
 Grátis para sempre, sem cartão
 1 fazenda, você e mais 1 pessoa e 50 animais com ficha, com caixa, vacinas, GTA e LCDPR.
-Começar grátis Produtorpague 10, use 12
-R$ 29,90 por mês, ou R$ 299 no ano
+Começar grátis Produtor
+R$ 299 no ano pague 10, use 12 (ou R$ 29,90 por mês)
 Até 300 animais com ficha, 2 fazendas e você e mais 3 pessoas, com reprodução e estoque.
-Criar conta grátis Fazendapague 10, use 12
-R$ 69,90 por mês, ou R$ 699 no ano
+Criar conta grátis Fazenda
+R$ 699 no ano pague 10, use 12 (ou R$ 69,90 por mês)
 Até 1.500 animais com ficha, 5 fazendas e você e mais 10 pessoas, com pesagem pela câmera.
-Criar conta grátis Grandepague 10, use 12
-R$ 199,90 por mês, ou R$ 1.999 no ano
+Criar conta grátis Grande
+R$ 1.999 no ano pague 10, use 12 (ou R$ 199,90 por mês)
 Animais com ficha sem limite, 20 fazendas e você e mais 50 pessoas, com a planilha importada por nós.
-Criar conta grátis
+Criar conta grátis Toda conta nova ganha 14 dias com tudo liberado, sem cartão.
 RefazerImprimir
 A nota mede a rotina de controle, não a qualidade do gado nem o lucro. Os números citados nas prioridades têm a fonte no fim da página.
 Como a nota é calculada
@@ -5452,10 +5452,9 @@ Com as 10 perguntas valendo: pontos somados ÷ 3, com uma casa.
 O que cada nível quer dizer
 NotaNívelO que fazer
 0 a 2,9Controle no começoCaderno do caixa e das vacinas
-3 a 5,9Controle pela metadeFechar resultado por lote e custo
+3 a 5,9Controle pela metadeFechar o resultado de cada atividade
 6 a 8,4Bem encaminhadaFechar as áreas com nota baixa
 8,5 a 10Fazenda bem controladaUsar os números para decidir
-Os níveis são faixas da própria ferramenta, na mesma ordem de importância do desempate.
 Nota baixa não quer dizer fazenda ruim. Tem fazenda de gado bom que vende bem e não anota nada: ela só não sabe de onde vem o lucro nem para onde vai. O diagnóstico olha a rotina de controle, que é o que deixa repetir o que deu certo.
 As 10 áreas que o diagnóstico olha
 Pesagem: a conta do ganho está na calculadora de GMD.
