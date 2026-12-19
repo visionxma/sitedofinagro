@@ -119,7 +119,7 @@ O que acontece depois do teste?
 Depois dos 14 dias, a conta passa sozinha para o plano Grátis, sem cobrança e sem pedir cartão. Tudo o que você lançou continua lá: ver, editar e exportar funcionam em qualquer plano. Se o rebanho ou a equipe passar do limite do Grátis, o app avisa e mostra o plano que cabe no seu uso.
 Começar o teste grátis
 Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo no app: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
 Ver a planilha de controle de gado
 Quantas pessoas podem usar a mesma fazenda?
 No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas permissões. Para mais gente, o Produtor leva você e mais 3, o Fazenda mais 10 e o Grande mais 50. Também dá para pôr só uma pessoa a mais por R$ 7,90 por mês, sem trocar de plano.
@@ -128,7 +128,7 @@ Dá para cuidar de mais de uma fazenda?
 Dá. Cada fazenda tem o seu rebanho, o seu dinheiro e o seu estoque, e os relatórios mostram o resultado de cada uma. O Grátis tem 1 fazenda, o Produtor 2, o Fazenda 5 e o Grande 20, e uma fazenda a mais sai por R$ 9,90 por mês em qualquer plano.
 Ver como o FINAGRO organiza a gestão
 O FINAGRO emite a GTA?
-Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, o app lembra 1 dia antes do vencimento e avisa quando falta anotar a vacina que trava a guia.
+Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, por fazenda, com a validade e o PDF da guia guardados, e o app avisa quando falta anotar a vacina que trava a guia.
 Ver como emitir a GTA no seu estado
 O app gera o LCDPR?
 Gera o arquivo do Livro Caixa Digital do Produtor Rural no leiaute da Receita Federal, com as receitas e despesas lançadas. O contador confere, completa os dados do contribuinte e das contas bancárias e valida no programa da Receita antes de entregar.
@@ -204,13 +204,13 @@ Avisar vacina e pesagem atrasadaNãoSó com fórmula montada à mãoSim, sozinho
 Mais de uma pessoa lançandoUm caderno por vezArquivo que se perde em cópiasCada um no seu acesso
 Fórmula do seu jeitoNãoSim, livreOs cálculos são os do app
 CustoPapelGrátisGrátis com 50 animais com ficha e lote sem limite
-Se você já tem tudo numa planilha, não precisa redigitar: no Excel, salve como CSV e o FINAGRO importa o cadastro dos animais. A planilha de controle de gado já vem com as colunas que o app aceita.
+Se você já tem tudo numa planilha, não precisa redigitar: envie a planilha do Excel (.xlsx) ou em CSV, sem converter, e o FINAGRO importa o cadastro dos animais. A planilha de controle de gado já vem com as colunas que o app aceita.
 Como o FINAGRO avisa o que está atrasado
 O painel abre com o que pede atenção. Alguns exemplos de alerta que o app gera a partir do que você lançou:
 Bezerras na idade da vacina de brucelose. A vacinação de todas as fêmeas bovinas e bubalinas entre 3 e 8 meses é obrigatória pelo programa nacional de brucelose e tuberculose (PNCEBT), do Ministério da Agricultura.
 Animais sem pesagem há mais de 60 dias, para o GMD não ficar no escuro.
 Vacinas e declarações obrigatórias do seu estado, na tela "O que vence".
-GTA perto do vencimento, um dia antes.
+Vacina que falta anotar e que trava a emissão da GTA.
 Quanto custa
 O plano Grátis é para sempre: 1 fazenda, você e mais 1 pessoa e 50 animais com ficha, com lote, vacinas, GTA e dinheiro sem limite. Quem precisa de mais tem o Produtor (R$ 29,90 por mês, 300 animais com ficha e a reprodução), o Fazenda (R$ 69,90, 1.500 animais) e o Grande (R$ 199,90, sem limite), e toda conta nova ganha 14 dias com tudo liberado.
 Comece o controle do rebanho hoje.
@@ -337,17 +337,17 @@ As regras e os prazos mudam de um estado para outro. Na dúvida, confira com a a
 Como o FINAGRO ajuda
 O FINAGRO não emite a GTA. Ele cuida do que vem antes e do que vem depois:
 Antes: avisa quando há bezerras na idade da vacina de brucelose ainda sem a vacina anotada, e a tela "O que vence" lista as vacinas e declarações obrigatórias do seu estado para o que você cria.
-Depois: você registra cada GTA emitida (quantidade por categoria e, no caso de cavalos, os exames), e o app lembra um dia antes do vencimento.
+Depois: você registra cada GTA emitida (quantidade por categoria e, no caso de cavalos, os exames), com a validade e o PDF da guia.
 Não deixe a vacina travar a venda.
 O FINAGRO avisa antes, de graça e sem limite de GTAs.
 Começar grátis
 Perguntas sobre GTA
 O FINAGRO emite a GTA?
-Não. A GTA é emitida no sistema da defesa agropecuária do seu estado. O FINAGRO guarda as guias emitidas, lembra o vencimento e avisa as pendências de vacina que costumam travar a emissão.
+Não. A GTA é emitida no sistema da defesa agropecuária do seu estado. O FINAGRO guarda as guias emitidas, com a validade e o PDF, e avisa as pendências de vacina que costumam travar a emissão.
 Quanto custa a GTA?
 A taxa é definida por cada estado e muda conforme a espécie e a quantidade de animais. O valor atualizado está no site da agência de defesa agropecuária do seu estado.
 A GTA tem validade?
-Tem. O prazo de validade vem escrito na própria guia e depende do trajeto. No FINAGRO, a GTA registrada fica ativa até a data de vencimento e o app avisa um dia antes.
+Tem. O prazo de validade vem escrito na própria guia e depende do trajeto. No FINAGRO, você digita a validade em dias e o app mostra e guarda a data final da guia.
 Fontes: Ministério da Agricultura e Pecuária, Instrução Normativa nº 9/2021, habilitação para emissão da GTA e PNCEBT; Defesa Agropecuária de São Paulo, Instrução Normativa MAPA nº 19/2011.
 Veja também: controle de rebanho e calculadora de GMD.
 
@@ -509,7 +509,7 @@ Para ver a tela, só com demonstração
 Você baixa, diz o que cria e lança a primeira cabeça hoje. Sem vendedor e sem cartão.
 14 dias com tudo liberado
 iPhone, Android e navegador
-Importa a planilha em CSV
+Importa planilha Excel ou CSV
 Relatório em PDF e planilha
 14
 dias com tudo liberado na conta nova, sem cartão: pesagem pela câmera, reprodução, máquinas e lavoura. Depois, o plano grátis segue para sempre.
@@ -527,7 +527,7 @@ Pesagem, vacina e despesa pelo celular, mesmo longe do sinal.
 4Bata o olho no lote e no caixa
 O ganho entre as pesagens, a vacina que vence e o saldo previsto, sem passar nada a limpo.
 E o que o FINAGRO não faz?
-Não emite GTA nem nota fiscal e não liga balança nem brinco eletrônico. Ele guarda as GTAs emitidas, lembra o vencimento 1 dia antes, e o peso você digita no curral.
+Não emite GTA nem nota fiscal e não liga balança nem brinco eletrônico. Ele guarda as GTAs emitidas, com a validade e o PDF da guia, e o peso você digita no curral.
 O FINAGRO é grátis mesmo?
 É. O plano Grátis é para sempre e não pede cartão: 1 fazenda, você e mais 1 pessoa, 50 animais com ficha e lote de qualquer tamanho, com dinheiro, vacinas, GTA e tarefas sem limite. Toda conta nova ganha 14 dias com tudo liberado. Para mais animais com ficha, fazendas ou gente, há o Produtor (R$ 29,90 por mês), o Fazenda (R$ 69,90) e o Grande (R$ 199,90).
 E se o meu rebanho passar de 50 cabeças?
@@ -535,7 +535,7 @@ Só conta o animal com ficha individual. O gado lançado no lote não entra ness
 Funciona sem internet no curral?
 Para lançar, funciona. Sem sinal, o gasto, a venda ou a vacina ficam salvos no celular e sobem sozinhos quando a internet voltar, e o app avisa isso na hora. Para entrar pela primeira vez num aparelho e para ver o que a equipe lançou em outro celular, é preciso sinal.
 Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está na planilha.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está na planilha.
 Antes da próxima pesagem
 A próxima pesagem vai para a caderneta, ou para o celular?
 Baixe o FINAGRO e lance o primeiro lote hoje, do curral ao caixa. Ninguém liga para marcar reunião.
@@ -707,7 +707,7 @@ Começar grátis
 9:41
 Sanidade
 A vacina avisa antes de vencer.
-O app lembra a vacina e a GTA antes de vencer e mostra o que fazer hoje na fazenda. Sem limite, inclusive no Grátis.
+O app avisa a vacina antes de vencer, guarda a GTA com a validade e mostra o que fazer hoje na fazenda. Sem limite, inclusive no Grátis.
 Começar grátis
 9:41
 Quem usa recomenda.
@@ -746,7 +746,7 @@ O que acontece depois do teste?
 Depois dos 14 dias, a conta passa sozinha para o plano Grátis, sem cobrança e sem pedir cartão. Tudo o que você lançou continua lá: ver, editar e exportar funcionam em qualquer plano. Se o rebanho ou a equipe passar do limite do Grátis, o app avisa e mostra o plano que cabe no seu uso.
 Começar o teste grátis
 Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo no app: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
 Ver a planilha de controle de gado
 Quantas pessoas podem usar a mesma fazenda?
 No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas permissões. Para mais gente, o Produtor leva você e mais 3, o Fazenda mais 10 e o Grande mais 50. Também dá para pôr só uma pessoa a mais por R$ 7,90 por mês, sem trocar de plano.
@@ -755,7 +755,7 @@ Dá para cuidar de mais de uma fazenda?
 Dá. Cada fazenda tem o seu rebanho, o seu dinheiro e o seu estoque, e os relatórios mostram o resultado de cada uma. O Grátis tem 1 fazenda, o Produtor 2, o Fazenda 5 e o Grande 20, e uma fazenda a mais sai por R$ 9,90 por mês em qualquer plano.
 Ver como o FINAGRO organiza a gestão
 O FINAGRO emite a GTA?
-Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, o app lembra 1 dia antes do vencimento e avisa quando falta anotar a vacina que trava a guia.
+Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, por fazenda, com a validade e o PDF da guia guardados, e o app avisa quando falta anotar a vacina que trava a guia.
 Ver como emitir a GTA no seu estado
 O app gera o LCDPR?
 Gera o arquivo do Livro Caixa Digital do Produtor Rural no leiaute da Receita Federal, com as receitas e despesas lançadas. O contador confere, completa os dados do contribuinte e das contas bancárias e valida no programa da Receita antes de entregar.
@@ -876,7 +876,7 @@ O que acontece depois do teste?
 Depois dos 14 dias, a conta passa sozinha para o plano Grátis, sem cobrança e sem pedir cartão. Tudo o que você lançou continua lá: ver, editar e exportar funcionam em qualquer plano. Se o rebanho ou a equipe passar do limite do Grátis, o app avisa e mostra o plano que cabe no seu uso.
 Começar o teste grátis
 Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo no app: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
 Ver a planilha de controle de gado
 Quantas pessoas podem usar a mesma fazenda?
 No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas permissões. Para mais gente, o Produtor leva você e mais 3, o Fazenda mais 10 e o Grande mais 50. Também dá para pôr só uma pessoa a mais por R$ 7,90 por mês, sem trocar de plano.
@@ -885,7 +885,7 @@ Dá para cuidar de mais de uma fazenda?
 Dá. Cada fazenda tem o seu rebanho, o seu dinheiro e o seu estoque, e os relatórios mostram o resultado de cada uma. O Grátis tem 1 fazenda, o Produtor 2, o Fazenda 5 e o Grande 20, e uma fazenda a mais sai por R$ 9,90 por mês em qualquer plano.
 Ver como o FINAGRO organiza a gestão
 O FINAGRO emite a GTA?
-Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, o app lembra 1 dia antes do vencimento e avisa quando falta anotar a vacina que trava a guia.
+Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, por fazenda, com a validade e o PDF da guia guardados, e o app avisa quando falta anotar a vacina que trava a guia.
 Ver como emitir a GTA no seu estado
 O app gera o LCDPR?
 Gera o arquivo do Livro Caixa Digital do Produtor Rural no leiaute da Receita Federal, com as receitas e despesas lançadas. O contador confere, completa os dados do contribuinte e das contas bancárias e valida no programa da Receita antes de entregar.
@@ -1006,7 +1006,7 @@ O que acontece depois do teste?
 Depois dos 14 dias, a conta passa sozinha para o plano Grátis, sem cobrança e sem pedir cartão. Tudo o que você lançou continua lá: ver, editar e exportar funcionam em qualquer plano. Se o rebanho ou a equipe passar do limite do Grátis, o app avisa e mostra o plano que cabe no seu uso.
 Começar o teste grátis
 Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo no app: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
 Ver a planilha de controle de gado
 Quantas pessoas podem usar a mesma fazenda?
 No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas permissões. Para mais gente, o Produtor leva você e mais 3, o Fazenda mais 10 e o Grande mais 50. Também dá para pôr só uma pessoa a mais por R$ 7,90 por mês, sem trocar de plano.
@@ -1015,7 +1015,7 @@ Dá para cuidar de mais de uma fazenda?
 Dá. Cada fazenda tem o seu rebanho, o seu dinheiro e o seu estoque, e os relatórios mostram o resultado de cada uma. O Grátis tem 1 fazenda, o Produtor 2, o Fazenda 5 e o Grande 20, e uma fazenda a mais sai por R$ 9,90 por mês em qualquer plano.
 Ver como o FINAGRO organiza a gestão
 O FINAGRO emite a GTA?
-Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, o app lembra 1 dia antes do vencimento e avisa quando falta anotar a vacina que trava a guia.
+Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, por fazenda, com a validade e o PDF da guia guardados, e o app avisa quando falta anotar a vacina que trava a guia.
 Ver como emitir a GTA no seu estado
 O app gera o LCDPR?
 Gera o arquivo do Livro Caixa Digital do Produtor Rural no leiaute da Receita Federal, com as receitas e despesas lançadas. O contador confere, completa os dados do contribuinte e das contas bancárias e valida no programa da Receita antes de entregar.
@@ -1136,7 +1136,7 @@ O que acontece depois do teste?
 Depois dos 14 dias, a conta passa sozinha para o plano Grátis, sem cobrança e sem pedir cartão. Tudo o que você lançou continua lá: ver, editar e exportar funcionam em qualquer plano. Se o rebanho ou a equipe passar do limite do Grátis, o app avisa e mostra o plano que cabe no seu uso.
 Começar o teste grátis
 Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo no app: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
 Ver a planilha de controle de gado
 Quantas pessoas podem usar a mesma fazenda?
 No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas permissões. Para mais gente, o Produtor leva você e mais 3, o Fazenda mais 10 e o Grande mais 50. Também dá para pôr só uma pessoa a mais por R$ 7,90 por mês, sem trocar de plano.
@@ -1145,7 +1145,7 @@ Dá para cuidar de mais de uma fazenda?
 Dá. Cada fazenda tem o seu rebanho, o seu dinheiro e o seu estoque, e os relatórios mostram o resultado de cada uma. O Grátis tem 1 fazenda, o Produtor 2, o Fazenda 5 e o Grande 20, e uma fazenda a mais sai por R$ 9,90 por mês em qualquer plano.
 Ver como o FINAGRO organiza a gestão
 O FINAGRO emite a GTA?
-Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, o app lembra 1 dia antes do vencimento e avisa quando falta anotar a vacina que trava a guia.
+Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, por fazenda, com a validade e o PDF da guia guardados, e o app avisa quando falta anotar a vacina que trava a guia.
 Ver como emitir a GTA no seu estado
 O app gera o LCDPR?
 Gera o arquivo do Livro Caixa Digital do Produtor Rural no leiaute da Receita Federal, com as receitas e despesas lançadas. O contador confere, completa os dados do contribuinte e das contas bancárias e valida no programa da Receita antes de entregar.
@@ -1196,15 +1196,16 @@ Endereço: https://finagro.app/guias
 FINAGRO
 Guias
 Guias, calculadoras e modelos para tocar a fazenda
-79 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
-79páginas
+81 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
+81páginas
 14calculadoras
 8modelos e planilhas
 Escolher um aplicativoGado de corteLeiteLavouraDinheiro e impostoTerra e documentosOutras criações
 Escolher um aplicativo
 Comparações com fonte e o que conferir antes de contratar.
-ComparativoAlternativa ao JetBovQuanto custa o JetBov e o FINAGRO com preço aberto.
+ComparativoAlternativa ao JetBovJetBov Digital a R$ 109,90 por mês; FINAGRO de preço aberto.
 GuiaApp para controle de gadoO que conferir antes de baixar e quanto custa.
+ComparativoJetBov ou iRanchoJetBov e iRancho lado a lado, e o FINAGRO de preço aberto.
 ComparativoMelhores apps de gestãoSeis opções comparadas pelo que cada site publica.
 GuiaO que é o FINAGROO que faz, o que não faz, quanto custa e para quem é.
 GuiaSoftware de gestão ruralO que cobrar de um sistema antes de contratar.
@@ -1237,6 +1238,7 @@ Modelo prontoFicha de controle de gadoFicha individual do animal, pronta para im
 CalculadoraÍndices zootécnicosPrenhez, natalidade, desmama e desfrute.
 GuiaPeso do boi pela fitaMeça o tórax e estime o peso sem balança.
 PlanilhaPlanilha de controle de gadoPlanilha grátis para baixar, em Excel e CSV.
+GuiaPNIB, guia práticoO que o PNIB exige em 2027, 2030 e 2033 e o que fazer agora.
 GuiaRastreabilidade bovinaSISBOV, PNIB e o que muda a partir de 2027.
 CalculadoraRendimento de carcaçaPeso vivo e carcaça viram rendimento e arrobas.
 CalculadoraTaxa de lotaçãoConverta cabeças e peso em UA por hectare.
@@ -1301,7 +1303,7 @@ Começar grátis
 
 ---
 
-## Alternativa ao JetBov: preço, teste e o que comparar
+## Alternativa ao JetBov: preço (R$ 109,90) e o que comparar
 Endereço: https://finagro.app/alternativa-ao-jetbov
 
 
@@ -1311,24 +1313,25 @@ Alternativa ao JetBov
 ComparativoEscolher um aplicativo
 Alternativa ao JetBov: quanto custa e o que comparar antes de contratar
 Quanto custa o JetBov e qual é uma alternativa com preço aberto?
-O JetBov não publica preço: os quatro níveis de plano aparecem como sob consulta e o valor vem depois da demonstração. O FINAGRO mostra o preço no site: plano Grátis para sempre e planos pagos de R$ 29,90 a R$ 199,90 por mês, com o anual pelo preço de dez meses.
+Na página de planos, os quatro níveis do JetBov aparecem como sob consulta, mas o Pecuária Digital tem botão Comprar: a página de pagamento mostrava, em 18/12/2026, R$ 109,90 por mês para até 100 animais. O FINAGRO mostra o preço no site: Grátis para sempre e pagos de R$ 29,90 a R$ 199,90 por mês.
 Começar grátisBaixar para iPhone
 Atualizado em 18/12/2026
 Quanto custa o JetBov?
-O preço do JetBov não é público. Na página de planos, lida em 18 de dezembro de 2026, os quatro níveis (Pecuária Digital, Pecuária de Precisão, Pecuária de Decisão e Corporativo) aparecem como sob consulta, com botões para pedir demonstração e orçamento. A página também cita uma política de descontos para associações, cooperativas e sindicatos rurais.
-Para saber quanto a fazenda vai pagar, o caminho é preencher o formulário. O site informa que um especialista entra em contato em até 1 dia útil e que o teste grátis é de 7 dias, com login enviado depois do formulário, sem cartão de crédito.
+Na página de planos, lida em 18 de dezembro de 2026, os quatro níveis (Pecuária Digital, Pecuária de Precisão, Pecuária de Decisão e Corporativo) aparecem como sob consulta, com botões para pedir demonstração e orçamento. A página também cita uma política de descontos para associações, cooperativas e sindicatos rurais.
+O nível Pecuária Digital tem ainda um botão Comprar, que leva à página de pagamento do JetBov. Aberta em 18/12/2026, ela mostrava R$ 109,90 no total da assinatura mensal do Pecuária Digital, na faixa de até 100 animais; a mesma página oferece faixas de 100 em 100, até 2.000 animais.
+Nos outros três níveis, o caminho é preencher o formulário. O site informa que um especialista entra em contato em até 1 dia útil e que o teste grátis é de 7 dias, com login enviado depois do formulário, sem cartão de crédito.
 Quem compara sistema para 500 cabeças ou mais decide melhor depois de ver pelo menos duas pesagens do mesmo lote lançadas no aplicativo, com o ganho calculado.
 Qual alternativa ao JetBov mostra o preço?
 O FINAGRO publica o preço no site e não pede conversa com vendedor para começar. Toda conta nova ganha 14 dias com tudo liberado, sem cartão, e depois passa sozinha para o plano Grátis, que não tem prazo: 1 fazenda, você e mais 1 pessoa, 50 animais com ficha e lote sem limite de cabeças, com dinheiro, vacinas e tarefas sem limite. Os planos pagos são o Produtor (R$ 29,90 por mês ou R$ 299 por ano: 300 animais com ficha e 2 fazendas), o Fazenda (R$ 69,90 ou R$ 699 por ano: 1.500 animais com ficha e 5 fazendas) e o Grande (R$ 199,90 ou R$ 1.999 por ano: animais sem limite, 20 fazendas e implantação feita pela equipe).
 O que se comparaFINAGROJetBov
-Preço no siteGrátis; pagos de R$ 29,90 a R$ 199,90 por mêsNão é público (sob consulta)
-Como começarCadastro no app, sem vendedorFormulário e demonstração
+Preço no siteGrátis; pagos de R$ 29,90 a R$ 199,90 por mêsDigital: R$ 109,90 por mês até 100 animais; os outros níveis sob consulta
+Como começarCadastro no app, sem vendedorFormulário e demonstração; no nível Digital, compra online
 Tempo para testar14 dias com tudo liberado; depois, plano Grátis sem prazoTeste de 7 dias
 Fazendas no plano de entrada1 no Grátis e 2 no ProdutorAté 1 no nível Pecuária Digital
 Financeiro e fluxo de caixaNo plano grátisA partir do nível Pecuária de Precisão
-JetBov: página de planos e página inicial do site oficial, lidas em 18/12/2026. FINAGRO: preços do site finagro.app. Condições mudam: confirme no site de cada um.
+JetBov: página de planos, página inicial e página de pagamento do site oficial, lidas em 18/12/2026. FINAGRO: preços do site finagro.app. Condições mudam: confirme no site de cada um.
 O que o JetBov informa e o FINAGRO não faz
-Comparação séria diz os dois lados. O site do JetBov informa automação com RFID (identificação por radiofrequência) e balança eletrônica pelos aplicativos de coleta, e o nível Corporativo traz integração por API com outros sistemas.
+Comparação séria diz os dois lados. O site do JetBov informa automação com RFID (identificação por radiofrequência) e balança eletrônica pelos aplicativos de coleta, e, a partir do nível Pecuária de Decisão, integração por API com ERPs e outros sistemas.
 O FINAGRO não integra balança nem leitor de brinco eletrônico: o peso é digitado na ficha do animal ou do lote, e o app calcula o ganho entre uma pesagem e outra. Se a sua rotina de curral depende de balança ligada ao sistema, pergunte isso na demonstração de qualquer fornecedor e peça para ver funcionando.
 Fazenda grande: o que muda na conta do sistema?
 Com 500, 1.000 ou 3.000 cabeças, o que pesa no preço do sistema costuma ser o número de animais, de fazendas e de pessoas lançando. Antes de assinar qualquer contrato anual, ponha no papel:
@@ -1340,7 +1343,7 @@ O aplicativo lança sem sinal no curral e no pasto?
 No FINAGRO as respostas estão no site: lote sem limite de cabeças em todos os planos, 1.500 animais com ficha no plano Fazenda e sem limite no Grande, anual pelo preço de dez meses, relatórios em PDF e em planilha (CSV), e lançamento sem sinal que sobe quando a internet volta. Para ver outras opções lado a lado, leia os melhores aplicativos de gestão rural.
 Como trocar de sistema sem parar o curral
 Exporte do sistema atual a lista de animais em planilha.
-Salve a planilha como CSV e importe no FINAGRO: animais, despesas, receitas, fornecedores e estoque entram por arquivo CSV.
+Importe no FINAGRO a planilha do Excel (.xlsx) ou em CSV: animais, despesas, receitas e fornecedores entram por arquivo, e o estoque a partir do plano Produtor.
 Monte os lotes e lance a primeira pesagem de cada um.
 Chame a equipe com o papel e a permissão de cada pessoa.
 Esta página compara informação pública dos dois sites. O FINAGRO é nosso. Antes de contratar qualquer sistema, teste com os dados da sua fazenda e peça o preço por escrito.
@@ -1354,7 +1357,7 @@ O preço do FINAGRO está aberto: comece hoje, sem vendedor.
 Começar grátis
 Perguntas sobre o JetBov e alternativas
 Quanto custa o JetBov por mês?
-O JetBov não publica o valor. Na página de planos, lida em 18/12/2026, os quatro níveis aparecem como sob consulta, e o preço vem depois do formulário e da demonstração.
+Depende do nível. Na página de planos, lida em 18/12/2026, os quatro níveis aparecem como sob consulta. No Pecuária Digital, o botão Comprar leva à página de pagamento, que mostrava R$ 109,90 por mês para até 100 animais. Nos outros níveis, a página pede contato e demonstração.
 O JetBov tem teste grátis?
 Sim. O site oficial informa teste grátis de 7 dias, com login e senha enviados depois do formulário, sem cartão de crédito.
 Qual sistema de gestão pecuária tem plano grátis?
@@ -1362,13 +1365,14 @@ O FINAGRO tem o plano Grátis, para sempre e sem cartão, com 1 fazenda, você e
 O FINAGRO funciona com balança eletrônica?
 Não. O FINAGRO não integra balança nem leitor de brinco eletrônico. O peso é digitado na ficha ou no lote, e o app calcula o ganho entre as pesagens.
 Consigo levar meus animais de outro sistema para o FINAGRO?
-Sim, por planilha em CSV. O FINAGRO importa animais, despesas, receitas, fornecedores e estoque; arquivo do Excel precisa ser salvo como CSV antes.
+Sim, pela planilha do Excel (.xlsx) ou em CSV, sem converter. O FINAGRO importa animais, despesas, receitas e fornecedores e, a partir do plano Produtor, os itens de estoque.
 Fontes
 JetBov, planos e preços (lido em 18/12/2026)
 JetBov, página inicial (lida em 18/12/2026)
+JetBov, página de pagamento do nível Pecuária Digital (aberta em 18/12/2026)
 Veja também
 Melhores apps de gestãoSoftware de gestão ruralApp para controle de gadoTodos os guiasDo mesmo assunto
-O que é o FINAGRO
+JetBov ou iRanchoO que é o FINAGRO
 Nesta página
 Quanto custa o JetBov?
 Qual alternativa ao JetBov mostra o preço?
@@ -1423,21 +1427,21 @@ Ficha do animal com brinco, raça, sexo, nascimento, peso e foto, e lote de qual
 Pesagem com o ganho entre uma e outra, e aviso de animal sem pesar há mais de 60 dias.
 Vacinas e sanidade, com aviso das bezerras na idade da vacina de brucelose ainda sem a vacina anotada.
 Reprodução com parto previsto e desmame, direto da ficha.
-GTA registrada com lembrete 1 dia antes do vencimento, e a tela O que vence com as vacinas e declarações do seu estado.
+GTA registrada por fazenda, com a validade e o PDF da guia, e a tela O que vence com as vacinas e declarações do seu estado.
 Quanto custa
 No FINAGRO, o plano Grátis é para sempre e não pede cartão. Entram 1 fazenda, você e mais 1 pessoa e 50 animais com ficha, com vacinas, GTA, dinheiro e tarefas sem limite. Lote não tem limite de cabeças: o confinamento, o galpão de aves e o tanque de peixe contam como um lote só.
 Os planos pagos começam no Produtor, R$ 29,90 por mês, com 300 animais com ficha, reprodução e índices. O Fazenda, R$ 69,90, vai a 1.500 animais e libera a pesagem pela câmera e as máquinas; o Grande, R$ 199,90, não tem limite de animais. Toda conta nova ganha 14 dias com tudo liberado.
 Não há demonstração para agendar nem vendedor para esperar. Você baixa, conta o que cria e começa a lançar no mesmo dia.
 O que o FINAGRO não faz
 Melhor saber antes de baixar:
-Não emite GTA. A guia sai no sistema da defesa agropecuária do seu estado; o FINAGRO guarda a guia emitida e lembra o vencimento.
+Não emite GTA. A guia sai no sistema da defesa agropecuária do seu estado; o FINAGRO guarda a guia emitida, com a validade e o PDF.
 Não se liga a balança eletrônica nem a leitor de brinco. O peso é digitado na hora da pesagem.
 Não é coleira nem rastreador: mostra o que foi lançado, não onde o animal está.
 Se o seu curral trabalha com balança ligada ao sistema, ou se a fazenda precisa de certificação de rastreabilidade para exportar, procure um sistema feito para isso. Para organizar rebanho, lida e dinheiro no celular, o FINAGRO resolve.
 Como começar hoje
 No iPhone, baixe o FINAGRO na App Store. No Android, baixe o APK. No computador, abra app.finagro.app no navegador. Entre com a conta Google ou com e-mail e senha.
 Conte o que você cria e quantos. O painel se monta para gado de corte, leite, aves, suínos, peixes ou abelhas.
-Cadastre o primeiro lote ou importe a planilha que você já usa (no Excel, salve como CSV). A partir daí, cada pesagem e cada vacina entram em poucos toques.
+Cadastre o primeiro lote ou importe a planilha que você já usa, do Excel (.xlsx) ou em CSV, sem converter. A partir daí, cada pesagem e cada vacina entram em poucos toques.
 Três contas aparecem logo na primeira semana de uso: o peso em arroba na calculadora de arroba do boi, as doses do calendário de vacinação bovina e a data do parto na calculadora de gestação bovina.
 Seu rebanho no celular ainda hoje, sem agendar demonstração.
 14 dias com tudo liberado, sem cartão. Depois, 50 animais com ficha grátis para sempre.
@@ -1450,12 +1454,12 @@ Para lançar, funciona. O gasto, a venda, a pesagem ou a vacina ficam salvos no 
 Dá para usar no iPhone, no Android e no computador?
 Dá. No iPhone, o aplicativo está na App Store; no Android, baixe o APK em finagro.app/android; no computador e no tablet, o FINAGRO abre pelo navegador, em app.finagro.app, com a mesma conta e os mesmos dados.
 Consigo passar a minha planilha para o aplicativo?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo. O FINAGRO importa o cadastro dos animais, as despesas e as receitas, sem digitar tudo de novo.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter. O FINAGRO importa o cadastro dos animais, as despesas e as receitas, sem digitar tudo de novo.
 Preciso cadastrar animal por animal?
 Não. Você pode cadastrar só o lote, com o número de cabeças e o peso, e deixar a ficha individual para matrizes, touros e animais que você acompanha de perto.
 Veja também
 Planilha de controle de gadoControle de rebanhoSoftware de gestão ruralTodos os guiasDo mesmo assunto
-Melhores apps de gestãoO que é o FINAGROAlternativa ao JetBov
+JetBov ou iRanchoMelhores apps de gestãoO que é o FINAGROAlternativa ao JetBov
 Nesta página
 Sete coisas para conferir antes de baixar qualquer um
 Caderno, planilha ou aplicativo
@@ -1463,6 +1467,99 @@ O que o FINAGRO faz no rebanho
 Quanto custa
 O que o FINAGRO não faz
 Como começar hoje
+Perguntas frequentes
+FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
+Grátis para sempre, sem cartão
+Lote sem limite de cabeças
+14 dias com tudo liberado
+Começar grátisBaixar para iPhone
+
+
+---
+
+## JetBov ou iRancho: preço, teste e qual escolher
+Endereço: https://finagro.app/jetbov-ou-irancho
+
+
+FINAGRO
+Guias
+JetBov ou iRancho
+ComparativoEscolher um aplicativo
+JetBov ou iRancho: qual escolher e o que comparar antes de contratar
+JetBov ou iRancho: qual escolher para a fazenda de gado de corte?
+Os dois são sistemas de pecuária de corte que ligam balança e leitor RFID. O iRancho cobra por faixa de rebanho, sem valor no site; o JetBov mostrava, em 18/12/2026, R$ 109,90 por mês no nível Digital, até 100 animais; os outros níveis, sob consulta. O FINAGRO não liga balança e tem Grátis para sempre e pagos de R$ 29,90 a R$ 199,90.
+Começar grátisBaixar para iPhone
+Atualizado em 18/12/2026
+Quanto custam o JetBov e o iRancho?
+O iRancho não mostra o valor em reais no site, e o JetBov mostra só o do nível Pecuária Digital, na página de pagamento. Nos outros casos, o produtor preenche um formulário e espera o contato; no JetBov, o site fala em até 1 dia útil. Até lá, a conta do ano não fecha.
+JetBov: a página de planos, lida em 18/12/2026, mostra quatro níveis (Pecuária Digital, de Precisão, de Decisão e Corporativo), todos sob consulta. No Pecuária Digital, o botão Comprar leva à página de pagamento, que mostrava R$ 109,90 por mês para até 100 animais, com faixas até 2.000 animais.
+iRancho: o site informa que os planos são divididos por faixa de rebanho e que o produtor paga pela quantidade de animais; acima de 10 mil animais, o caminho é falar com a empresa. O quadro de planos do site não traz valor.
+FINAGRO: o preço está no site. Grátis para sempre; Produtor a R$ 29,90 por mês, Fazenda a R$ 69,90 e Grande a R$ 199,90, e no anual cada um sai pelo preço de dez meses.
+O que cada um publica, lado a lado?
+O que se comparaJetBoviRanchoFINAGRO
+Preço no siteDigital: R$ 109,90 por mês até 100 animais; os outros sob consultaNão é público (por faixa de rebanho)Grátis; pagos de R$ 29,90 a R$ 199,90 por mês
+Como testarTeste grátis de 7 dias, sem cartão, depois do formulárioTeste gratuito depois do formulário14 dias com tudo liberado, sem cartão, direto no app
+FazendasAté 1 no nível Pecuária DigitalIlimitadas; o preço vem pelos animais1 no Grátis, 2 no Produtor, 5 no Fazenda e 20 no Grande
+Pessoas na contaIlimitadas no Pecuária DigitalQuantos colaboradores quiserVocê e mais 1 no Grátis, até você e mais 50 no Grande
+Balança e RFIDSim, pelos apps de coletaSim: brincos, bastões, balanças e leitores RFIDNão integra; o peso é digitado
+Sem internetColeta offline pelo appCurral e app sem internetLança sem sinal e sobe depois
+iPhone e AndroidApps na App Store e na loja do AndroidApps na App Store e app no AndroidApp na App Store, no Android (Google Play ou APK) e navegador
+Financeiro e fluxo de caixaA partir do nível Pecuária de PrecisãoGestão financeira, segundo o siteJá no plano Grátis
+JetBov: página de planos, página inicial e página de pagamento; iRancho: página inicial e perguntas frequentes; App Store do Brasil; tudo lido em 18/12/2026. FINAGRO: preços e limites do site finagro.app. Condições mudam: confirme no site de cada um.
+Qual escolher para o tamanho da sua fazenda?
+Depende do que manda no seu curral. Pelo que os sites publicam:
+Se a rotina depende de balança, bastão e leitor RFID ligados ao sistema, JetBov e iRancho fazem isso, e o iRancho cita brincos, bastões, balanças e leitores de diferentes marcas.
+Se você tem muitas fazendas e quer pagar pelos animais, e não pelo número de propriedades, o iRancho informa fazendas ilimitadas e preço por faixa de rebanho. Confinamento é módulo à parte.
+Se a equipe usa iPhone no campo, os três têm app na App Store: o iRancho com o iRancho Campo, o Confinamento e o RePro, e o JetBov com os apps de curral, de pasto e do gestor.
+Se você quer saber o preço antes de falar com alguém e começar hoje, o FINAGRO tem plano Grátis sem prazo e planos pagos com valor no site, mensal ou anual.
+Quer ver só o JetBov contra uma opção de preço aberto? Leia a página alternativa ao JetBov. Para mais sistemas lado a lado, veja os melhores aplicativos de gestão rural.
+O que o FINAGRO não faz
+Comparação séria diz os dois lados. O FINAGRO não integra balança, bastão nem leitor de brinco eletrônico: o peso é digitado na ficha do animal ou do lote, e o app calcula o ganho entre as pesagens. No plano Fazenda dá para pesar pela câmera do celular, sem balança, mas nada se liga a equipamento de curral.
+O FINAGRO também não certifica rastreabilidade e não emite nota fiscal nem GTA dentro do app. Se a fazenda precisa de alguma dessas coisas, peça para ver funcionando na demonstração do JetBov ou do iRancho.
+Esta página compara informação pública dos sites. O FINAGRO é nosso. Antes de contratar qualquer sistema, teste com os dados da sua fazenda e peça o preço por escrito.
+O que perguntar na demonstração
+Quanto custa por mês e por ano para o meu número de animais e de fazendas, com o valor por escrito?
+Há taxa de implantação, treinamento ou módulo cobrado à parte?
+O aplicativo funciona no celular que a minha equipe usa, inclusive iPhone, e lança sem sinal?
+Consigo tirar meus dados em planilha e em PDF se eu quiser sair?
+No FINAGRO essas respostas estão no site: preço aberto, anual pelo preço de dez meses, app no iPhone e no Android, lançamento sem sinal e relatórios em PDF e em planilha em qualquer plano.
+O que o FINAGRO entrega na fazenda de corte
+Ficha de cada animal com brinco, raça, sexo, nascimento, peso e foto, e lote de qualquer tamanho.
+Pesagens com o ganho entre elas, vacinas, reprodução com parto previsto e registro das GTAs emitidas.
+Receitas, despesas, contas a pagar e a receber e fluxo de caixa, já no plano Grátis.
+App no iPhone e no Android, lançamento sem sinal e a mesma conta no navegador do computador.
+Preço aberto e teste sem formulário: comece hoje.
+14 dias com tudo liberado, sem cartão. Depois, Grátis ou planos desde R$ 29,90 por mês.
+Começar grátis
+Perguntas sobre JetBov, iRancho e alternativas
+Quanto custa o iRancho?
+O site do iRancho não mostra o valor. Ele informa que os planos são por faixa de rebanho, pagos pela quantidade de animais, e que acima de 10 mil animais o plano é combinado com a empresa.
+Quanto custa o JetBov?
+Na página de planos, lida em 18/12/2026, os quatro níveis aparecem como sob consulta. No Pecuária Digital, o botão Comprar leva à página de pagamento, que mostrava R$ 109,90 por mês para até 100 animais, com faixas até 2.000 animais.
+O iRancho funciona no iPhone?
+Funciona. A App Store do Brasil lista o iRancho Campo, o iRancho Confinamento e o iRancho RePro, da Rancho Soluções em Tecnologia, consultada em 18/12/2026. As perguntas frequentes do site ainda dizem que o app é só para Android.
+JetBov e iRancho funcionam sem internet?
+Sim. O JetBov informa coleta offline pelo aplicativo, e o iRancho informa que o curral e o aplicativo funcionam sem internet. O FINAGRO também lança sem sinal e sobe quando a internet volta.
+O FINAGRO liga com balança eletrônica?
+Não. O FINAGRO não integra balança, bastão nem leitor de brinco eletrônico. O peso é digitado na ficha ou no lote, e o app calcula o ganho entre as pesagens.
+Fontes
+JetBov, planos e preços (lido em 18/12/2026)
+JetBov, página inicial (lida em 18/12/2026)
+iRancho, página inicial (lida em 18/12/2026)
+iRancho, perguntas frequentes (lidas em 18/12/2026)
+JetBov, página de pagamento do nível Pecuária Digital (aberta em 18/12/2026)
+App Store do Brasil, iRancho Campo (consultada em 18/12/2026)
+App Store do Brasil, JetBov de Curral (consultada em 18/12/2026)
+Veja também
+Alternativa ao JetBovMelhores apps de gestãoSoftware de gestão ruralTodos os guiasDo mesmo assunto
+O que é o FINAGROApp para controle de gado
+Nesta página
+Quanto custam o JetBov e o iRancho?
+O que cada um publica, lado a lado?
+Qual escolher para o tamanho da sua fazenda?
+O que o FINAGRO não faz
+O que perguntar na demonstração
+O que o FINAGRO entrega na fazenda de corte
 Perguntas frequentes
 FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
 Grátis para sempre, sem cartão
@@ -1485,23 +1582,23 @@ Melhores aplicativos de gestão rural: seis opções comparadas com fonte
 Qual é o melhor aplicativo de gestão rural?
 Depende do que a fazenda precisa. O FINAGRO tem plano grátis para sempre e junta rebanho, lavoura e dinheiro. O Aegro emite nota fiscal de produtor. O JetBov trabalha com balança eletrônica e o Leigado, com leitor de brinco. O iRancho é voltado ao gado de corte. Veja abaixo o que cada site publica.
 Começar grátisBaixar para iPhone
-Atualizado em 14/11/2026
+Atualizado em 19/12/2026
 Como esta comparação foi feita
-O FINAGRO é nosso, então a régua tem de ser clara. De cada concorrente entrou só o que o site oficial dele publicava em 8 de outubro de 2026, e o endereço de cada informação está nas fontes, no fim da página. O que o site não mostra aparece como "sob consulta".
+O FINAGRO é nosso, então a régua tem de ser clara. De cada concorrente entrou só o que o site oficial dele publicava em 8 de outubro de 2026 (o preço do JetBov e os apps do iRancho na App Store, relidos em 18 de dezembro), e o endereço de cada informação está nas fontes, no fim da página. O que o site não mostra aparece como "sob consulta".
 Nenhuma nota, nenhum "o melhor do mercado". A tabela mostra o que dá para conferir sozinho, e a seção seguinte diz em que cada um ganha, inclusive do FINAGRO.
 A comparação lado a lado
 AplicativoPreço publicadoGrátis ou testeOnde é mais forte
 FINAGROGrátis; pagos a partir de R$ 29,90 por mêsPlano grátis para sempre e 14 dias com tudo liberado, sem cartãoGado, lavoura, outras criações e dinheiro num app só
 AegroTem plano gratuitoPlano gratuitoFinanceiro por hectare e por cabeça, e nota fiscal do produtor
 LeigadoR$ 149,90 por mês (corte, 300 animais), mais R$ 340 de licença e R$ 340 de implantaçãoTeste de 15 diasLeite e corte, com leitor de brinco eletrônico
-JetBovSob consultaDemonstraçãoPecuária com balança eletrônica e identificação por radiofrequência
+JetBovDigital: R$ 109,90 por mês até 100 animais; os outros sob consultaDemonstraçãoPecuária com balança eletrônica e identificação por radiofrequência
 iRanchoSob consultaTeste depois do cadastroCria, recria e engorda de corte, com módulo de confinamento
 IdeagriSob consultaTeste de 30 diasPecuária, com plano por animais ativos e por acessos
-Dados dos sites oficiais em 08/10/2026. Preços e condições mudam: confirme no site de cada um.
+Dados dos sites oficiais em 08/10/2026; o preço do JetBov Digital, lido na página de pagamento dele em 18/12/2026. Preços e condições mudam: confirme no site de cada um.
 Em que cada um ganha
 Precisa emitir nota fiscal de produtor no próprio sistema? O Aegro emite a nota fiscal eletrônica do produtor (NF-e) e o manifesto de carga (MDF-e) ligado à Secretaria da Fazenda, e diz que isso funciona até no plano gratuito. O FINAGRO não emite nota.
 O curral pesa com balança eletrônica e brinco com chip? O JetBov informa automação com balança eletrônica e identificação por radiofrequência; o Leigado, leitura de brinco eletrônico com bastão. No FINAGRO o peso é digitado.
-A equipe usa iPhone? O Leigado e o FINAGRO têm aplicativo para Android e para iPhone. O iRancho informa que a versão para iOS ainda não saiu; nesses aparelhos, ele abre por um link no navegador.
+A equipe usa iPhone? O Leigado, o FINAGRO e o iRancho têm aplicativo na App Store; do iRancho, a loja do Brasil lista o iRancho Campo, o Confinamento e o RePro (consultada em 18/12/2026).
 Confinamento grande de corte? O iRancho tem módulo próprio de confinamento.
 Quer começar hoje, sem falar com vendedor e sem pagar? O FINAGRO tem plano grátis para sempre, com 50 animais com ficha e lote sem limite de cabeças, e a conta nova testa 14 dias com tudo liberado.
 Cria mais de uma coisa? O FINAGRO monta o painel para gado de corte, leite, aves, suínos, peixes, abelhas, horta e grãos na mesma conta.
@@ -1543,11 +1640,13 @@ Aegro, site oficial
 Leigado, planos e preços
 Leigado, perguntas frequentes
 JetBov, planos e preços
+JetBov, página de pagamento (lida em 18/12/2026)
+App Store do Brasil, iRancho Campo (consultada em 18/12/2026)
 iRancho, perguntas frequentes
 Ideagri, corte
 Veja também
 App para controle de gadoSoftware de gestão ruralPlanilha de controle de gadoTodos os guiasDo mesmo assunto
-O que é o FINAGROAlternativa ao JetBov
+O que é o FINAGROAlternativa ao JetBovJetBov ou iRancho
 Nesta página
 Como esta comparação foi feita
 A comparação lado a lado
@@ -1603,7 +1702,7 @@ Lote sem limite de cabeças em todos os planos: galpão, tanque e colmeia contam
 O que o FINAGRO não é
 Não é o Finagro da Colômbia. Lá, Finagro é o Fondo para el Financiamiento del Sector Agropecuario, um fundo de crédito com sede em Bogotá. O aplicativo brasileiro não tem relação com ele e não empresta dinheiro.
 Não é do governo nem de banco. É um produto privado, da VisionX.
-Não emite GTA nem nota fiscal. A guia e a nota saem nos sistemas oficiais; o app registra e lembra o vencimento.
+Não emite GTA nem nota fiscal. A guia e a nota saem nos sistemas oficiais; o app registra cada uma e guarda a validade e o PDF da guia.
 Não envia nada à Receita. Ele gera o arquivo do LCDPR com os lançamentos; o contador completa, valida e entrega.
 Não se liga a balança, leitor de brinco, coleira ou sensor. O que aparece no app é o que alguém lançou.
 Quanto custa
@@ -1615,7 +1714,7 @@ Não é a melhor escolha para a fazenda que precisa de balança eletrônica liga
 Como começar
 No iPhone, baixe o FINAGRO na App Store. No Android, baixe o APK. No computador, abra app.finagro.app no navegador.
 Entre com a conta Google ou com e-mail e senha e cadastre a fazenda.
-Conte o que você cria e planta, e lance o primeiro lote, a primeira despesa ou importe a planilha que você já usa, salva como CSV.
+Conte o que você cria e planta, e lance o primeiro lote, a primeira despesa ou importe a planilha que você já usa, do Excel (.xlsx) ou em CSV, sem converter.
 Conheça o FINAGRO usando: é grátis e não pede cartão.
 No Grátis: 1 fazenda, você e mais 1 pessoa e 50 animais com ficha, com lote sem limite.
 Começar grátis
@@ -1634,7 +1733,7 @@ Fontes
 Finagro (Colômbia), site oficial do fundo homônimo
 Veja também
 App para controle de gadoMelhores apps de gestãoSoftware de gestão ruralTodos os guiasDo mesmo assunto
-Alternativa ao JetBov
+Alternativa ao JetBovJetBov ou iRancho
 Nesta página
 Ficha rápida
 O que o FINAGRO faz
@@ -1706,7 +1805,7 @@ Nesses casos, procure um sistema especializado nessa parte. Muita fazenda usa os
 Do curral ao escritório com a mesma conta
 Abra app.finagro.app no computador, baixe o APK no Android ou o aplicativo no iPhone, na App Store. Entre com a conta Google ou com e-mail e senha.
 Cadastre a fazenda e conte o que ela produz. O painel se monta para o que você cria e planta.
-Importe a planilha com o rebanho, as despesas ou as receitas que você já tem. No Excel, salve como CSV antes de enviar.
+Importe a planilha com o rebanho, as despesas ou as receitas que você já tem: a do Excel (.xlsx) ou em CSV, sem converter.
 Convide a equipe e escolha o papel de cada pessoa. Quem está no curral lança; quem está na sede confere.
 O escritório da fazenda costuma esbarrar em três contas que o sistema ajuda a organizar: o desconto do Funrural de 2026 em cada venda, a nota fiscal de produtor rural que acompanha a carga e a renda que o CAF da agricultura familiar pede para comprovar.
 Teste na sua fazenda antes de falar com qualquer vendedor.
@@ -1722,10 +1821,10 @@ Serve para os dois. Há safras, talhões, caderno de campo e custo por hectare p
 O sistema substitui o contador?
 Não. Ele organiza receitas e despesas e gera o arquivo do LCDPR no leiaute da Receita com os lançamentos. Conferir, completar e entregar continua sendo trabalho do contador.
 Quanto tempo leva para começar a usar?
-O cadastro leva alguns minutos, sem implantação e sem treinamento agendado. Quem já tem planilha salva o arquivo como CSV, importa e começa com o rebanho carregado.
+O cadastro leva alguns minutos, sem implantação e sem treinamento agendado. Quem já tem planilha envia o arquivo do Excel (.xlsx) ou em CSV, sem converter, e começa com o rebanho carregado.
 Veja também
 App para controle de gadoGestão ruralPlanilha de gestão ruralTodos os guiasDo mesmo assunto
-Alternativa ao JetBovMelhores apps de gestãoO que é o FINAGRO
+Alternativa ao JetBovJetBov ou iRanchoMelhores apps de gestãoO que é o FINAGRO
 Nesta página
 O que o sistema tem de cobrir
 Sistema instalado, sistema na nuvem ou aplicativo
@@ -1993,10 +2092,10 @@ Em Mato Grosso do Sul, se a origem não estiver autorizada a emitir, a portaria 
 A regra que vale é a do seu estado, e ela muda. Este texto é informativo e não substitui o veterinário nem a defesa agropecuária: na dúvida, ligue para a unidade local antes de marcar o embarque. O FINAGRO não emite GTA e não envia nada à defesa agropecuária.
 Antes e depois da guia no FINAGRO
 O app não emite a GTA: ela sai no sistema da defesa do seu estado. O FINAGRO guarda o registro da guia emitida, com a quantidade por categoria.
-Cada GTA registrada fica com a validade, e o app avisa 1 dia antes do vencimento.
+Cada GTA registrada fica na fazenda certa, como compra ou venda, com a validade e o PDF da guia guardados.
 A tela "O que vence" lista as vacinas e as declarações obrigatórias do estado do produtor, para o que ele cria.
 O app avisa quando há bezerras na idade da vacina de brucelose sem a vacina anotada, para a pendência não travar a venda.
-Vacina anotada, GTA registrada e vencimento lembrado.
+Vacina anotada e GTA registrada, com o PDF da guia guardado.
 Grátis para sempre, sem cartão: vacinas e GTAs sem limite.
 Começar grátis
 Perguntas sobre como emitir GTA
@@ -2229,7 +2328,7 @@ A venda de gado no FINAGRO
 O FINAGRO não redige contrato e não emite GTA nem nota fiscal. Ele organiza o que vem antes e depois da venda.
 O lote mostra as cabeças e o peso, e cada animal tem ficha com brinco, raça, sexo e pesagens para preencher a Cláusula 1ª.
 A venda entra como receita, e o saldo a prazo vira conta a receber com data de vencimento.
-A GTA emitida fica registrada no app, com lembrete 1 dia antes de vencer.
+A GTA emitida fica registrada no app, com a validade e o PDF da guia guardados.
 A cotação do boi gordo publicada pela CONAB aparece no app para conferir o preço da arroba.
 Lote pesado, venda lançada e saldo a receber com data no celular.
 Grátis para sempre: lote sem limite de cabeças, vendas e contas a receber, sem cartão.
@@ -3411,7 +3510,7 @@ Fontes
 Embrapa Pecuária Sudeste, Escore da condição corporal e sua aplicação no manejo reprodutivo de ruminantes (Circular Técnica 57)
 Veja também
 Estação de montaCalculadora de gestaçãoCalculadora de GMDTodos os guiasDo mesmo assunto
-Ficha de controle de gadoÍndices zootécnicosPeso do boi pela fitaPlanilha de controle de gadoRastreabilidade bovina
+Ficha de controle de gadoÍndices zootécnicosPeso do boi pela fitaPlanilha de controle de gadoPNIB, guia prático
 Nesta página
 O que é o escore de condição corporal
 Escala de 1 a 5 para gado de corte
@@ -3498,7 +3597,7 @@ Fontes
 Embrapa Gado de Corte, Estação de Monta em Rebanhos de Gado de Corte (Comunicado Técnico 134)
 Veja também
 Calculadora de gestaçãoEscore corporal bovinoÍndices zootécnicosTodos os guiasDo mesmo assunto
-Ficha de controle de gadoPeso do boi pela fitaPlanilha de controle de gadoRastreabilidade bovinaRendimento de carcaça
+Ficha de controle de gadoPeso do boi pela fitaPlanilha de controle de gadoPNIB, guia práticoRastreabilidade bovina
 Nesta página
 O que é estação de monta
 Por que concentrar os nascimentos
@@ -3592,7 +3691,7 @@ Embrapa Gado de Corte, fichas para controle zootécnico de bovinos de corte
 Embrapa Gado de Leite, controle reprodutivo e escrituração zootécnica
 Veja também
 Planilha de controle de gadoCalculadora de gestaçãoVacinação bovinaTodos os guiasDo mesmo assunto
-Índices zootécnicosPeso do boi pela fitaRastreabilidade bovinaRendimento de carcaçaTaxa de lotação
+Índices zootécnicosPeso do boi pela fitaPNIB, guia práticoRastreabilidade bovinaRendimento de carcaça
 Nesta página
 Ficha individual de bovino para imprimir
 Como preencher cada parte da ficha
@@ -3677,7 +3776,7 @@ Embrapa, Indicadores de desempenho na pecuária de corte (Documentos 237)
 Embrapa Gado de Corte, duração da gestação e intervalo entre partos
 Veja também
 Calculadora de gestaçãoEstação de montaControle de rebanhoTodos os guiasDo mesmo assunto
-Peso do boi pela fitaPlanilha de controle de gadoRastreabilidade bovinaRendimento de carcaçaTaxa de lotação
+Peso do boi pela fitaPlanilha de controle de gadoPNIB, guia práticoRastreabilidade bovinaRendimento de carcaça
 Nesta página
 Calcule os índices da sua cria
 Os quatro índices da cria em uma conta
@@ -3762,7 +3861,7 @@ Fontes
 Embrapa Pecuária Sul, eficiência da fita de perímetro torácico em terneiras Jersey
 Veja também
 Calculadora de GMDControle de rebanhoRendimento de carcaçaTodos os guiasDo mesmo assunto
-Planilha de controle de gadoRastreabilidade bovinaTaxa de lotaçãoGTACalculadora de arroba
+Planilha de controle de gadoPNIB, guia práticoRastreabilidade bovinaTaxa de lotaçãoGTA
 Nesta página
 Como a fita estima o peso do gado
 Passo a passo para medir direito
@@ -3831,7 +3930,7 @@ Baixar em ExcelBaixar em CSV
 Ganho por dia = (peso atual menos peso anterior) dividido pelos dias entre as duas pesagens. Esta aba serve para você conferir na planilha; o FINAGRO guarda a pesagem na ficha do animal.
 Como passar esta planilha para o FINAGRO
 As oito colunas da planilha de rebanho são as mesmas que o FINAGRO lê na importação. Por isso, quando a planilha crescer e começar a pesar, você não digita o rebanho de novo.
-No Excel ou no Google Planilhas, abra a aba do rebanho e use Arquivo, Salvar como, CSV. O FINAGRO lê o arquivo CSV.
+Envie a planilha do Excel (.xlsx) ou em CSV, sem converter; do Google Planilhas, baixe o arquivo num dos dois formatos.
 No FINAGRO, abra a tela Importar planilha e escolha "Animais".
 Escolha o arquivo. O app reconhece as colunas pelo nome do cabeçalho; se alguma não bater, você aponta qual é qual.
 Confira a lista que o app mostra. Linha com data ou sexo que ele não entendeu aparece com o número da linha da planilha e o motivo, e nada é gravado antes de você confirmar.
@@ -3844,7 +3943,7 @@ O celular no curral. Planilha no celular é pequena, trava para digitar e quase 
 A vacina vencendo sem aviso. Planilha não avisa. Se você não olhar, a data passa, e a ficha continua bonita.
 Segundo a Embrapa Gado de Corte, grande parte dos produtores não tem números consistentes do próprio negócio, e a própria Embrapa publica os modelos de fichas mais usados para ajudar a mudar isso. Planilha em dia já é metade do caminho. Para ver como as fichas funcionam no papel, veja a ficha de controle de gado.
 Quando a planilha pesar, o FINAGRO assume
-Importa a sua planilha de animais em CSV, com conferência linha a linha antes de gravar.
+Importa a sua planilha de animais, do Excel (.xlsx) ou em CSV, com conferência linha a linha antes de gravar.
 Lança no curral, sem sinal. A pesagem e a vacina ficam salvas no celular e sobem quando a internet volta.
 Avisa o que a planilha não avisa: animal sem pesagem há mais de 60 dias e bezerra na idade da vacina de brucelose sem a vacina anotada.
 Cada pessoa no seu acesso: você e mais 1 pessoa no plano grátis, e mais gente nos pagos, sem arquivo em duplicata.
@@ -3859,14 +3958,14 @@ Faça uma linha por animal e uma coluna para brinco, sexo, categoria, nascimento
 Que colunas uma planilha de gado de corte precisa ter?
 No mínimo, o brinco, o sexo, a categoria, a data de nascimento, o último peso, a raça e o lote. Com essas sete e o nome da matriz você sabe quem é cada animal, a idade e onde ele está.
 Posso passar a planilha para um aplicativo depois?
-Pode. O FINAGRO importa o arquivo CSV com estas mesmas colunas e mostra a lista para você conferir antes de gravar. No Excel, use Arquivo, Salvar como, CSV.
+Pode. O FINAGRO importa a planilha do Excel (.xlsx) ou em CSV, sem converter, com estas mesmas colunas, e mostra a lista para você conferir antes de gravar.
 A planilha serve para um rebanho grande?
 Serve enquanto uma pessoa só lança e o arquivo cabe na tela. Com vários lançando, ou com o celular no curral, o arquivo em dobro e a vacina sem aviso viram o problema, e vale migrar para um aplicativo.
 Fontes
 Embrapa Gado de Corte, fichas para controle zootécnico de bovinos de corte
 Veja também
 App para controle de gadoFicha de controle de gadoCalculadora de GMDTodos os guiasDo mesmo assunto
-Rastreabilidade bovinaRendimento de carcaçaTaxa de lotaçãoControle de rebanhoGTA
+PNIB, guia práticoRastreabilidade bovinaRendimento de carcaçaTaxa de lotaçãoControle de rebanho
 Nesta página
 Baixe a planilha de controle de gado
 O que anotar em cada coluna
@@ -3874,6 +3973,96 @@ O que conferir na planilha todo mês
 Como passar esta planilha para o FINAGRO
 Onde a planilha começa a falhar
 Quando a planilha pesar, o FINAGRO assume
+Perguntas frequentes
+FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
+Grátis para sempre, sem cartão
+Lote sem limite de cabeças
+14 dias com tudo liberado
+Começar grátisBaixar para iPhone
+
+
+---
+
+## PNIB: o que muda em 2027, 2030 e 2033 para o seu gado
+Endereço: https://finagro.app/pnib
+
+
+FINAGRO
+Guias
+PNIB, guia prático
+GuiaGado de corte
+PNIB: guia prático do brinco obrigatório para bovinos e búfalos
+O que é o PNIB e quando o brinco passa a ser obrigatório?
+O PNIB é o plano do Ministério da Agricultura que identifica cada bovino e búfalo com brinco ou botton amarelo de 15 dígitos. Em 2027 começa a identificação dos animais de programa oficial de saúde animal e de protocolo privado, que devem estar identificados até 31/12/2029; quem transita, até 31/12/2032. A partir de 2033, sem identificação não há movimentação.
+Atualizado em 18/12/2026
+O que acontece com o boi sem brinco em 2033?
+Ele não sai da fazenda. A Portaria SDA/MAPA nº 1.331, de 21 de julho de 2025, diz no artigo 7º que, a partir de 1º de janeiro de 2033, fica vedada a movimentação em todo o país de qualquer bovino ou búfalo que não esteja identificado individualmente e cadastrado no sistema. Sem movimentação, o animal não vai para o frigorífico, para o leilão nem para a recria em outra propriedade.
+Hoje o controle oficial é feito por lote, na GTA. O PNIB (Plano Nacional de Identificação Individual de Bovinos e Búfalos) troca isso pela ficha de cada animal, acompanhada do nascimento até o abate.
+Quem deixa tudo para 2032 identifica de uma vez todo animal que precisa sair da fazenda. Quem começa em 2027 pelos animais da etapa 3 divide o trabalho em seis anos, de 2027 a 2032.
+Quando cada etapa do PNIB começa?
+O cronograma oficial tem quatro etapas. As datas abaixo são as da Portaria nº 1.331, como o Ministério da Agricultura apresentou em novembro de 2025.
+EtapaPeríodoO que muda na fazenda
+1A partir de 01/08/2025Nada no curral: o Ministério monta o sistema federal e a base central de dados
+2Até 31/12/2026Nada no curral: os estados ajustam os sistemas das defesas agropecuárias
+301/01/2027 a 31/12/2029Começa a identificação dos animais em manejo de programa oficial de saúde animal e em protocolo privado homologado; ao fim da etapa, todos eles identificados
+401/01/2030 a 31/12/2032Ao fim da etapa, todo animal que for transitar, por qualquer motivo, identificado antes da primeira movimentação
+DepoisA partir de 01/01/2033Animal sem identificação e cadastro não pode ser movimentado
+Fonte: Ministério da Agricultura, apresentação do PNIB de novembro de 2025 (Portaria SDA/MAPA nº 1.331) e Plano Estratégico 2025 a 2032, lidos no gov.br em 18/12/2026. O estado pode antecipar as datas e somar exigências: confira na defesa agropecuária do seu estado.
+Quem precisa identificar o gado em 2027?
+Não é o rebanho inteiro, nem todo bezerro que nasce. Na etapa 3, de 2027 a 2029, começa a identificação individual dos animais que passam por manejo de programa oficial de saúde animal e dos que estão em protocolo privado homologado. A obrigação fica completa ao fim da etapa: até 31/12/2029, todos eles identificados.
+A Portaria fala em programas oficiais de saúde animal. É o Plano Estratégico que define esse manejo sanitário como a vacina contra brucelose do PNCEBT (Programa Nacional de Controle e Erradicação de Brucelose e Tuberculose Animal) e que inclui protocolo privado homologado ou não pelo Ministério. Confira na defesa agropecuária do seu estado como ela vai aplicar.
+Os outros animais entram na etapa 4, de 2030 a 2032: ao fim dela, até 31/12/2032, todo bovino ou búfalo que for transitar precisa estar identificado antes da primeira movimentação. A partir de 01/01/2033, sem identificação não há movimentação. Para o SISBOV e a visão geral do tema, leia o guia de rastreabilidade bovina.
+Que brinco vale no PNIB?
+O Plano Estratégico aceita quatro opções, e só elas, sempre no padrão PNIB:
+Um brinco do tipo bandeira eletrônico.
+Um botton eletrônico.
+Um brinco bandeira numa orelha e um botton na outra, com pelo menos um deles eletrônico.
+Um brinco bandeira numa orelha e um botton na outra, sem nenhum eletrônico.
+O elemento é amarelo (Pantone 100 a 102 C), inviolável e não se reaproveita. O número segue o padrão ISO 076, com 15 dígitos, e não se repete. O produtor pede a numeração direto na Base Central de Dados, de graça; o preço do brinco depende do fornecedor. As especificações técnicas saem em ato próprio da Secretaria de Defesa Agropecuária: antes de comprar, peça ao fornecedor a prova de que o brinco é padrão PNIB.
+O que a fazenda faz agora, ainda em 2026?
+Conte o rebanho por animal: a base central guarda de cada um a espécie, o sexo e o nascimento em mês e ano. Quem já tem isso anotado só copia.
+Liste as bezerras que serão vacinadas contra brucelose em 2027 e pergunte à defesa do seu estado se a identificação delas começa nessa vacina, como define o Plano Estratégico.
+Pergunte à defesa agropecuária do seu estado se ela vai antecipar o cronograma ou exigir algo a mais, como a Portaria permite.
+Peça orçamento de brinco padrão PNIB para o número de animais de cada ano, e não para o rebanho todo de uma vez.
+Mantenha a declaração de rebanho e a GTA em dia: elas continuam valendo.
+O que o FINAGRO faz e o que não faz no PNIB
+O FINAGRO não é certificadora, não vende nem emite brinco, não lê brinco eletrônico e não envia dados à Base Central de Dados nem à defesa do seu estado. O cadastro oficial é feito pelo produtor, no sistema do governo.
+O que o app faz é deixar pronto o que o cadastro pede: a ficha de cada animal com número do brinco, sexo, nascimento, peso e foto, as vacinas por animal ou por lote e as GTAs emitidas registradas. Quando o brinco chegar, o número entra na ficha que já existe.
+Texto informativo, feito com a página do PNIB e os documentos do Ministério da Agricultura lidos no gov.br em 18/12/2026. O texto da Portaria no Diário Oficial não abriu para conferência; o cronograma vem da apresentação oficial que o reproduz. Regra muda por portaria: confirme com a defesa agropecuária e o veterinário.
+O rebanho pronto para o cadastro do PNIB
+Ficha de cada animal com número do brinco, raça, sexo, nascimento, peso e foto.
+Vacinas registradas por animal ou por lote, com aviso de bezerras na idade da vacina de brucelose sem a vacina anotada.
+GTAs emitidas no sistema da defesa registradas no app, por fazenda, com a validade e o PDF da guia guardados.
+Relatório do rebanho em PDF e em planilha, no celular e no computador, até sem sinal no curral.
+Cada animal com ficha antes de o brinco do PNIB chegar.
+14 dias com tudo liberado, sem cartão. Depois, Grátis com 50 animais com ficha.
+Começar grátis
+Perguntas sobre o PNIB
+O brinco do PNIB é obrigatório a partir de quando?
+Em 2027 começa a identificação dos animais em manejo de programa oficial de saúde animal e dos de protocolo privado homologado, que devem estar identificados até 31/12/2029. Todo animal que for transitar, até 31/12/2032. A partir de 1º de janeiro de 2033, bovino ou búfalo sem identificação e cadastro não pode ser movimentado.
+Em 2027 tenho que pôr brinco em todo bezerro que nascer?
+Não pelo cronograma da Portaria nº 1.331. Em 2027 começa a identificação dos animais em manejo de programa oficial de saúde, que o Plano Estratégico define como a vacina contra brucelose, e dos de protocolo privado. O estado pode antecipar, então confira na defesa agropecuária.
+Qual brinco vale no PNIB?
+Brinco bandeira eletrônico, botton eletrônico, ou brinco e botton juntos, um em cada orelha, com um eletrônico ou nenhum. Amarelo, inviolável, com número ISO 076 de 15 dígitos.
+Quanto custa a numeração do PNIB?
+A numeração é pedida direto na Base Central de Dados e é gratuita, segundo o Plano Estratégico. O preço do brinco depende do fornecedor.
+O FINAGRO cadastra meus animais no PNIB?
+Não. O FINAGRO não envia dados ao sistema oficial nem emite brinco. Ele guarda a ficha de cada animal, com brinco, sexo, nascimento, vacinas e GTAs, pronta para o cadastro.
+Fontes
+Ministério da Agricultura, página do PNIB (lida em 18/12/2026)
+Ministério da Agricultura, PNIB: atualização, nov/2025, com a Portaria SDA/MAPA nº 1.331 (PDF)
+Ministério da Agricultura, Plano Estratégico PNIB 2025 a 2032 (PDF)
+Veja também
+Rastreabilidade bovinaVacinação bovinaComo emitir GTATodos os guiasDo mesmo assunto
+Rendimento de carcaçaTaxa de lotaçãoControle de rebanhoCalculadora de GMDGTA
+Nesta página
+O que acontece com o boi sem brinco em 2033?
+Quando cada etapa do PNIB começa?
+Quem precisa identificar o gado em 2027?
+Que brinco vale no PNIB?
+O que a fazenda faz agora, ainda em 2026?
+O que o FINAGRO faz e o que não faz no PNIB
+O rebanho pronto para o cadastro do PNIB
 Perguntas frequentes
 FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
 Grátis para sempre, sem cartão
@@ -3894,8 +4083,8 @@ Rastreabilidade bovina
 GuiaGado de corte
 Rastreabilidade bovina: SISBOV, PNIB e o que o produtor precisa fazer
 O que é rastreabilidade bovina e quando o brinco passa a ser obrigatório?
-Rastreabilidade bovina é identificar cada animal e registrar sua trajetória. O SISBOV existe e é voluntário, mas obrigatório para o gado que vai à exportação. O PNIB, plano nacional de 2025 a 2032, começa a identificação individual em 2027, pelos nascidos, e torna a regra obrigatória a partir de 2033.
-Atualizado em 08/10/2026
+Rastreabilidade bovina é identificar cada animal e registrar sua trajetória. O SISBOV existe e é voluntário, mas obrigatório para o gado que vai à exportação. O PNIB, plano nacional de 2025 a 2032, começa a identificação em 2027 e, até 31/12/2032, todo animal que for transitar deve estar identificado; a partir de 2033, sem identificação não há movimentação.
+Atualizado em 18/12/2026
 O que é rastreabilidade bovina
 É conseguir dizer, de cada boi, onde nasceu, por onde passou, o que tomou de vacina e para onde foi. Para isso cada animal leva uma identificação individual, e os dados dele ficam registrados em um sistema oficial.
 No Brasil, dois nomes aparecem nessa conversa: o SISBOV, que já existe, e o PNIB, o plano que vai tornar a identificação individual regra para todo mundo.
@@ -3905,20 +4094,20 @@ A adesão é voluntária. A exceção é o gado destinado à exportação para p
 Se o seu comprador exporta para país que exige rastreabilidade, pergunte a ele e à certificadora se o seu lote precisa estar no SISBOV.
 Quem não vende para esse mercado não é obrigado a entrar hoje, mas vai precisar identificar o gado com a chegada do PNIB.
 PNIB: o plano nacional de identificação individual
-O PNIB (Plano Nacional de Identificação Individual de Bovinos e Búfalos) vale de 2025 a 2032. Ele cria um sistema que permite acompanhar o histórico, a localização atual e a trajetória de cada animal identificado.
+O PNIB (Plano Nacional de Identificação Individual de Bovinos e Búfalos) vale de 2025 a 2032. Ele troca o controle por lote, feito hoje na GTA, pela identificação de cada animal, acompanhado do nascimento até o abate.
 PeríodoO que aconteceO que o produtor faz
-2024 a 2026Organização do sistema, portarias do Ministério e base de dados nacionalNada novo para o brinco; acompanhar as portarias
-2027Começa a identificação individual, pelos animais nascidos a partir daliIdentificar o bezerro que nasce
-2027 a 2029Início da identificação, com previsão de atingir todo o rebanho até 2032Identificar o resto do rebanho na vacinação ou no manejo
-A partir de 2033Adoção obrigatória, depois de oito anos de adaptaçãoGado identificado e registrado
-Cronograma conforme as defesas agropecuárias do Rio Grande do Sul e do Paraná, que publicaram o plano do Ministério da Agricultura. As páginas do Ministério com o plano exigem login e não abriram para conferência. As datas exatas e o padrão do brinco saem em portarias do Ministério.
-Pelo cronograma, o animal nascido a partir de 2027 é o primeiro a ser identificado. Os mais velhos entram na sequência, aproveitando a época de vacinação ou de manejo sanitário, e a previsão é ter todos identificados até 2032.
+ago/2025 a 2026Sistema federal, base central de dados e ajuste dos sistemas dos estadosNada novo para o brinco; acompanhar as portarias
+2027 a 2029Começa a identificação dos animais em manejo de programa oficial de saúde e em protocolo privado homologado; até 31/12/2029, todos eles identificadosIdentificar esses animais; o Plano Estratégico aponta a vacina de brucelose
+2030 a 2032Até 31/12/2032, todo animal que for transitar, identificado antes da primeira movimentaçãoIdentificar o resto do rebanho antes de ele sair da fazenda
+A partir de 2033Fica vedada a movimentação de animal sem identificação e cadastroGado identificado e registrado
+Datas da Portaria SDA/MAPA nº 1.331, de 21/07/2025, como o Ministério da Agricultura apresentou em novembro de 2025 (gov.br, lido em 18/12/2026). O estado pode antecipar as datas e somar exigências.
+Pela Portaria, 2027 não começa pelos bezerros nascidos: em 2027 começa a identificação dos animais em manejo de programa oficial de saúde animal e dos de protocolo privado homologado, que devem estar identificados até 31/12/2029. A Portaria fala em programas oficiais de saúde animal; o Plano Estratégico define esse manejo como a vacina contra brucelose. Até 31/12/2032 entra todo animal que for transitar, e a partir de 01/01/2033 sem identificação não há movimentação. O passo a passo, com o brinco aceito, está no guia prático do PNIB.
 O que o produtor precisa fazer e quando
 Agora: mantenha o cadastro e a contagem do rebanho em dia. A declaração de rebanho e a GTA seguem valendo como sempre.
 Se você vende para exportação: confira com o comprador e a certificadora se o seu gado precisa estar no SISBOV.
-Em 2027: prepare-se para identificar o bezerro nascido, com o dispositivo no padrão que o Ministério publicar.
-Do rebanho mais velho: aproveite a vacinação e o manejo para identificar, como o cronograma prevê.
-Até 2032: tenha todo o rebanho identificado. A adoção obrigatória vem a partir de 2033.
+De 2027 a 2029: identifique os animais da etapa 3, com brinco no padrão PNIB; o Plano Estratégico aponta a vacina de brucelose, e a defesa do seu estado diz como aplicar.
+Até 31/12/2032: identifique todo animal antes de ele sair da fazenda pela primeira vez.
+A partir de 2033: animal sem identificação e cadastro não pode ser movimentado.
 A defesa agropecuária do seu estado pode ter regra própria. Veja sempre o que ela exige e em que prazo.
 O FINAGRO não é certificadora
 O FINAGRO não certifica propriedade, não emite brinco e não substitui o SISBOV nem o sistema do PNIB. Quem identifica o animal e registra no sistema oficial é o produtor, com o dispositivo certo e a defesa agropecuária. O app não lê brinco eletrônico.
@@ -3928,17 +4117,17 @@ O histórico de cada animal no FINAGRO
 Cada animal tem ficha com brinco, raça, sexo, nascimento, peso e foto.
 As pesagens ficam na ficha, com o ganho entre uma e outra.
 As vacinas e a sanidade ficam registradas por animal ou por lote, e o app avisa de bezerras na idade da vacina de brucelose sem a vacina anotada.
-As GTAs emitidas no sistema da defesa podem ser registradas no app, que lembra 1 dia antes do vencimento.
+As GTAs emitidas no sistema da defesa ficam registradas no app, por fazenda, com a validade e o PDF da guia.
 A ficha de cada animal pronta para o dia do brinco.
 Grátis para sempre, sem cartão: 50 animais com ficha e lote sem limite de cabeças.
 Começar grátis
 Perguntas sobre rastreabilidade bovina
 O brinco de rastreabilidade já é obrigatório?
-Pelo plano nacional, a identificação individual começa em 2027, pelos animais nascidos a partir dali, e a adoção é obrigatória a partir de 2033. Hoje a inscrição no SISBOV é voluntária, exceto para o gado de exportação.
+Ainda não. Pela Portaria nº 1.331, em 2027 começa a identificação dos animais em manejo de programa oficial de saúde animal e de protocolo privado, que devem estar identificados até 31/12/2029; todo animal que for transitar, até 31/12/2032; e a partir de 2033 animal sem identificação não pode ser movimentado. Hoje o SISBOV é voluntário, exceto na exportação.
 O que é o SISBOV?
 É o sistema do Ministério da Agricultura para rastrear bovinos e bubalinos. Cada animal é identificado individualmente e os dados de manejo e de movimentação vão para a Base Nacional de Dados.
 O que é o PNIB?
-É o Plano Nacional de Identificação Individual de Bovinos e Búfalos, que vale de 2025 a 2032. Cria um sistema para acompanhar o histórico, a localização e a trajetória de cada animal.
+É o Plano Nacional de Identificação Individual de Bovinos e Búfalos, que vale de 2025 a 2032. Troca o controle por lote pela identificação de cada animal, do nascimento até o abate.
 Preciso estar no SISBOV para vender o boi?
 Só se o gado for para exportação a países que exigem rastreabilidade. Nesse caso, os animais precisam estar inscritos no SISBOV. Para as demais vendas, hoje a inscrição é voluntária.
 O FINAGRO faz a rastreabilidade oficial?
@@ -3946,12 +4135,14 @@ Não. O FINAGRO não é certificadora nem substitui o sistema oficial. Ele guard
 Fontes
 Iagro (MS), Programa Nacional de Rastreabilidade Animal, SISBOV
 Ministério da Agricultura, SISBOV
-Adapar (PR), plano de identificação de bovinos
+Ministério da Agricultura, PNIB: atualização, nov/2025, com a Portaria SDA/MAPA nº 1.331 (PDF)
+Ministério da Agricultura, página do PNIB (lida em 18/12/2026)
+Ministério da Agricultura, Plano Estratégico PNIB 2025 a 2032 (PDF)
 Secretaria da Agricultura do RS, plano nacional de rastreabilidade individual até 2032
 Secretaria da Agricultura do RS, GT de rastreabilidade com o Ministério da Agricultura
 Veja também
-Como emitir GTADeclaração de rebanhoControle de rebanhoTodos os guiasDo mesmo assunto
-Rendimento de carcaçaTaxa de lotaçãoCalculadora de GMDGTACalculadora de arroba
+PNIB, guia práticoComo emitir GTADeclaração de rebanhoTodos os guiasDo mesmo assunto
+Rendimento de carcaçaTaxa de lotaçãoControle de rebanhoCalculadora de GMDGTA
 Nesta página
 O que é rastreabilidade bovina
 SISBOV: o que é e quem precisa estar nele
@@ -4202,7 +4393,7 @@ Controle de vacinas no FINAGRO
 Cada vacina fica na ficha do animal ou do lote, com a data, para você saber o que já foi feito.
 O app avisa quando há bezerras na idade da vacina de brucelose sem a vacina anotada.
 A tela "O que vence" lista as vacinas e as declarações obrigatórias do estado do produtor, para o que ele cria.
-O registro das GTAs emitidas avisa 1 dia antes do vencimento. O app não emite a GTA nem envia nada à defesa agropecuária.
+O registro das GTAs emitidas guarda a validade e o PDF de cada guia. O app não emite a GTA nem envia nada à defesa agropecuária.
 Vacina anotada e bezerra na idade sem esquecimento.
 Grátis para sempre, sem cartão: vacinas sem limite e 50 animais com ficha.
 Começar grátis
@@ -6189,7 +6380,7 @@ Preencha a venda, confira os valores e transmita a nota.
 Cada estado libera o aplicativo por tipo de operação. Em Minas Gerais, a primeira versão só emitia saída dentro do estado de hortifrutigranjeiros, por exemplo. Se o aplicativo não cobre a sua operação, o caminho é o emissor da própria Secretaria da Fazenda ou um sistema com certificado digital, com ajuda do contador.
 Inscrição estadual de produtor rural: onde se faz
 Sem inscrição estadual de produtor, não há como emitir a nota. A inscrição é do estado, e o nome e o caminho mudam de um lugar para outro:
-São Paulo: o produtor rural precisa de Inscrição Estadual (IE), pedida pelo portal da Redesim, a rede nacional de registro de empresas.
+São Paulo: o produtor rural precisa de Inscrição Estadual (IE). O CNPJ se tira com a Receita Federal, e a Fazenda gera a IE no dia seguinte.
 Paraná: o produtor se inscreve no Cadastro de Produtores Rurais, o CAD/PRO, antes de começar a circular mercadoria.
 Os demais estados: o procedimento é da Secretaria da Fazenda local, com nome, local do pedido e documentos próprios.
 Para saber exatamente o que levar, procure no site da Secretaria da Fazenda do seu estado por "inscrição de produtor rural". Em São Paulo, a Fazenda diz que, via de regra, não há documentos a apresentar, mas pode pedir o ITR em nome do dono do imóvel, a matrícula ou o contrato de uso da terra. A lista oficial é a do seu estado.
@@ -6202,7 +6393,7 @@ O desconto do Funrural sobre a venda está em Funrural. Já a tributação do IC
 Este texto é informativo e não substitui o contador. Prazos e procedimentos mudam por estado: confirme na Secretaria da Fazenda antes de emitir ou de se inscrever.
 A nota fiscal na rotina do FINAGRO
 A venda emitida em nota entra no app como receita, e o valor a receber entra em contas a receber com a data do acerto.
-O registro das GTAs emitidas guarda o vencimento e avisa 1 dia antes, para a nota e a guia não ficarem fora de data.
+O registro das GTAs emitidas guarda a validade e o PDF de cada guia, para a nota e a guia ficarem juntas na hora da venda.
 Relatórios em PDF e em planilha (CSV) reúnem vendas e despesas do período para o contador conferir com as notas.
 O app não emite nota fiscal e não faz inscrição estadual: a nota se emite no Nota Fiscal Fácil ou no sistema da Secretaria da Fazenda.
 A nota sai no aplicativo da Fazenda. A venda fica anotada no FINAGRO.
@@ -6216,7 +6407,7 @@ Com a inscrição estadual ativa, baixe o aplicativo Nota Fiscal Fácil, entre c
 Preciso de certificado digital para emitir a nota eletrônica?
 No Nota Fiscal Fácil não. A Secretaria da Fazenda de São Paulo informa que o aplicativo dispensa certificado digital e é gratuito. Outros emissores podem exigir.
 Como fazer inscrição estadual de produtor rural?
-Pela Secretaria da Fazenda do seu estado. Em São Paulo o pedido sai pelo portal da Redesim. No Paraná o produtor entra no cadastro CAD/PRO. Veja a regra e os documentos no site da Fazenda local.
+Pela Secretaria da Fazenda do seu estado. Em São Paulo, o CNPJ se tira com a Receita Federal e a IE sai no dia seguinte. No Paraná o produtor entra no cadastro CAD/PRO. Veja a regra e os documentos no site da Fazenda local.
 Quem fatura pouco também precisa emitir nota eletrônica?
 Sim. A regra do Confaz vale para os demais produtores rurais a partir de 5 de janeiro de 2026, e o estado pode ter antecipado a data.
 Fontes
@@ -6306,7 +6497,7 @@ Soma das duas planilhas de exemplo desta página.
 Nesse exemplo, a venda dos bois sozinha explica quase todo o saldo. Isso é normal em pecuária de corte: a receita vem em poucos meses do ano e a despesa corre todo mês. Por isso o saldo de um mês isolado engana, e o que vale é o ano.
 Como passar essas planilhas para o FINAGRO
 Os cabeçalhos das duas planilhas são os que o FINAGRO reconhece. Despesas e receitas entram em arquivos separados:
-No Excel, salve a aba de despesas como CSV (Arquivo, Salvar como, CSV) e depois a de receitas, em outro arquivo. O FINAGRO lê o arquivo CSV.
+Envie a planilha de despesas do Excel (.xlsx) ou em CSV, sem converter, e depois a de receitas, em outro arquivo.
 No FINAGRO, abra a tela Importar planilha, escolha "Despesas" e o arquivo. Repita com "Receitas".
 Confira a lista que o app mostra. Data ou valor que ele não entendeu aparece com o número da linha, e nada é gravado antes de você confirmar.
 Toque em Importar. Os lançamentos entram na fazenda ativa já como pagos e recebidos.
@@ -6314,7 +6505,7 @@ A gestão da fazenda no FINAGRO
 Receitas e despesas com categoria, e contas a pagar e a receber que viram o saldo previsto do fluxo de caixa.
 Centro de custo para saber quanto cada atividade da fazenda gastou e rendeu.
 Relatórios em PDF e em planilha (CSV) quando o contador pedir, e o arquivo do LCDPR no leiaute da Receita, que o contador completa e valida.
-Importação da planilha de despesas e receitas em CSV, com conferência linha a linha antes de gravar.
+Importação da planilha de despesas e receitas, do Excel (.xlsx) ou em CSV, com conferência linha a linha antes de gravar.
 Lançamento sem sinal: a despesa anotada na cerca fica salva no celular e sobe quando a internet volta.
 Despesa lançada no celular, saldo do mês sem somar à mão.
 Grátis para sempre, sem cartão: receitas, despesas, contas e fluxo de caixa sem limite.
@@ -6329,7 +6520,7 @@ Comece por alimentação, sanidade, mão de obra, combustível e máquinas, ener
 Como separar o dinheiro da casa do dinheiro da fazenda?
 Defina um valor fixo de retirada por mês, lance como uma despesa só e mantenha a casa fora das categorias da fazenda. Se puder, use contas de banco separadas.
 Posso levar a planilha para o FINAGRO?
-Pode. O FINAGRO importa despesas e receitas em arquivos CSV separados, com estes mesmos cabeçalhos, e mostra a lista para você conferir antes de gravar.
+Pode. O FINAGRO importa despesas e receitas em arquivos separados, do Excel (.xlsx) ou em CSV, com estes mesmos cabeçalhos, e mostra a lista para você conferir antes de gravar.
 Fontes
 Embrapa, análise dos custos de produção na atividade leiteira brasileira
 Embrapa, coeficientes técnicos e custo de produção do leite
@@ -8132,7 +8323,7 @@ Cada baia vira um lote, com categoria de matrizes, leitões na maternidade, crec
 No lote você lança o que aconteceu: chegaram, nasceram, vendi, morreram, abate ou consumo. A mortalidade é calculada sozinha a partir das mortes registradas.
 Na porca com ficha, a cobertura lançada já mostra o parto previsto, contado em 114 dias, e o parto registra a leitegada.
 Vacina e tratamento ficam no histórico do lote, com a carência de abate em dias.
-O app não emite GTA: ele guarda as GTAs que você emitiu e lembra 1 dia antes do vencimento. A ração entra como despesa e no estoque.
+O app não emite GTA: ele guarda as GTAs que você emitiu, com a validade e o PDF de cada guia. A ração entra como despesa e no estoque.
 Baias, pesos, vacinas e vendas da criação de porcos no celular.
 Grátis, sem cartão. Baia conta como lote, com quantas cabeças você tiver.
 Começar grátis

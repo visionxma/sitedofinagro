@@ -63,7 +63,7 @@ export default {
       { ol: [
         'Abra [app.finagro.app](https://app.finagro.app/) no computador, baixe o [APK](/android) no Android ou o aplicativo no iPhone, na [App Store](https://apps.apple.com/br/app/finagro/id6827268381). Entre com a conta Google ou com e-mail e senha.',
         'Cadastre a fazenda e conte o que ela produz. O painel se monta para o que você cria e planta.',
-        'Importe a planilha com o rebanho, as despesas ou as receitas que você já tem. No Excel, salve como CSV antes de enviar.',
+        'Importe a planilha com o rebanho, as despesas ou as receitas que você já tem: a do Excel (.xlsx) ou em CSV, sem converter.',
         'Convide a equipe e escolha o papel de cada pessoa. Quem está no curral lança; quem está na sede confere.',
       ] },
       { p: 'O escritório da fazenda costuma esbarrar em três contas que o sistema ajuda a organizar: o desconto do [Funrural de 2026](/funrural) em cada venda, a [nota fiscal de produtor rural](/nota-fiscal-de-produtor-rural) que acompanha a carga e a renda que o [CAF da agricultura familiar](/caf-agricultura-familiar) pede para comprovar.' },
@@ -83,7 +83,7 @@ export default {
     ['Preciso instalar alguma coisa no computador?', 'Não. No computador o FINAGRO abre pelo navegador, em app.finagro.app. No iPhone há o aplicativo, na App Store, e no Android, o APK em finagro.app/android, com a mesma conta.'],
     ['Serve para lavoura ou só para gado?', 'Serve para os dois. Há safras, talhões, caderno de campo e custo por hectare para a lavoura, e ficha, lote, vacina e reprodução para o rebanho, com o dinheiro da fazenda num lugar só.'],
     ['O sistema substitui o contador?', 'Não. Ele organiza receitas e despesas e gera o arquivo do LCDPR no leiaute da Receita com os lançamentos. Conferir, completar e entregar continua sendo trabalho do contador.'],
-    ['Quanto tempo leva para começar a usar?', 'O cadastro leva alguns minutos, sem implantação e sem treinamento agendado. Quem já tem planilha salva o arquivo como CSV, importa e começa com o rebanho carregado.'],
+    ['Quanto tempo leva para começar a usar?', 'O cadastro leva alguns minutos, sem implantação e sem treinamento agendado. Quem já tem planilha envia o arquivo do Excel (.xlsx) ou em CSV, sem converter, e começa com o rebanho carregado.'],
   ],
   fontes: [],
   relacionados: ['aplicativo-para-controle-de-gado', 'gestao-rural', 'planilha-de-gestao-rural'],

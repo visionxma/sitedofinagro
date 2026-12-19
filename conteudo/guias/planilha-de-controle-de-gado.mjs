@@ -80,7 +80,7 @@ export default {
     { h2: 'Como passar esta planilha para o FINAGRO', blocos: [
       { p: 'As oito colunas da planilha de rebanho são as mesmas que o FINAGRO lê na importação. Por isso, quando a planilha crescer e começar a pesar, você não digita o rebanho de novo.' },
       { ol: [
-        'No Excel ou no Google Planilhas, abra a aba do rebanho e use Arquivo, Salvar como, CSV. O FINAGRO lê o arquivo CSV.',
+        'Envie a planilha do Excel (.xlsx) ou em CSV, sem converter; do Google Planilhas, baixe o arquivo num dos dois formatos.',
         'No FINAGRO, abra a tela Importar planilha e escolha "Animais".',
         'Escolha o arquivo. O app reconhece as colunas pelo nome do cabeçalho; se alguma não bater, você aponta qual é qual.',
         'Confira a lista que o app mostra. Linha com data ou sexo que ele não entendeu aparece com o número da linha da planilha e o motivo, e nada é gravado antes de você confirmar.',
@@ -99,7 +99,7 @@ export default {
     ] },
   ],
   noFinagro: { h2: 'Quando a planilha pesar, o FINAGRO assume', itens: [
-    '**Importa a sua planilha** de animais em CSV, com conferência linha a linha antes de gravar.',
+    '**Importa a sua planilha** de animais, do Excel (.xlsx) ou em CSV, com conferência linha a linha antes de gravar.',
     '**Lança no curral, sem sinal.** A pesagem e a vacina ficam salvas no celular e sobem quando a internet volta.',
     '**Avisa o que a planilha não avisa:** animal sem pesagem há mais de 60 dias e bezerra na idade da vacina de brucelose sem a vacina anotada.',
     '**Cada pessoa no seu acesso:** você e mais 1 pessoa no plano grátis, e mais gente nos pagos, sem arquivo em duplicata.',
@@ -110,7 +110,7 @@ export default {
     ['Tem planilha de controle de gado grátis em Excel?', 'Tem. A planilha desta página é grátis, sem cadastro, e vem em Excel e em CSV. São oito colunas e seis animais de exemplo para você apagar e preencher com o seu rebanho.'],
     ['Como fazer uma planilha de controle de gado do zero?', 'Faça uma linha por animal e uma coluna para brinco, sexo, categoria, nascimento, peso, raça e lote. Comece com poucas colunas, atualize o peso e o lote todo mês e não repita o número do brinco.'],
     ['Que colunas uma planilha de gado de corte precisa ter?', 'No mínimo, o brinco, o sexo, a categoria, a data de nascimento, o último peso, a raça e o lote. Com essas sete e o nome da matriz você sabe quem é cada animal, a idade e onde ele está.'],
-    ['Posso passar a planilha para um aplicativo depois?', 'Pode. O FINAGRO importa o arquivo CSV com estas mesmas colunas e mostra a lista para você conferir antes de gravar. No Excel, use Arquivo, Salvar como, CSV.'],
+    ['Posso passar a planilha para um aplicativo depois?', 'Pode. O FINAGRO importa a planilha do Excel (.xlsx) ou em CSV, sem converter, com estas mesmas colunas, e mostra a lista para você conferir antes de gravar.'],
     ['A planilha serve para um rebanho grande?', 'Serve enquanto uma pessoa só lança e o arquivo cabe na tela. Com vários lançando, ou com o celular no curral, o arquivo em dobro e a vacina sem aviso viram o problema, e vale migrar para um aplicativo.'],
   ],
   fontes: [

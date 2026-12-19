@@ -21,7 +21,7 @@ sempre, sem cartão.
 ## Descrição longa (para diretório)
 O FINAGRO organiza a fazenda num aplicativo só. No rebanho, guarda a ficha de cada animal (brinco, raça, peso, foto),
 os lotes de qualquer tamanho, as pesagens com o ganho entre elas, as vacinas, a reprodução com parto previsto e as
-GTAs emitidas, com lembrete de vencimento. No dinheiro, registra receitas, despesas e contas a pagar e a receber,
+GTAs emitidas, com a validade e o PDF da guia. No dinheiro, registra receitas, despesas e contas a pagar e a receber,
 mostra o fluxo de caixa com o saldo previsto e gera relatórios em PDF e em planilha, além do arquivo do LCDPR no
 leiaute da Receita para o contador. Na lavoura, controla safras, talhões, caderno de campo e custo por hectare. Também
 mede área pelo GPS do celular, controla máquinas, estoque e mão de obra, e dá a cada pessoa da equipe o seu papel.
@@ -74,6 +74,6 @@ controle de rebanho, fluxo de caixa rural, caderno de campo, aplicativo para faz
 
 ## Concorrentes e a diferença honesta (site de cada um, 08/10/2026)
 - Aegro: emite NF-e do produtor e tem plano gratuito; o FINAGRO não emite nota e cobre também outras criações.
-- JetBov: balança eletrônica e identificação eletrônica, preço sob consulta; o FINAGRO tem plano grátis e começa sem demonstração.
+- JetBov: balança eletrônica e identificação eletrônica, preço sob consulta, exceto o nível Digital (R$ 109,90 por mês até 100 animais, em 18/12/2026); o FINAGRO tem plano grátis e começa sem demonstração.
 - iRancho: gado de corte com módulo de confinamento, teste depois do cadastro; o FINAGRO começa sem falar com vendedor.
 - Leigado: leite e corte, R$ 149,90 por mês (300 animais) mais licença e implantação; no FINAGRO, o Produtor (até 300 animais com ficha) custa R$ 29,90 por mês, sem licença nem implantação.

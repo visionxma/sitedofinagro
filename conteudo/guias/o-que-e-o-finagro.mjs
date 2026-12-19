@@ -45,7 +45,7 @@ export default {
       { ul: [
         '**Não é o Finagro da Colômbia.** Lá, Finagro é o Fondo para el Financiamiento del Sector Agropecuario, um fundo de crédito com sede em Bogotá. O aplicativo brasileiro não tem relação com ele e não empresta dinheiro.',
         '**Não é do governo nem de banco.** É um produto privado, da VisionX.',
-        '**Não emite GTA nem nota fiscal.** A guia e a nota saem nos sistemas oficiais; o app registra e lembra o vencimento.',
+        '**Não emite GTA nem nota fiscal.** A guia e a nota saem nos sistemas oficiais; o app registra cada uma e guarda a validade e o PDF da guia.',
         '**Não envia nada à Receita.** Ele gera o arquivo do LCDPR com os lançamentos; o contador completa, valida e entrega.',
         '**Não se liga a balança, leitor de brinco, coleira ou sensor.** O que aparece no app é o que alguém lançou.',
       ] },
@@ -62,7 +62,7 @@ export default {
       { ol: [
         'No iPhone, baixe o FINAGRO na [App Store](https://apps.apple.com/br/app/finagro/id6827268381). No Android, baixe o [APK](/android). No computador, abra [app.finagro.app](https://app.finagro.app/) no navegador.',
         'Entre com a conta Google ou com e-mail e senha e cadastre a fazenda.',
-        'Conte o que você cria e planta, e lance o primeiro lote, a primeira despesa ou importe a planilha que você já usa, salva como CSV.',
+        'Conte o que você cria e planta, e lance o primeiro lote, a primeira despesa ou importe a planilha que você já usa, do Excel (.xlsx) ou em CSV, sem converter.',
       ] },
     ] },
   ],

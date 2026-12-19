@@ -114,7 +114,7 @@ export default {
     'Cada vacina fica na ficha do animal ou do lote, com a data, para você saber o que já foi feito.',
     'O app avisa quando há bezerras na idade da vacina de brucelose sem a vacina anotada.',
     'A tela "O que vence" lista as vacinas e as declarações obrigatórias do estado do produtor, para o que ele cria.',
-    'O registro das GTAs emitidas avisa 1 dia antes do vencimento. O app não emite a GTA nem envia nada à defesa agropecuária.',
+    'O registro das GTAs emitidas guarda a validade e o PDF de cada guia. O app não emite a GTA nem envia nada à defesa agropecuária.',
   ] },
   cta: { forte: 'Vacina anotada e bezerra na idade sem esquecimento.', texto: 'Grátis para sempre, sem cartão: vacinas sem limite e 50 animais com ficha.' },
   faqTitulo: 'Perguntas sobre vacinação do gado',

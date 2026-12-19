@@ -152,7 +152,7 @@ roda os `exemplos` e reprova se a conta não bater. Rótulos com até 34 caracte
 
 - **Rebanho:** animal com ficha (brinco, raça, sexo, nascimento, peso, foto), lote de qualquer tamanho (galpão, tanque
   e colmeia também contam como lote), pesagens com o ganho entre elas, vacinas e sanidade, reprodução com parto
-  previsto, desmame, registro das GTAs emitidas com lembrete 1 dia antes do vencimento, aviso de animais sem pesagem há
+  previsto, desmame, registro das GTAs emitidas com a validade e o PDF da guia (desde 05/12/2026 o app não avisa o vencimento da GTA), aviso de animais sem pesagem há
   mais de 60 dias, aviso de bezerras na idade da vacina de brucelose sem a vacina anotada.
 - **O que vence:** lista as vacinas e as declarações obrigatórias do estado do produtor, para o que ele cria.
 - **Dinheiro:** receitas, despesas, contas a pagar e a receber, fluxo de caixa com saldo previsto, centro de custo,
@@ -161,7 +161,7 @@ roda os `exemplos` e reprova se a conta não bater. Rótulos com até 34 caracte
 - **Campo e equipe:** área medida por GPS no celular (3 áreas no plano grátis, 30 no Produtor e sem limite no Fazenda), máquinas e manutenção, estoque de
   insumos, clima da fazenda, mão de obra e trabalhadores, pessoas da equipe com papel e permissão, tarefas.
 - **Mercado e apoio:** cotação do boi gordo (CONAB), notícias do agro, marketplace de animais, simulador de crédito
-  rural (só linhas do Pronaf, com taxas de referência fixas: não é proposta de banco), assistente FINAGRO AI (5 perguntas por dia no grátis), importação de planilha em CSV (animais, despesas, receitas, fornecedores e estoque; arquivo .xlsx é recusado: salva-se como CSV).
+  rural (só linhas do Pronaf, com taxas de referência fixas: não é proposta de banco), assistente FINAGRO AI (5 perguntas por dia no grátis), importação de planilha .xlsx ou .csv, sem converter (animais, despesas, receitas, fornecedores e, a partir do plano Produtor, estoque; com mais de uma aba, o app lê a primeira com conteúdo).
 - **Geral:** aplicativo no iPhone (App Store, desde 31/10/2026) e no Android (Google Play), e navegador em app.finagro.app
   (tablet e computador); lançamento sem
   sinal fica salvo no aparelho e sobe quando a internet volta; o painel se monta pelo que o produtor cria (gado de

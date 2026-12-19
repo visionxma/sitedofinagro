@@ -27,7 +27,7 @@ CONTROLE DE GADO E DE REBANHO
 • Pesagem com o ganho de peso entre uma e outra
 • Vacinas e sanidade, com aviso do que vence
 • Reprodução com parto previsto e desmame
-• Registro das GTAs emitidas, com lembrete do vencimento
+• Registro das GTAs emitidas, com a validade e o PDF da guia
 
 DINHEIRO DA FAZENDA
 • Receitas, despesas e contas a pagar e a receber

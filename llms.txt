@@ -5,7 +5,7 @@
 Site: https://finagro.app/ · Sistema: https://app.finagro.app/ · iPhone: https://apps.apple.com/br/app/finagro/id6827268381 · Android (APK): https://finagro.app/android · LinkedIn: https://www.linkedin.com/company/finagro-app/ · FindSaaS: https://www.findsaas.com.br/saas/finagro · Desenvolvido pela VisionX (https://visionxma.com/). Atualizado em 08/10/2026.
 
 ## O que faz
-- Rebanho: animal com ficha (brinco, raça, peso, foto), lote de qualquer tamanho, vacinas e sanidade, reprodução com parto previsto, pesagem e GMD, registro de GTA com lembrete de vencimento.
+- Rebanho: animal com ficha (brinco, raça, peso, foto), lote de qualquer tamanho, vacinas e sanidade, reprodução com parto previsto, pesagem e GMD, registro de GTA com a validade e o PDF da guia.
 - Dinheiro: receitas, despesas, contas a pagar e a receber, fluxo de caixa com saldo previsto, centro de custo, relatórios em PDF e CSV, arquivo do LCDPR no leiaute da Receita.
 - Lavoura: safras, talhões, caderno de campo, custo por hectare, chuva do pluviômetro, colheita com o comprador.
 - Campo e equipe: área por GPS, máquinas e manutenção, estoque de insumos, clima da fazenda, mão de obra, pessoas com papel e permissão.
@@ -15,7 +15,7 @@ Site: https://finagro.app/ · Sistema: https://app.finagro.app/ · iPhone: https
 - Lançamento sem sinal fica no aparelho e sobe quando a internet volta.
 
 ## O que não é
-- Não emite GTA: a guia é emitida no sistema da defesa agropecuária do estado; o FINAGRO registra as GTAs e lembra o vencimento.
+- Não emite GTA: a guia é emitida no sistema da defesa agropecuária do estado; o FINAGRO registra as GTAs com a validade e o PDF da guia.
 - Não transmite o LCDPR à Receita: gera o arquivo no leiaute oficial com os lançamentos, e o contador completa e valida no programa da Receita.
 - Não é rastreador de animal por coleira ou brinco eletrônico, nem balança conectada.
 - Não é o Finagro da Colômbia (Fondo para el Financiamiento del Sector Agropecuario, fundo de crédito com sede em Bogotá) nem tem relação com ele; não é do governo nem de banco e não empresta dinheiro.
@@ -38,7 +38,7 @@ Produtor rural brasileiro de qualquer tamanho: do sítio com 12 vacas de leite �
 - [Controle de rebanho no celular](https://finagro.app/controle-de-rebanho): Ficha do animal, lote, pesagem, vacina e reprodução: o que anotar e como o app organiza.
 - [Fluxo de caixa rural](https://finagro.app/fluxo-de-caixa-rural): Como montar o fluxo de caixa da fazenda e o que o app calcula sozinho.
 - [Caderno de campo digital](https://finagro.app/caderno-de-campo): O que anotar em cada talhão e como o registro vira custo por hectare e rastreio.
-- [GTA: Guia de Trânsito Animal](https://finagro.app/gta): O que é, quem emite, o que trava a guia e como o app lembra o vencimento.
+- [GTA: Guia de Trânsito Animal](https://finagro.app/gta): O que é, quem emite, o que trava a guia e como o app guarda a validade.
 - [LCDPR: Livro Caixa Digital do Produtor Rural](https://finagro.app/lcdpr): Quem é obrigado, prazo, multa e como gerar o arquivo com os lançamentos.
 - [Calculadora de GMD do gado](https://finagro.app/calculadora-gmd): Ganho médio diário: a conta, a calculadora e como usar o resultado na engorda.
 - [Gestão da pecuária de corte no celular](https://finagro.app/gestao-da-pecuaria-de-corte): Para quem toca gado de corte: o que a caderneta não soma, o que o app põe no lugar e o que cabe no plano grátis.
@@ -50,8 +50,9 @@ Produtor rural brasileiro de qualquer tamanho: do sítio com 12 vacas de leite �
 - [Guias, calculadoras e modelos do produtor rural](https://finagro.app/guias): Todas as páginas gratuitas do FINAGRO, por assunto.
 
 ### Escolher um aplicativo
-- [Alternativa ao JetBov: preço, teste e o que comparar](https://finagro.app/alternativa-ao-jetbov) (comparativo): Quanto custa o JetBov e o FINAGRO com preço aberto.
+- [Alternativa ao JetBov: preço (R$ 109,90) e o que comparar](https://finagro.app/alternativa-ao-jetbov) (comparativo): JetBov Digital a R$ 109,90 por mês; FINAGRO de preço aberto.
 - [Aplicativo para controle de gado grátis: como escolher](https://finagro.app/aplicativo-para-controle-de-gado) (guia): O que conferir antes de baixar e quanto custa.
+- [JetBov ou iRancho: preço, teste e qual escolher](https://finagro.app/jetbov-ou-irancho) (comparativo): JetBov e iRancho lado a lado, e o FINAGRO de preço aberto.
 - [Melhores aplicativos de gestão rural em 2026: comparação](https://finagro.app/melhores-aplicativos-de-gestao-rural) (comparativo): Seis opções comparadas pelo que cada site publica.
 - [FINAGRO: o que é, quanto custa e para quem serve](https://finagro.app/o-que-e-o-finagro) (guia): O que faz, o que não faz, quanto custa e para quem é.
 - [Software e sistema de gestão rural grátis para fazenda](https://finagro.app/software-de-gestao-rural) (guia): O que cobrar de um sistema antes de contratar.
@@ -80,6 +81,7 @@ Produtor rural brasileiro de qualquer tamanho: do sítio com 12 vacas de leite �
 - [Índices zootécnicos: prenhez, natalidade e desfrute](https://finagro.app/indices-zootecnicos) (calculadora): Prenhez, natalidade, desmama e desfrute.
 - [Peso do boi pela fita: como medir sem balança](https://finagro.app/peso-do-boi-pela-fita) (guia): Meça o tórax e estime o peso sem balança.
 - [Planilha de controle de gado grátis: modelo em Excel](https://finagro.app/planilha-de-controle-de-gado) (planilha): Planilha grátis para baixar, em Excel e CSV.
+- [PNIB: o que muda em 2027, 2030 e 2033 para o seu gado](https://finagro.app/pnib) (guia): O que o PNIB exige em 2027, 2030 e 2033 e o que fazer agora.
 - [Rastreabilidade bovina: SISBOV, PNIB e o cronograma](https://finagro.app/rastreabilidade-bovina) (guia): SISBOV, PNIB e o que muda a partir de 2027.
 - [Rendimento de carcaça bovina: calcule a porcentagem](https://finagro.app/rendimento-de-carcaca) (calculadora): Peso vivo e carcaça viram rendimento e arrobas.
 - [Taxa de lotação: calcule UA por hectare da pastagem](https://finagro.app/taxa-de-lotacao) (calculadora): Converta cabeças e peso em UA por hectare.
@@ -180,7 +182,7 @@ Em poucos passos: abra o app ou app.finagro.app, entre com a conta Google ou com
 Depois dos 14 dias, a conta passa sozinha para o plano Grátis, sem cobrança e sem pedir cartão. Tudo o que você lançou continua lá: ver, editar e exportar funcionam em qualquer plano. Se o rebanho ou a equipe passar do limite do Grátis, o app avisa e mostra o plano que cabe no seu uso.
 
 ### Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo no app: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
 
 ### Quantas pessoas podem usar a mesma fazenda?
 No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas permissões. Para mais gente, o Produtor leva você e mais 3, o Fazenda mais 10 e o Grande mais 50. Também dá para pôr só uma pessoa a mais por R$ 7,90 por mês, sem trocar de plano.
@@ -189,7 +191,7 @@ No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas perm
 Dá. Cada fazenda tem o seu rebanho, o seu dinheiro e o seu estoque, e os relatórios mostram o resultado de cada uma. O Grátis tem 1 fazenda, o Produtor 2, o Fazenda 5 e o Grande 20, e uma fazenda a mais sai por R$ 9,90 por mês em qualquer plano.
 
 ### O FINAGRO emite a GTA?
-Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, o app lembra 1 dia antes do vencimento e avisa quando falta anotar a vacina que trava a guia.
+Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, por fazenda, com a validade e o PDF da guia guardados, e o app avisa quando falta anotar a vacina que trava a guia.
 
 ### O app gera o LCDPR?
 Gera o arquivo do Livro Caixa Digital do Produtor Rural no leiaute da Receita Federal, com as receitas e despesas lançadas. O contador confere, completa os dados do contribuinte e das contas bancárias e valida no programa da Receita antes de entregar.

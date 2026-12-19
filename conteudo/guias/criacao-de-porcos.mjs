@@ -95,7 +95,7 @@ export default {
     'No lote você lança o que aconteceu: chegaram, nasceram, vendi, morreram, abate ou consumo. A mortalidade é calculada sozinha a partir das mortes registradas.',
     'Na porca com ficha, a cobertura lançada já mostra o parto previsto, contado em 114 dias, e o parto registra a leitegada.',
     'Vacina e tratamento ficam no histórico do lote, com a carência de abate em dias.',
-    'O app não emite GTA: ele guarda as GTAs que você emitiu e lembra 1 dia antes do vencimento. A ração entra como despesa e no estoque.',
+    'O app não emite GTA: ele guarda as GTAs que você emitiu, com a validade e o PDF de cada guia. A ração entra como despesa e no estoque.',
   ] },
   cta: { forte: 'Baias, pesos, vacinas e vendas da criação de porcos no celular.', texto: 'Grátis, sem cartão. Baia conta como lote, com quantas cabeças você tiver.' },
   faqTitulo: 'Perguntas sobre criação de porcos',
