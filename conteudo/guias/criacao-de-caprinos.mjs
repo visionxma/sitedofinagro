@@ -67,7 +67,7 @@ export default {
   description: 'Criação de caprinos no Brasil: rebanho de 2025, raças de leite e de carne, artrite encefalite caprina, verminose, guia de trânsito e o que anotar no lote.',
   h1: 'Criação de caprinos: raças, leite de cabra, doenças e o que a lei pede',
   pergunta: 'Como funciona a criação de caprinos no Brasil?',
-  resposta: 'A Pesquisa da Pecuária Municipal contou 13,5 milhões de caprinos em 31 de dezembro de 2025, 96,6% no Nordeste. No sertão da Bahia, a Embrapa encontra mestiças de Saanen no leite e reprodutores Boer na carne. Para o verme, ela descreve o método Famacha, que trata só o animal anêmico; para transportar, a GTA (Guia de Trânsito Animal).',
+  resposta: 'A Pesquisa da Pecuária Municipal contou 13,5 milhões de caprinos em 31 de dezembro de 2025, 96,6% no Nordeste. No Território do Sisal, na Bahia, a Embrapa encontra mestiças de Saanen no leite e reprodutores Boer na carne. Para o verme, ela descreve o método Famacha, que trata só o animal anêmico; para transportar, a GTA (Guia de Trânsito Animal).',
   tela: 'lotes',
   atualizado: '2026-12-19',
   secoes: [
@@ -76,7 +76,7 @@ export default {
       { p: 'A criação de caprinos é quase toda nordestina: 96,6% das cabras do país estão no Nordeste. A Bahia tem 34,7% do rebanho, Pernambuco 24,2%, o Piauí 15,5% e o Ceará 8,2%. Os municípios com mais cabras são Casa Nova, Juazeiro e Curaçá, na Bahia, e Floresta e Petrolina, em Pernambuco.' },
       { p: 'Para o IBGE, a cabra vai bem no Nordeste porque o rebanho se adapta, tem maior diversidade na alimentação e serve a mais de um fim: carne, leite e couro.' },
     ] },
-    { h2: 'Como a cabra é criada no sertão', blocos: [
+    { h2: 'Como a cabra é criada na caatinga', blocos: [
       { p: 'A Embrapa descreve a caprinocultura do Território do Sisal, na Bahia, como criação sobretudo de agricultores familiares, para completar a renda, com a cabra comendo basicamente a vegetação nativa da caatinga. A criação é quase toda extensiva, muitas vezes em fundo de pasto, área de uso coletivo.' },
       { p: 'Na seca, segundo a mesma página, cabritos recém-desmamados e matrizes prenhes vão para áreas cercadas, com resto de cultura ou forragem plantada. Para fazer essa separação, o criador precisa saber quem está prenhe e quem já desmamou.' },
     ] },
@@ -85,9 +85,9 @@ export default {
       { tabela: { colunas: ['Objetivo', 'Raças citadas pela Embrapa', 'O que a Embrapa observa'], linhas: [
         ['Leite', 'Saanen, Parda Alpina e Toggenburg', 'Mestiças nos municípios de leite de cabra'],
         ['Carne', 'Boer', 'Reprodutores melhorando a carcaça'],
-        ['Rebanho do sertão', 'Anglo-Nubiana, Mambrina, Canindé e SRD', 'Base do rebanho do Território do Sisal'],
+        ['Rebanho da caatinga', 'Anglo-Nubiana, Mambrina, Canindé e SRD', 'Base do rebanho do Território do Sisal'],
       ], nota: 'Agência Embrapa de Informação Tecnológica, Território do Sisal, caprinocultura.' } },
-      { p: 'A Embrapa Caprinos e Ovinos, em Sobral (CE), também trabalha com as raças Saanen, Anglo-Nubiana, Moxotó e Canindé, que a unidade já vendeu em leilão a criadores.' },
+      { p: 'A Embrapa Caprinos e Ovinos, em Sobral, no Ceará, também trabalha com as raças Saanen, Anglo-Nubiana, Moxotó e Canindé, que a unidade já vendeu em leilão a criadores.' },
     ] },
     { h2: 'CAE e linfadenite: as doenças que derrubam o leite', blocos: [
       { p: 'A **artrite encefalite caprina (CAE)** é uma doença infecciosa e crônica, comum nos rebanhos do país, segundo a Embrapa Caprinos e Ovinos. Ela derruba a produção de leite, encurta a vida útil da cabra e desvaloriza o rebanho. Passa pelo colostro e pelo leite de cabra infectada, e não tem tratamento.' },
@@ -130,12 +130,12 @@ export default {
     ['Qual a melhor raça de cabra para leite?', 'No Território do Sisal, na Bahia, a Embrapa encontra mestiças de Saanen, Parda Alpina e Toggenburg nos municípios de leite de cabra. Para carne, cita os reprodutores Boer, que vêm melhorando o rendimento de carcaça dos rebanhos de lá.'],
     ['O que é a CAE em cabra?', 'É a artrite encefalite caprina, doença infecciosa e crônica que, segundo a Embrapa, derruba o leite e a vida útil da cabra. Passa pelo colostro e pelo leite de cabra infectada e não tem tratamento; o controle é pela prevenção.'],
     ['Preciso de GTA para vender cabrito ou levar cabra à feira?', 'Sim. A GTA (Guia de Trânsito Animal) acompanha todo caprino em trânsito, seja cabrito vendido, matriz de leite ou bode reprodutor. A regra está na Instrução Normativa 87/2004 do MAPA (Ministério da Agricultura, Pecuária e Abastecimento), e cada estado acrescenta as próprias exigências.'],
-    ['Como vermifugar cabras sem criar resistência?', 'Pelo esquema dos pequenos ruminantes, a Embrapa descreve o método Famacha: vermífugo só para o animal anêmico, reconhecido pela cor da mucosa. Os vermes dos animais sem remédio continuam sensíveis, a resistência demora a aparecer e sobra menos resíduo no leite. Produto e dose quem escolhe é o veterinário.'],
+    ['Como vermifugar cabras sem criar resistência?', 'A Embrapa Caprinos e Ovinos, na página sobre verme em pequenos ruminantes, descreve o método Famacha: vermífugo só para o animal anêmico, reconhecido pela cor da mucosa. Os vermes dos animais sem remédio continuam sensíveis, a resistência demora a aparecer e sobra menos resíduo no leite. Produto e dose quem escolhe é o veterinário.'],
   ],
   fontes: [
     { nome: 'IBGE (Instituto Brasileiro de Geografia e Estatística), Pesquisa da Pecuária Municipal 2025', url: PPM },
     { nome: 'Agência Embrapa, caprinocultura no Território do Sisal', url: SISAL },
-    { nome: 'Embrapa, leilão de caprinos e ovinos em Sobral (CE)', url: LEILAO },
+    { nome: 'Embrapa, leilão de caprinos e ovinos em Sobral, no Ceará', url: LEILAO },
     { nome: 'Embrapa Caprinos e Ovinos, método Famacha', url: FAMACHA },
     { nome: 'Embrapa Caprinos e Ovinos, artrite encefalite caprina (CAE)', url: CAE },
     { nome: 'Embrapa Caprinos e Ovinos, linfadenite caseosa', url: LINFA },

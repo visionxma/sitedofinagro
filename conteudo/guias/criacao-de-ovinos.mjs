@@ -77,7 +77,7 @@ export default {
     { h2: 'Quantas ovelhas existem e onde se criam', blocos: [
       { p: 'A Pesquisa da Pecuária Municipal do IBGE (Instituto Brasileiro de Geografia e Estatística), com dados de 31 de dezembro de 2025, contou **22,3 milhões de ovinos** no Brasil, recorde da série histórica. O rebanho cresceu 1,6% sobre 2024, com 341,3 mil cabeças a mais.' },
       { p: 'O Nordeste concentra 75,8% dos ovinos do país. A Bahia tem 26,8% do rebanho e Pernambuco 17,3%. O município com mais ovelhas é Casa Nova, na Bahia. O Sul guarda 15,6% do rebanho e o Rio Grande do Sul produziu 94,8% da lã do país em 2025, segundo a mesma pesquisa.' },
-      { p: 'O IBGE atribui a força do Nordeste à adaptação e à múltipla aptidão desses rebanhos, com maior diversidade na alimentação, para carne, leite e couro. No Sul, a lã ainda pesa na criação de ovinos.' },
+      { p: 'O IBGE atribui a força do Nordeste à adaptação e à múltipla aptidão desses rebanhos, com maior diversidade na alimentação, para carne, leite e couro.' },
     ] },
     { h2: 'As raças de ovinos mais usadas no Brasil', blocos: [
       { p: 'A Embrapa lembra que nenhuma raça reúne todas as qualidades que o criador quer. A escolha leva em conta a aptidão da raça, a adaptação à região e o objetivo de quem cria. A tabela compara três raças descritas pela Embrapa na parte de ovinos de corte.' },
@@ -91,7 +91,7 @@ export default {
     { h2: 'Verminose: o vermífugo pelo método Famacha', blocos: [
       { p: 'A Embrapa Caprinos e Ovinos alerta que o mesmo esquema de vermífugo usado por mais de cinco anos pode deixar toda a população de vermes resistente ao remédio.' },
       { p: 'Para isso a Embrapa indica o **método Famacha**, que mede a anemia pela cor da mucosa de cada animal, sem exame de laboratório. Nele, só recebe vermífugo quem está anêmico. O resto do lote fica sem remédio, e os vermes que continuam sensíveis atrasam a resistência.' },
-      { p: 'Na revisão do lote, o método fica assim:' },
+      { p: 'Na revisão do lote, a rotina fica assim:' },
       { ol: [
         'Prender o lote no curral, com calma.',
         'Olhar a cor da mucosa de cada animal.',

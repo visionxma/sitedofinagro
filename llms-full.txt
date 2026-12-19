@@ -8543,13 +8543,13 @@ Criação de caprinos
 GuiaOutras criações
 Criação de caprinos: raças, leite de cabra, doenças e o que a lei pede
 Como funciona a criação de caprinos no Brasil?
-A Pesquisa da Pecuária Municipal contou 13,5 milhões de caprinos em 31 de dezembro de 2025, 96,6% no Nordeste. No sertão da Bahia, a Embrapa encontra mestiças de Saanen no leite e reprodutores Boer na carne. Para o verme, ela descreve o método Famacha, que trata só o animal anêmico; para transportar, a GTA (Guia de Trânsito Animal).
+A Pesquisa da Pecuária Municipal contou 13,5 milhões de caprinos em 31 de dezembro de 2025, 96,6% no Nordeste. No Território do Sisal, na Bahia, a Embrapa encontra mestiças de Saanen no leite e reprodutores Boer na carne. Para o verme, ela descreve o método Famacha, que trata só o animal anêmico; para transportar, a GTA (Guia de Trânsito Animal).
 Atualizado em 19/12/2026
 Quantas cabras existem e onde se criam
 13,5 milhões de caprinos: foi o que o IBGE (Instituto Brasileiro de Geografia e Estatística) contou no Brasil na Pesquisa da Pecuária Municipal, com 31 de dezembro de 2025 como data de referência. É o maior número da série histórica, 1,2% acima de 2024.
 A criação de caprinos é quase toda nordestina: 96,6% das cabras do país estão no Nordeste. A Bahia tem 34,7% do rebanho, Pernambuco 24,2%, o Piauí 15,5% e o Ceará 8,2%. Os municípios com mais cabras são Casa Nova, Juazeiro e Curaçá, na Bahia, e Floresta e Petrolina, em Pernambuco.
 Para o IBGE, a cabra vai bem no Nordeste porque o rebanho se adapta, tem maior diversidade na alimentação e serve a mais de um fim: carne, leite e couro.
-Como a cabra é criada no sertão
+Como a cabra é criada na caatinga
 A Embrapa descreve a caprinocultura do Território do Sisal, na Bahia, como criação sobretudo de agricultores familiares, para completar a renda, com a cabra comendo basicamente a vegetação nativa da caatinga. A criação é quase toda extensiva, muitas vezes em fundo de pasto, área de uso coletivo.
 Na seca, segundo a mesma página, cabritos recém-desmamados e matrizes prenhes vão para áreas cercadas, com resto de cultura ou forragem plantada. Para fazer essa separação, o criador precisa saber quem está prenhe e quem já desmamou.
 Raças de cabra para leite e para carne
@@ -8557,9 +8557,9 @@ No Território do Sisal, a maior parte do rebanho é sem raça definida (SRD), c
 ObjetivoRaças citadas pela EmbrapaO que a Embrapa observa
 LeiteSaanen, Parda Alpina e ToggenburgMestiças nos municípios de leite de cabra
 CarneBoerReprodutores melhorando a carcaça
-Rebanho do sertãoAnglo-Nubiana, Mambrina, Canindé e SRDBase do rebanho do Território do Sisal
+Rebanho da caatingaAnglo-Nubiana, Mambrina, Canindé e SRDBase do rebanho do Território do Sisal
 Agência Embrapa de Informação Tecnológica, Território do Sisal, caprinocultura.
-A Embrapa Caprinos e Ovinos, em Sobral (CE), também trabalha com as raças Saanen, Anglo-Nubiana, Moxotó e Canindé, que a unidade já vendeu em leilão a criadores.
+A Embrapa Caprinos e Ovinos, em Sobral, no Ceará, também trabalha com as raças Saanen, Anglo-Nubiana, Moxotó e Canindé, que a unidade já vendeu em leilão a criadores.
 CAE e linfadenite: as doenças que derrubam o leite
 A artrite encefalite caprina (CAE) é uma doença infecciosa e crônica, comum nos rebanhos do país, segundo a Embrapa Caprinos e Ovinos. Ela derruba a produção de leite, encurta a vida útil da cabra e desvaloriza o rebanho. Passa pelo colostro e pelo leite de cabra infectada, e não tem tratamento.
 A Embrapa indica:
@@ -8600,11 +8600,11 @@ O que é a CAE em cabra?
 Preciso de GTA para vender cabrito ou levar cabra à feira?
 Sim. A GTA (Guia de Trânsito Animal) acompanha todo caprino em trânsito, seja cabrito vendido, matriz de leite ou bode reprodutor. A regra está na Instrução Normativa 87/2004 do MAPA (Ministério da Agricultura, Pecuária e Abastecimento), e cada estado acrescenta as próprias exigências.
 Como vermifugar cabras sem criar resistência?
-Pelo esquema dos pequenos ruminantes, a Embrapa descreve o método Famacha: vermífugo só para o animal anêmico, reconhecido pela cor da mucosa. Os vermes dos animais sem remédio continuam sensíveis, a resistência demora a aparecer e sobra menos resíduo no leite. Produto e dose quem escolhe é o veterinário.
+A Embrapa Caprinos e Ovinos, na página sobre verme em pequenos ruminantes, descreve o método Famacha: vermífugo só para o animal anêmico, reconhecido pela cor da mucosa. Os vermes dos animais sem remédio continuam sensíveis, a resistência demora a aparecer e sobra menos resíduo no leite. Produto e dose quem escolhe é o veterinário.
 Fontes
 IBGE (Instituto Brasileiro de Geografia e Estatística), Pesquisa da Pecuária Municipal 2025
 Agência Embrapa, caprinocultura no Território do Sisal
-Embrapa, leilão de caprinos e ovinos em Sobral (CE)
+Embrapa, leilão de caprinos e ovinos em Sobral, no Ceará
 Embrapa Caprinos e Ovinos, método Famacha
 Embrapa Caprinos e Ovinos, artrite encefalite caprina (CAE)
 Embrapa Caprinos e Ovinos, linfadenite caseosa
@@ -8615,7 +8615,7 @@ Criação de ovinosControle leiteiroComo emitir GTATodos os guiasDo mesmo assunt
 Criação de galinha caipiraCriação de porcosCriação de tilápiaConversão alimentarCriação de abelhas
 Nesta página
 Quantas cabras existem e onde se criam
-Como a cabra é criada no sertão
+Como a cabra é criada na caatinga
 Raças de cabra para leite e para carne
 CAE e linfadenite: as doenças que derrubam o leite
 Verminose, GTA e o programa de sanidade
@@ -8748,7 +8748,7 @@ Atualizado em 19/12/2026
 Quantas ovelhas existem e onde se criam
 A Pesquisa da Pecuária Municipal do IBGE (Instituto Brasileiro de Geografia e Estatística), com dados de 31 de dezembro de 2025, contou 22,3 milhões de ovinos no Brasil, recorde da série histórica. O rebanho cresceu 1,6% sobre 2024, com 341,3 mil cabeças a mais.
 O Nordeste concentra 75,8% dos ovinos do país. A Bahia tem 26,8% do rebanho e Pernambuco 17,3%. O município com mais ovelhas é Casa Nova, na Bahia. O Sul guarda 15,6% do rebanho e o Rio Grande do Sul produziu 94,8% da lã do país em 2025, segundo a mesma pesquisa.
-O IBGE atribui a força do Nordeste à adaptação e à múltipla aptidão desses rebanhos, com maior diversidade na alimentação, para carne, leite e couro. No Sul, a lã ainda pesa na criação de ovinos.
+O IBGE atribui a força do Nordeste à adaptação e à múltipla aptidão desses rebanhos, com maior diversidade na alimentação, para carne, leite e couro.
 As raças de ovinos mais usadas no Brasil
 A Embrapa lembra que nenhuma raça reúne todas as qualidades que o criador quer. A escolha leva em conta a aptidão da raça, a adaptação à região e o objetivo de quem cria. A tabela compara três raças descritas pela Embrapa na parte de ovinos de corte.
 RaçaPonto fortePonto fraco
@@ -8760,7 +8760,7 @@ A Morada Nova é uma das principais raças naturalizadas de ovinos deslanados do
 Verminose: o vermífugo pelo método Famacha
 A Embrapa Caprinos e Ovinos alerta que o mesmo esquema de vermífugo usado por mais de cinco anos pode deixar toda a população de vermes resistente ao remédio.
 Para isso a Embrapa indica o método Famacha, que mede a anemia pela cor da mucosa de cada animal, sem exame de laboratório. Nele, só recebe vermífugo quem está anêmico. O resto do lote fica sem remédio, e os vermes que continuam sensíveis atrasam a resistência.
-Na revisão do lote, o método fica assim:
+Na revisão do lote, a rotina fica assim:
 Prender o lote no curral, com calma.
 Olhar a cor da mucosa de cada animal.
 Vermifugar só os animais com sinal de anemia, com o produto que o veterinário indicar.
