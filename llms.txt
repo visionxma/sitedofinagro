@@ -58,6 +58,7 @@ Produtor rural brasileiro de qualquer tamanho: do sítio com 12 vacas de leite �
 - [Software e sistema de gestão rural grátis para fazenda](https://finagro.app/software-de-gestao-rural) (guia): O que cobrar de um sistema antes de contratar.
 
 ### Gado de corte
+- [Aplicativo para pesar gado grátis: fita, peso e GMD](https://finagro.app/aplicativo-para-pesar-gado-gratis) (calculadora): Peso pela fita e GMD na hora, sem balança.
 - [Calculadora de arroba do boi: peso vivo em @ e valor](https://finagro.app/calculadora-de-arroba) (calculadora): Peso vivo em arrobas e o valor do boi, na hora.
 - [Calculadora de gestação bovina: data do parto da vaca](https://finagro.app/calculadora-de-gestacao-bovina) (calculadora): Data do parto da vaca pela cobertura ou IA.
 - [Como emitir GTA: passo a passo e sistema de cada estado](https://finagro.app/como-emitir-gta) (guia): Passo a passo e o sistema de cada estado.
@@ -117,8 +118,8 @@ Produtor rural brasileiro de qualquer tamanho: do sítio com 12 vacas de leite �
 - [Pronaf 2026: quem tem direito, linhas e juros](https://finagro.app/pronaf) (guia): Quem tem direito, linhas, juros e documentos.
 
 ### Terra e documentos
-- [Um alqueire tem quantos hectares? Tabela e calculadora](https://finagro.app/alqueire-em-hectare) (calculadora): Converta alqueire paulista, mineiro, goiano e baiano.
-- [Aplicativo para medir área rural e terreno pelo celular](https://finagro.app/aplicativo-para-medir-area-rural) (guia): Meça pasto e talhão pelo GPS do celular, até sem sinal.
+- [Um alqueire tem quantos hectares? Tabela até 1.000](https://finagro.app/alqueire-em-hectare) (calculadora): Converta alqueire paulista, mineiro, goiano e baiano.
+- [Aplicativo GPS para medir área rural grátis: 3 áreas](https://finagro.app/aplicativo-para-medir-area-rural) (guia): Meça pasto e talhão pelo GPS do celular, até sem sinal.
 - [CAF agricultura familiar: como tirar e quem tem direito](https://finagro.app/caf-agricultura-familiar) (guia): Quem tem direito ao CAF, como tirar e o que é da DAP.
 - [CAR rural: o que é, como fazer e como consultar o CAR](https://finagro.app/car-cadastro-ambiental-rural) (guia): O que é o CAR rural, como fazer e como consultar.
 - [Baixar CCIR: como emitir e pagar o certificado do Incra](https://finagro.app/ccir) (guia): Emitir o CCIR do Incra, pagar a taxa e atualizar o cadastro.

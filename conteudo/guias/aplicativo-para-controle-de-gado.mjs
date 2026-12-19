@@ -16,7 +16,7 @@ export default {
   pergunta: 'Qual aplicativo usar para controlar o gado de graça?',
   resposta: 'O FINAGRO é um aplicativo de controle de gado com plano grátis para sempre, sem cartão: 50 animais com ficha e lote sem limite de cabeças. Ele guarda brinco, peso, vacina e reprodução de cada animal, avisa o que vence e funciona no iPhone, no Android e no navegador. Sem sinal no curral, o lançamento fica salvo e sobe depois.',
   tela: 'animais',
-  atualizado: '2026-11-14',
+  atualizado: '2026-12-19',
   secoes: [
     { h2: 'Sete coisas para conferir antes de baixar qualquer um', blocos: [
       { p: 'Aplicativo de gado se julga no curral, com o brete cheio e o celular numa mão só. Antes de cadastrar o primeiro animal, confira:' },
@@ -45,6 +45,9 @@ export default {
       { p: 'No FINAGRO, o plano Grátis é para sempre e não pede cartão. Entram **1 fazenda**, **você e mais 1 pessoa** e **50 animais com ficha**, com vacinas, GTA, dinheiro e tarefas sem limite. Lote não tem limite de cabeças: o confinamento, o galpão de aves e o tanque de peixe contam como um lote só.' },
       { p: 'Os planos pagos começam no **Produtor**, R$ 29,90 por mês, com 300 animais com ficha, reprodução e índices. O **Fazenda**, R$ 69,90, vai a 1.500 animais e libera a pesagem pela câmera e as máquinas; o **Grande**, R$ 199,90, não tem limite de animais. Toda conta nova ganha 14 dias com tudo liberado.' },
       { destaque: 'Não há demonstração para agendar nem vendedor para esperar. Você baixa, conta o que cria e começa a lançar no mesmo dia.' },
+    ] },
+    { h2: 'Dá para pesar gado pelo celular?', blocos: [
+      { p: 'O celular não pesa sozinho. De graça, o app guarda o peso da balança ou da fita e faz a conta do ganho e do GMD entre uma pesagem e outra. Para pesar sem balança, a página [aplicativo para pesar gado grátis](/aplicativo-para-pesar-gado-gratis) tem a calculadora de peso pela fita no tórax, com a equação da Embrapa e a margem que ela dá. A pesagem pela câmera do FINAGRO é paga: vem no plano Fazenda ou avulsa por R$ 14,90 por mês.' },
     ] },
     { h2: 'O que o FINAGRO não faz', blocos: [
       { p: 'Melhor saber antes de baixar:' },

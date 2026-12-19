@@ -1196,9 +1196,9 @@ Endereço: https://finagro.app/guias
 FINAGRO
 Guias
 Guias, calculadoras e modelos para tocar a fazenda
-81 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
-81páginas
-14calculadoras
+82 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
+82páginas
+15calculadoras
 8modelos e planilhas
 Escolher um aplicativoGado de corteLeiteLavouraDinheiro e impostoTerra e documentosOutras criações
 Escolher um aplicativo
@@ -1214,6 +1214,7 @@ Peso, arroba, lotação, reprodução e trânsito do rebanho.
 GuiaControle de rebanhoFicha, lote, pesagem, vacina e reprodução no celular.
 CalculadoraCalculadora de GMDO ganho médio diário e as arrobas do período.
 GuiaGTAO que é a guia e o que trava a emissão.
+CalculadoraApp para pesar gado grátisPeso pela fita e GMD na hora, sem balança.
 CalculadoraCalculadora de arrobaPeso vivo em arrobas e o valor do boi, na hora.
 CalculadoraCalculadora de gestaçãoData do parto da vaca pela cobertura ou IA.
 GuiaVacinação bovinaO que é obrigatório e o que é recomendação.
@@ -1402,7 +1403,7 @@ Aplicativo para controle de gado: o que ele precisa fazer no curral
 Qual aplicativo usar para controlar o gado de graça?
 O FINAGRO é um aplicativo de controle de gado com plano grátis para sempre, sem cartão: 50 animais com ficha e lote sem limite de cabeças. Ele guarda brinco, peso, vacina e reprodução de cada animal, avisa o que vence e funciona no iPhone, no Android e no navegador. Sem sinal no curral, o lançamento fica salvo e sobe depois.
 Começar grátisBaixar para iPhone
-Atualizado em 14/11/2026
+Atualizado em 19/12/2026
 Sete coisas para conferir antes de baixar qualquer um
 Aplicativo de gado se julga no curral, com o brete cheio e o celular numa mão só. Antes de cadastrar o primeiro animal, confira:
 Lança sem sinal? No pasto e no curral a internet some. O lançamento tem de ficar salvo no aparelho e subir sozinho quando o sinal voltar.
@@ -1432,6 +1433,8 @@ Quanto custa
 No FINAGRO, o plano Grátis é para sempre e não pede cartão. Entram 1 fazenda, você e mais 1 pessoa e 50 animais com ficha, com vacinas, GTA, dinheiro e tarefas sem limite. Lote não tem limite de cabeças: o confinamento, o galpão de aves e o tanque de peixe contam como um lote só.
 Os planos pagos começam no Produtor, R$ 29,90 por mês, com 300 animais com ficha, reprodução e índices. O Fazenda, R$ 69,90, vai a 1.500 animais e libera a pesagem pela câmera e as máquinas; o Grande, R$ 199,90, não tem limite de animais. Toda conta nova ganha 14 dias com tudo liberado.
 Não há demonstração para agendar nem vendedor para esperar. Você baixa, conta o que cria e começa a lançar no mesmo dia.
+Dá para pesar gado pelo celular?
+O celular não pesa sozinho. De graça, o app guarda o peso da balança ou da fita e faz a conta do ganho e do GMD entre uma pesagem e outra. Para pesar sem balança, a página aplicativo para pesar gado grátis tem a calculadora de peso pela fita no tórax, com a equação da Embrapa e a margem que ela dá. A pesagem pela câmera do FINAGRO é paga: vem no plano Fazenda ou avulsa por R$ 14,90 por mês.
 O que o FINAGRO não faz
 Melhor saber antes de baixar:
 Não emite GTA. A guia sai no sistema da defesa agropecuária do seu estado; o FINAGRO guarda a guia emitida, com a validade e o PDF.
@@ -1465,6 +1468,7 @@ Sete coisas para conferir antes de baixar qualquer um
 Caderno, planilha ou aplicativo
 O que o FINAGRO faz no rebanho
 Quanto custa
+Dá para pesar gado pelo celular?
 O que o FINAGRO não faz
 Como começar hoje
 Perguntas frequentes
@@ -1832,6 +1836,110 @@ Sete perguntas para fazer antes de contratar
 O que vem no plano grátis do FINAGRO
 Quando o FINAGRO não é a melhor escolha
 Do curral ao escritório com a mesma conta
+Perguntas frequentes
+FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
+Grátis para sempre, sem cartão
+Lote sem limite de cabeças
+14 dias com tudo liberado
+Começar grátisBaixar para iPhone
+
+
+---
+
+## Aplicativo para pesar gado grátis: fita, peso e GMD
+Endereço: https://finagro.app/aplicativo-para-pesar-gado-gratis
+
+
+FINAGRO
+Guias
+App para pesar gado grátis
+CalculadoraGado de corte
+Aplicativo para pesar gado grátis: peso pela fita e GMD na hora
+Existe aplicativo para pesar gado grátis?
+Existe aplicativo grátis para anotar o peso e calcular o ganho, mas o celular sozinho não pesa. Sem balança, o caminho grátis é a fita no tórax: meça o perímetro em centímetros e use a calculadora desta página, feita com a equação da Embrapa para vacas mestiças leiteiras. Ela também dá o GMD entre duas medidas.
+Atualizado em 19/12/2026
+Peso pela fita e GMD
+Tórax na medida anterior (cm)Tórax hoje (cm)Dias entre as duas medidas
+493kg estimados hoje
+0,518kg por dia de ganho (GMD)
+31,1kg ganhos no período
+462kg estimados na anterior
+Equação de Reis e outros, Embrapa Gado de Leite, EPAMIG e UFMG, feita com 483 vacas mestiças leiteiras (principalmente Holandês/Gir). Vale para vaca adulta: a calculadora só aceita de 165 a 220 cm de tórax. Para boi de corte e bezerro, use a escala da fita da categoria e confira na balança.
+Dá para pesar gado pelo celular de graça?
+O celular não tem balança. O que um aplicativo grátis faz bem é guardar o peso que você mediu e fazer a conta do ganho: quantos quilos o animal ganhou e quanto ganhou por dia. O peso em si vem de três lugares: a balança do curral, a fita no tórax ou uma estimativa pela câmera.
+Jeito de pesarCustaO que entrega
+BalançaBalança e curralPeso medido
+Fita no tóraxSó a fitaPeso estimado
+Câmera do celularFunção pagaFaixa de peso
+Fita e câmera estimam. A balança é a régua para conferir as duas.
+A calculadora acima faz a parte grátis: você mede o tórax hoje e na pesagem anterior, informa os dias entre as duas, e ela devolve o peso estimado e o GMD (ganho médio diário). Se você já tem os pesos da balança, a calculadora de GMD faz a conta direto com eles.
+A conta da fita, com a fonte e a margem
+A equação vem de um trabalho da Embrapa Gado de Leite com a EPAMIG e a UFMG, publicado no repositório Alice da Embrapa. Foram usados dados de 483 vacas mestiças, principalmente Holandês/Gir, de três rebanhos. Com o perímetro torácico (pt) em centímetros:
+peso (kg) = 12.174 − 187,410 × pt + 0,97196960 × pt² − 0,00162382 × pt³
+Exemplo feito à mão para 180 cm: 180² = 32.400 e 180³ = 5.832.000. Então 12.174 − 33.733,8 + 31.491,8 − 9.470,1 = 461,9 kg. Para 186 cm a conta dá 493,0 kg. Em 60 dias, o ganho foi de 31,1 kg, e o GMD, de 31,1 ÷ 60 = 0,518 kg por dia.
+Margem que a fonte dá: a correlação simples entre o peso e o perímetro foi de 0,807. Quanto mais perto de 1, mais o peso acompanha a fita. Em 0,807, a fita explica boa parte do peso, mas duas vacas com o mesmo tórax podem pesar diferente. O mesmo trabalho concluiu que medir também o comprimento do corpo e da garupa não compensa o custo: a fita sozinha é a medida que vale a pena.
+Num estudo da Embrapa Pecuária Sul com terneiras Jersey, a média da balança foi 39,83 kg e a da fita, 40,39 kg. Média perto não quer dizer cada animal perto: o próprio trabalho pede ajuste para bezerro até três meses.
+Tabela pronta: peso da vaca pelo tórax
+Tórax (cm)Peso estimado
+165419 kg
+170426 kg
+175441 kg
+180462 kg
+185487 kg
+190516 kg
+195548 kg
+200580 kg
+205613 kg
+210644 kg
+215672 kg
+220697 kg
+Calculado pela equação da Embrapa para vacas mestiças leiteiras adultas, arredondado ao quilo.
+Abaixo de 165 cm a curva dessa equação deixa de subir com o tórax, sinal de que ela foi feita para vaca adulta. Para bezerro, novilha e boi de corte, use a escala impressa na fita própria da categoria. O guia peso do boi pela fita mostra como passar a fita sem errar a leitura.
+Como medir para o GMD sair certo
+Meça com o animal em pé, aprumado e com as quatro patas bem apoiadas.
+Passe a fita logo atrás das patas da frente, reta, encostada no pelo, sem apertar.
+Meça sempre no mesmo horário e no mesmo ponto do corpo.
+Repita a volta e anote quando duas leituras baterem.
+Compare fita com fita. Misturar fita numa pesagem e balança na outra soma o erro dos dois instrumentos no ganho.
+Intervalo curto engana. Perto de 186 cm, cada centímetro de tórax vale cerca de 5 kg na equação, então 2 cm de leitura errada mudam o peso em uns 10 kg. Em 15 dias, esses 10 kg mudam o GMD em 0,67 kg por dia; em 60 dias, em 0,17. Quanto mais dias entre as medidas, menos o erro de leitura pesa no ganho.
+E pesar pela foto?
+Pesar pela foto existe, mas é uma estimativa e costuma ser função paga. No FINAGRO, a pesagem pela câmera é uma função do plano Fazenda (R$ 69,90 por mês) ou avulsa, por R$ 14,90 por mês, em qualquer plano. Ela entrega uma faixa de peso, nunca um número de balança, e o peso estimado fica separado das pesagens de verdade no histórico do animal.
+O que é grátis para sempre no FINAGRO é a pesagem anotada: você lança o peso da balança ou da fita, e o app guarda e faz a conta do ganho. Conta nova tem 14 dias com tudo liberado, câmera inclusive, para testar antes de decidir.
+Foto e fita estimam. Balança pesa. O histórico mostra se o animal está ganhando.
+A pesagem no FINAGRO, grátis
+Ficha de cada animal com brinco, raça, sexo, nascimento, peso e foto: 50 animais com ficha no plano Grátis.
+Cada pesagem anotada entra no histórico com o ganho e o GMD desde a anterior.
+O cartão do lote mostra o último GMD do lote e há quantos dias ele foi pesado.
+Aviso dos animais sem pesagem há mais de 60 dias.
+Pesagem pela câmera no plano Fazenda ou avulsa por R$ 14,90 por mês.
+Anote o peso da fita e veja o GMD de cada animal.
+Plano Grátis para sempre, sem cartão, com 50 animais com ficha e lote sem limite.
+Começar grátis
+Perguntas sobre aplicativo para pesar gado
+Qual aplicativo pesa gado de graça?
+Nenhum celular pesa sozinho. Aplicativos grátis guardam o peso medido na balança ou na fita e calculam o ganho. A estimativa pela foto costuma ser paga; no FINAGRO ela custa R$ 14,90 por mês avulsa ou vem no plano Fazenda.
+Como calcular o peso da vaca pela fita?
+Meça o perímetro do tórax em centímetros, logo atrás das patas da frente, e aplique a equação da Embrapa para vacas mestiças leiteiras. Com 180 cm, ela dá cerca de 462 kg. A calculadora desta página faz a conta.
+A fita serve para boi de corte?
+A equação desta página foi feita com vacas mestiças leiteiras adultas. Para boi de corte, use a escala impressa na fita feita para a categoria e confira alguns animais na balança para saber quanto a sua fita erra.
+Como calcular o GMD do gado?
+Subtraia o peso anterior do peso atual e divida pelo número de dias entre as duas pesagens. Um animal que foi de 462 kg para 493 kg em 60 dias ganhou 31 kg, ou 0,52 kg por dia.
+De quanto em quanto tempo pesar o gado?
+Intervalo curto deixa o erro de leitura pesar no GMD: 10 kg de erro em 15 dias mudam o ganho diário em 0,67 kg; em 60 dias, em 0,17 kg. No FINAGRO, o app avisa quando um animal passa de 60 dias sem pesagem.
+Fontes
+Embrapa Gado de Leite, EPAMIG e UFMG (repositório Alice), estimativa do peso vivo de vacas mestiças leiteiras a partir de medidas corporais
+Embrapa Pecuária Sul, eficiência da fita de perímetro torácico em terneiras Jersey
+Veja também
+Peso do boi pela fitaCalculadora de GMDApp para controle de gadoTodos os guiasDo mesmo assunto
+Calculadora de arrobaCalculadora de gestaçãoVacinação bovinaComo emitir GTAConfinamento de gado
+Nesta página
+Peso pela fita e GMD
+Dá para pesar gado pelo celular de graça?
+A conta da fita, com a fonte e a margem
+Tabela pronta: peso da vaca pelo tórax
+Como medir para o GMD sair certo
+E pesar pela foto?
+A pesagem no FINAGRO, grátis
 Perguntas frequentes
 FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
 Grátis para sempre, sem cartão
@@ -4233,7 +4341,7 @@ Decreto nº 9.013, definição de carcaça
 Embrapa Gado de Corte, quilogramas e arrobas
 Veja também
 Calculadora de arrobaCalculadora de GMDPeso do boi pela fitaTodos os guiasDo mesmo assunto
-Taxa de lotaçãoControle de rebanhoGTACalculadora de gestaçãoVacinação bovina
+Taxa de lotaçãoControle de rebanhoGTAApp para pesar gado grátisCalculadora de gestação
 Nesta página
 Calcule o rendimento e as arrobas
 A conta do rendimento de carcaça
@@ -4325,7 +4433,7 @@ Embrapa Gado de Leite, Manejo de pastagens tropicais
 Embrapa Gado de Corte, uso de animais na avaliação de forrageiras
 Veja também
 Controle de rebanhoCalculadora de GMDCaderno de campoTodos os guiasDo mesmo assunto
-GTACalculadora de arrobaCalculadora de gestaçãoVacinação bovinaComo emitir GTA
+GTAApp para pesar gado grátisCalculadora de arrobaCalculadora de gestaçãoVacinação bovina
 Nesta página
 Calcule a taxa de lotação
 Como fazer a conta da taxa de lotação
@@ -6644,7 +6752,7 @@ Começar grátisBaixar para iPhone
 
 ---
 
-## Um alqueire tem quantos hectares? Tabela e calculadora
+## Um alqueire tem quantos hectares? Tabela até 1.000
 Endereço: https://finagro.app/alqueire-em-hectare
 
 
@@ -6652,15 +6760,16 @@ FINAGRO
 Guias
 Alqueire em hectare
 CalculadoraTerra e documentos
-Um alqueire tem quantos hectares? Converta pela região
+Um alqueire tem quantos hectares? Tabela até 1.000 e conversão de volta
 Quantos hectares dá um alqueire?
-Um alqueire paulista tem 2,42 hectares (24.200 m²); o mineiro e o goiano, 4,84 hectares; o baiano, 9,68 hectares; e o do norte, 2,7225 hectares. O tamanho muda pela região. Escolha o tipo na calculadora e informe a quantidade: ela entrega a área em hectares e metros quadrados.
-Atualizado em 02/11/2026
-Converta alqueires em hectares
-Tipo de alqueirePaulistaMineiroGoianoBaianoDo norteQuantidade de alqueires
+Um alqueire paulista tem 2,42 hectares (24.200 m²); o mineiro e o goiano, 4,84 hectares; o baiano, 9,68 hectares; e o do norte, 2,7225 hectares. O tamanho muda pela região. Escolha o tipo na calculadora e diga se a medida está em alqueires, hectares ou metros quadrados: ela converte para os outros dois.
+Atualizado em 19/12/2026
+Converta alqueire, hectare e m²
+Tipo de alqueirePaulistaMineiroGoianoBaianoDo norteA medida que você tem está emAlqueiresHectaresm²Quantidade
 2,4200hectares
+1,0000alqueires do tipo escolhido
 24.200,00metros quadrados
-O alqueire muda conforme a região. Confirme qual padrão está escrito na matrícula, no contrato ou no cadastro antes de fechar a conta.
+A conta passa tudo para metros quadrados e volta: 1 hectare tem 10.000 m², e o alqueire tem o tamanho do tipo escolhido. Confirme qual alqueire está escrito na matrícula, no contrato ou no cadastro antes de fechar negócio.
 O tamanho do alqueire muda conforme a região
 Alqueire não é uma medida única no Brasil. A Secretaria da Agricultura do Paraná registra cinco usos: paulista, do norte, mineiro e baiano; Goiás também usa o padrão goiano. Por isso, perguntar apenas “quanto mede um alqueire” deixa a conta pela metade.
 No padrão paulista, 1 alqueire tem 24.200 m², ou 2,42 ha. O mineiro e o goiano têm 48.400 m², ou 4,84 ha. O baiano tem 96.800 m², ou 9,68 ha. O do norte tem 27.225 m², ou 2,7225 ha.
@@ -6670,21 +6779,155 @@ Escolha o tipo de alqueire usado na sua região ou no documento.
 Multiplique a quantidade de alqueires pelo tamanho daquele tipo em metros quadrados.
 Divida o resultado por 10.000 para chegar aos hectares.
 Exemplo paulista: 5 alqueires × 24.200 m² = 121.000 m². Depois, 121.000 ÷ 10.000 = 12,1 hectares. Para fazer o caminho contrário, divida os hectares pelo tamanho do alqueire em hectares. Assim, 12,1 ha ÷ 2,42 = 5 alqueires paulistas.
-Tabela de 1, 2, 5, 10 e 50 alqueires
-AlqueiresPaulistaMineiro/goianoBaiano
-12,42 ha4,84 ha9,68 ha
-24,84 ha9,68 ha19,36 ha
-512,10 ha24,20 ha48,40 ha
-1024,20 ha48,40 ha96,80 ha
-50121,00 ha242,00 ha484,00 ha
-Conversões calculadas a partir dos tamanhos oficiais citados nas fontes.
-Alqueires do norteHectaresMetros quadrados
-12,7225 ha27.225 m²
-25,4450 ha54.450 m²
-513,6125 ha136.125 m²
-1027,2250 ha272.250 m²
-50136,1250 ha1.361.250 m²
-Alqueire do norte calculado com 27.225 m² por alqueire.
+Na calculadora, o caminho de volta é só trocar a unidade de entrada para hectares ou metros quadrados. Exemplo mineiro: 12 ha ÷ 4,84 = 2,48 alqueires. Exemplo baiano: 193.600 m² ÷ 96.800 = 2 alqueires.
+Tabela de alqueire em hectare de 1 a 100
+Ache a linha da sua área. O alqueire mineiro e o goiano têm o mesmo tamanho, então dividem a coluna. Para o baiano, dobre a coluna do mineiro; ele está também na tabela mais abaixo.
+AlqueiresPaulistaMineiro e goiano
+12,42 ha4,84 ha
+24,84 ha9,68 ha
+37,26 ha14,52 ha
+49,68 ha19,36 ha
+512,10 ha24,20 ha
+614,52 ha29,04 ha
+716,94 ha33,88 ha
+819,36 ha38,72 ha
+921,78 ha43,56 ha
+1024,20 ha48,40 ha
+1126,62 ha53,24 ha
+1229,04 ha58,08 ha
+1331,46 ha62,92 ha
+1433,88 ha67,76 ha
+1536,30 ha72,60 ha
+1638,72 ha77,44 ha
+1741,14 ha82,28 ha
+1843,56 ha87,12 ha
+1945,98 ha91,96 ha
+2048,40 ha96,80 ha
+2150,82 ha101,64 ha
+2253,24 ha106,48 ha
+2355,66 ha111,32 ha
+2458,08 ha116,16 ha
+2560,50 ha121,00 ha
+2662,92 ha125,84 ha
+2765,34 ha130,68 ha
+2867,76 ha135,52 ha
+2970,18 ha140,36 ha
+3072,60 ha145,20 ha
+3175,02 ha150,04 ha
+3277,44 ha154,88 ha
+3379,86 ha159,72 ha
+3482,28 ha164,56 ha
+3584,70 ha169,40 ha
+3687,12 ha174,24 ha
+3789,54 ha179,08 ha
+3891,96 ha183,92 ha
+3994,38 ha188,76 ha
+4096,80 ha193,60 ha
+4199,22 ha198,44 ha
+42101,64 ha203,28 ha
+43104,06 ha208,12 ha
+44106,48 ha212,96 ha
+45108,90 ha217,80 ha
+46111,32 ha222,64 ha
+47113,74 ha227,48 ha
+48116,16 ha232,32 ha
+49118,58 ha237,16 ha
+50121,00 ha242,00 ha
+51123,42 ha246,84 ha
+52125,84 ha251,68 ha
+53128,26 ha256,52 ha
+54130,68 ha261,36 ha
+55133,10 ha266,20 ha
+56135,52 ha271,04 ha
+57137,94 ha275,88 ha
+58140,36 ha280,72 ha
+59142,78 ha285,56 ha
+60145,20 ha290,40 ha
+61147,62 ha295,24 ha
+62150,04 ha300,08 ha
+63152,46 ha304,92 ha
+64154,88 ha309,76 ha
+65157,30 ha314,60 ha
+66159,72 ha319,44 ha
+67162,14 ha324,28 ha
+68164,56 ha329,12 ha
+69166,98 ha333,96 ha
+70169,40 ha338,80 ha
+71171,82 ha343,64 ha
+72174,24 ha348,48 ha
+73176,66 ha353,32 ha
+74179,08 ha358,16 ha
+75181,50 ha363,00 ha
+76183,92 ha367,84 ha
+77186,34 ha372,68 ha
+78188,76 ha377,52 ha
+79191,18 ha382,36 ha
+80193,60 ha387,20 ha
+81196,02 ha392,04 ha
+82198,44 ha396,88 ha
+83200,86 ha401,72 ha
+84203,28 ha406,56 ha
+85205,70 ha411,40 ha
+86208,12 ha416,24 ha
+87210,54 ha421,08 ha
+88212,96 ha425,92 ha
+89215,38 ha430,76 ha
+90217,80 ha435,60 ha
+91220,22 ha440,44 ha
+92222,64 ha445,28 ha
+93225,06 ha450,12 ha
+94227,48 ha454,96 ha
+95229,90 ha459,80 ha
+96232,32 ha464,64 ha
+97234,74 ha469,48 ha
+98237,16 ha474,32 ha
+99239,58 ha479,16 ha
+100242,00 ha484,00 ha
+Paulista com 2,42 ha e mineiro e goiano com 4,84 ha por alqueire, os tamanhos das fontes oficiais citadas.
+De 100 a 1.000 alqueires, e o baiano e o do norte
+AlqueiresPaulistaMineiro e goiano
+100242,00 ha484,00 ha
+200484,00 ha968,00 ha
+300726,00 ha1.452,00 ha
+400968,00 ha1.936,00 ha
+5001.210,00 ha2.420,00 ha
+6001.452,00 ha2.904,00 ha
+7001.694,00 ha3.388,00 ha
+8001.936,00 ha3.872,00 ha
+9002.178,00 ha4.356,00 ha
+1.0002.420,00 ha4.840,00 ha
+De 100 em 100 alqueires.
+AlqueiresBaianoDo norte
+19,68 ha2,7225 ha
+219,36 ha5,4450 ha
+548,40 ha13,6125 ha
+1096,80 ha27,2250 ha
+20193,60 ha54,4500 ha
+50484,00 ha136,1250 ha
+100968,00 ha272,2500 ha
+2001.936,00 ha544,5000 ha
+5004.840,00 ha1.361,2500 ha
+1.0009.680,00 ha2.722,5000 ha
+Baiano com 9,68 ha e do norte com 2,7225 ha por alqueire.
+Hectare em alqueire: a tabela inversa
+Quem tem a área em hectares, do CAR, do CCIR ou de uma medição por GPS, divide pelo tamanho do alqueire. 12 hectares dão 4,96 alqueires paulistas ou 2,48 mineiros. Para o baiano, divida a coluna do mineiro por 2.
+HectaresAlqueires paulistasAlqueires mineiros e goianos
+1 ha0,410,21
+2 ha0,830,41
+3 ha1,240,62
+5 ha2,071,03
+10 ha4,132,07
+12 ha4,962,48
+15 ha6,203,10
+20 ha8,264,13
+25 ha10,335,17
+30 ha12,406,20
+50 ha20,6610,33
+100 ha41,3220,66
+200 ha82,6441,32
+500 ha206,61103,31
+1.000 ha413,22206,61
+Arredondado a duas casas. Para outros valores, use a calculadora no topo.
 Qual alqueire usar na conta
 Use o nome que aparece no título, na matrícula, no contrato de arrendamento ou na conversa registrada com quem negociou a área. “Alqueire da região” não basta quando há dinheiro, divisão de herança ou limite de propriedade envolvido.
 São Paulo e Paraná costumam usar o alqueire paulista de 2,42 ha.
@@ -6720,10 +6963,12 @@ Veja também
 Metros por hectareTarefa e linha de terraApp para medir áreaTodos os guiasDo mesmo assunto
 CAF da agricultura familiarCAR: Cadastro AmbientalCCIR: como emitirContrato de arrendamentoContrato de parceria rural
 Nesta página
-Converta alqueires em hectares
+Converta alqueire, hectare e m²
 O tamanho do alqueire muda conforme a região
 Como transformar alqueire em hectare
-Tabela de 1, 2, 5, 10 e 50 alqueires
+Tabela de alqueire em hectare de 1 a 100
+De 100 a 1.000 alqueires, e o baiano e o do norte
+Hectare em alqueire: a tabela inversa
 Qual alqueire usar na conta
 A área da fazenda no FINAGRO
 Perguntas frequentes
@@ -6736,7 +6981,7 @@ Começar grátisBaixar para iPhone
 
 ---
 
-## Aplicativo para medir área rural e terreno pelo celular
+## Aplicativo GPS para medir área rural grátis: 3 áreas
 Endereço: https://finagro.app/aplicativo-para-medir-area-rural
 
 
@@ -6744,10 +6989,10 @@ FINAGRO
 Guias
 App para medir área
 GuiaTerra e documentos
-Aplicativo para medir área rural: como medir terra pelo celular
+Aplicativo GPS para medir área rural grátis: medir terra pelo celular
 Como medir terra pelo celular?
 Para medir terra pelo celular, abra Áreas e GPS no FINAGRO, permita a localização e marque os cantos no mapa ou caminhe pela borda. Feche o polígono e a área aparece em m², hectares ou km². O plano grátis guarda 3 áreas (30 no Produtor e sem limite no Fazenda) e, no Android, o GPS mede sem internet.
-Atualizado em 14/11/2026
+Atualizado em 19/12/2026
 Como o GPS do celular calcula a área
 O sistema global de navegação por satélite, conhecido pela sigla GNSS, calcula a posição do aparelho a partir de sinais de satélites. A Agência Espacial Brasileira informa que são necessários pelo menos quatro satélites visíveis para calcular os primeiros parâmetros da posição.
 O aplicativo junta os pontos de latitude e longitude em volta do pasto ou talhão, fecha um polígono e calcula a superfície dentro dele. No FINAGRO, a área aparece automaticamente em m², ha ou km², conforme o tamanho. Também dá para trocar a unidade depois.
