@@ -1196,8 +1196,8 @@ Endereço: https://finagro.app/guias
 FINAGRO
 Guias
 Guias, calculadoras e modelos para tocar a fazenda
-83 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
-83páginas
+85 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
+85páginas
 15calculadoras
 8modelos e planilhas
 Escolher um aplicativoGado de corteLeiteLavouraDinheiro e impostoTerra e documentosOutras criações
@@ -1295,7 +1295,9 @@ Aves, suínos, peixes e abelhas.
 CalculadoraConversão alimentarRação por quilo ganho e eficiência do lote.
 GuiaCriação de abelhasApicultura, abelha sem ferrão, a lei e o que anotar.
 GuiaCriação de búfalosRaças, leite e carne, brucelose, GTA e o que anotar.
+GuiaCriação de caprinosRaças de leite e de carne, CAE, Famacha, GTA e anotação.
 GuiaCriação de galinha caipiraCorte e postura, galinheiro, piquete e a conta do lucro.
+GuiaCriação de ovinosRaças, verminose pelo Famacha, GTA e o que anotar.
 GuiaCriação de porcosFases, o que anotar por baia, conversão e GTA.
 GuiaCriação de tilápiaÁgua, licença, povoamento, biometria, ração e despesca.
 O que estas páginas calculam uma vez, o FINAGRO acompanha todo dia.
@@ -8311,7 +8313,7 @@ Embrapa Meio Ambiente, manejo alimentar e da água na produção de tilápia
 Embrapa Suínos e Aves, sistemas de fornecimento de ração para suínos
 Veja também
 Calculadora de GMDÍndices zootécnicosCusto por hectareTodos os guiasDo mesmo assunto
-Criação de abelhasCriação de búfalosCriação de galinha caipiraCriação de porcosCriação de tilápia
+Criação de abelhasCriação de búfalosCriação de caprinosCriação de galinha caipiraCriação de ovinos
 Nesta página
 Calcule conversão e eficiência
 Conversão alimentar e eficiência: qual a diferença
@@ -8416,7 +8418,7 @@ Embrapa Meio-Norte, Sistema de Produção de Mel
 Embrapa, Criação de abelhas-sem-ferrão
 Veja também
 Fluxo de caixa ruralNota fiscal de produtorApp para medir áreaTodos os guiasDo mesmo assunto
-Criação de búfalosCriação de galinha caipiraCriação de porcosCriação de tilápiaConversão alimentar
+Criação de búfalosCriação de caprinosCriação de galinha caipiraCriação de ovinosCriação de porcos
 Nesta página
 Apicultura e meliponicultura: qual a diferença
 O que a lei pede para criar abelha sem ferrão
@@ -8512,7 +8514,7 @@ MAPA, Instrução Normativa nº 10, de 3 de março de 2017
 MAPA, atualização do PNIB na Câmara Setorial da Carne Bovina
 Veja também
 Vacinação bovinaControle leiteiroComo emitir GTATodos os guiasDo mesmo assunto
-Criação de galinha caipiraCriação de porcosCriação de tilápiaConversão alimentarCriação de abelhas
+Criação de caprinosCriação de galinha caipiraCriação de ovinosCriação de porcosCriação de tilápia
 Nesta página
 As raças de búfalo criadas no Brasil
 Onde o búfalo se cria e quanto rebanho existe
@@ -8521,6 +8523,103 @@ Reprodução e melhoramento genético
 Sanidade, brucelose e GTA na criação de búfalos
 O que anotar na criação de búfalos
 A criação de búfalos no FINAGRO
+Perguntas frequentes
+FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
+Grátis para sempre, sem cartão
+Lote sem limite de cabeças
+14 dias com tudo liberado
+Começar grátisBaixar para iPhone
+
+
+---
+
+## Criação de caprinos: raças, leite de cabra e sanidade
+Endereço: https://finagro.app/criacao-de-caprinos
+
+
+FINAGRO
+Guias
+Criação de caprinos
+GuiaOutras criações
+Criação de caprinos: raças, leite de cabra, doenças e o que a lei pede
+Como funciona a criação de caprinos no Brasil?
+Em 2025, segundo a Pesquisa da Pecuária Municipal do IBGE (Instituto Brasileiro de Geografia e Estatística), o Brasil tinha 13,5 milhões de caprinos, 96,6% no Nordeste. A cabra dá carne, leite e couro. No leite aparecem mestiças de Saanen; na carne, bodes Boer. Controle a verminose pelo método Famacha e tire a GTA (Guia de Trânsito Animal) para transportar.
+Atualizado em 19/12/2026
+Quantas cabras existem e onde se criam
+A Pesquisa da Pecuária Municipal do IBGE, com dados de 31 de dezembro de 2025, contou 13,5 milhões de caprinos no Brasil, recorde da série histórica. O rebanho cresceu 1,2% sobre 2024.
+A criação de caprinos é quase toda nordestina: 96,6% das cabras do país estão no Nordeste. A Bahia tem 34,7% do rebanho, Pernambuco 24,2%, o Piauí 15,5% e o Ceará 8,2%. Os municípios com mais cabras são Casa Nova, Juazeiro e Curaçá, na Bahia, e Floresta e Petrolina, em Pernambuco.
+O IBGE explica a força do Nordeste pela adaptação e pela múltipla aptidão desses rebanhos, que comem de tudo e dão carne, leite e couro.
+Como a cabra é criada no sertão
+A Embrapa descreve a caprinocultura do Território do Sisal, na Bahia, como criação sobretudo de agricultores familiares, para completar a renda, com a cabra comendo basicamente a vegetação nativa da caatinga. A criação é quase toda extensiva, muitas vezes em fundo de pasto, área de uso coletivo.
+Na seca, segundo a mesma página, cabritos recém-desmamados e matrizes prenhes vão para áreas cercadas, com resto de cultura ou forragem plantada. É nesse aperto que a anotação de quem está prenhe e de quem desmamou separa o lote certo.
+Raças de cabra para leite e para carne
+No Território do Sisal, a maior parte do rebanho é sem raça definida (SRD), com traços de Anglo-Nubiana, Mambrina e Canindé, raças típicas do Nordeste. A escolha da raça depende do que a cabra vai produzir.
+ObjetivoRaças citadas pela EmbrapaO que a Embrapa observa
+LeiteSaanen, Parda Alpina e ToggenburgMestiças nos municípios de leite de cabra
+CarneBoerReprodutores melhorando a carcaça
+Rebanho do sertãoAnglo-Nubiana, Mambrina, Canindé e SRDBase do rebanho do Território do Sisal
+Agência Embrapa de Informação Tecnológica, Território do Sisal, caprinocultura.
+A Embrapa Caprinos e Ovinos, em Sobral (CE), também trabalha com as raças Saanen, Anglo-Nubiana, Moxotó e Canindé, que a unidade já vendeu em leilão a criadores.
+CAE e linfadenite: as doenças que derrubam o leite
+A artrite encefalite caprina (CAE) é uma doença infecciosa e crônica, comum nos rebanhos do país, segundo a Embrapa Caprinos e Ovinos. Ela derruba a produção de leite, encurta a vida útil da cabra e desvaloriza o rebanho. Passa pelo colostro e pelo leite de cabra infectada, e não tem tratamento.
+Separe o cabrito da mãe positiva logo ao nascer e dê colostro e leite tratados pelo calor.
+Cubra cabra negativa só com bode também negativo.
+Faça exame de sangue de rotina no rebanho e limpe as instalações de tempos em tempos.
+A linfadenite caseosa é outra doença contagiosa crônica: forma abscessos nos gânglios, diminui a carne e o leite e desvaloriza a pele.
+Verminose, GTA e o programa de sanidade
+O controle de verme da cabra segue o dos outros pequenos ruminantes. A Embrapa alerta que o mesmo esquema de vermífugo usado por mais de cinco anos pode deixar toda a população de vermes resistente. No método Famacha, só recebe remédio o animal com anemia, vista pela cor da mucosa do olho. Isso também reduz o resíduo de remédio no leite e na carne.
+A Instrução Normativa 87/2004 do Ministério da Agricultura (MAPA) criou o regulamento do Programa Nacional de Sanidade dos Caprinos e Ovinos (PNSCO). Pela norma, caprinos e ovinos só podem transitar acompanhados da GTA (Guia de Trânsito Animal), em veículo apropriado, limpo e desinfetado. A mesma norma obriga veterinário e proprietário a avisar o serviço oficial de qualquer suspeita de doença de notificação compulsória. O passo a passo da guia está em como emitir GTA.
+As vacinas, os exames e o vermífugo da cabra são definidos pelo veterinário, conforme as doenças da sua região, e as exigências da GTA mudam de estado para estado. Este guia é informativo e não substitui o veterinário nem a defesa agropecuária do seu estado.
+O que anotar na criação de caprinos
+O que anotarQuandoPara que serve
+PariçãoNo diaMãe de cada cabrito, para a CAE
+Exame de CAEQuando o veterinário pedirSeparar mães positivas
+FamachaNa revisão do loteSaber quem recebeu vermífugo
+OrdenhaDiária ou por controleLitros por cabra e por mês
+RemédioNo dia da aplicaçãoCarência do leite e do abate
+VendaNo diaLeite, queijo ou animal, com o valor
+Cada anotação com a data e o lote. É a data que mostra quando o leite volta a ser vendido depois do remédio.
+Para medir se o leite de cabra paga a conta, o controle leiteiro mostra como anotar a ordenha por animal.
+A criação de caprinos no FINAGRO
+Cabras e bodes é uma criação própria no app, de carne ou de leite de cabra. O rebanho se conta por lote, sem limite de cabeças, e a ficha por animal é opcional, com raças como Saanen, Parda Alpina, Anglo-Nubiana, Boer, Moxotó e Canindé.
+Os lotes, chamados de piquete, já trazem as categorias da cabra: matrizes, cabras em leite, reprodutores, cabritos na cria, recria e engorda.
+Quem cria cabra de leite lança a produção de leite no app. Leite, queijo e venda de cabras entram nas receitas, cada um com a sua categoria.
+No manejo sanitário, o app sugere o vermífugo pelo Famacha, as vacinas de clostridioses e de linfadenite como recomendadas e a da raiva onde o estado exige, com a carência do leite e a do abate de cada remédio.
+Na cabra com ficha, a cobertura lançada mostra a parição prevista, contada em 150 dias (reprodução a partir do plano Produtor). O app não emite GTA: guarda as guias que você emitiu, com a validade e o PDF.
+Cabras, ordenha, vermífugo e vendas da criação no celular.
+Comece grátis: até 50 animais com ficha e lotes sem limite.
+Começar grátis
+Perguntas sobre criação de caprinos
+Quantas cabras existem no Brasil?
+Segundo a Pesquisa da Pecuária Municipal do IBGE, eram 13,5 milhões de caprinos em 2025, recorde da série. O Nordeste tem 96,6% do rebanho; Bahia, Pernambuco e Piauí são os três maiores estados criadores.
+Qual a melhor raça de cabra para leite?
+A Embrapa encontra mestiças de Saanen, Parda Alpina e Toggenburg nos municípios que produzem leite de cabra. Para carne, cita os reprodutores Boer, que vêm melhorando o rendimento de carcaça dos rebanhos.
+O que é a CAE em cabra?
+É a artrite encefalite caprina, doença infecciosa e crônica que, segundo a Embrapa, derruba o leite e a vida útil da cabra. Passa pelo colostro e pelo leite de cabra infectada e não tem tratamento; o controle é pela prevenção.
+Precisa de GTA para transportar cabra?
+Sim. Pela Instrução Normativa 87/2004 do Ministério da Agricultura (MAPA), caprinos e ovinos só podem transitar acompanhados da GTA (Guia de Trânsito Animal). As demais exigências mudam de estado para estado.
+Como vermifugar cabras sem criar resistência?
+A Embrapa recomenda o método Famacha: só recebe vermífugo o animal com anemia, vista pela cor da mucosa do olho. O resto do lote fica sem remédio, o que atrasa a resistência dos vermes e reduz o resíduo no leite.
+Fontes
+IBGE, Pesquisa da Pecuária Municipal 2025
+Agência Embrapa, caprinocultura no Território do Sisal
+Embrapa, leilão de caprinos e ovinos em Sobral (CE)
+Embrapa Caprinos e Ovinos, método Famacha
+Embrapa Caprinos e Ovinos, artrite encefalite caprina (CAE)
+Embrapa Caprinos e Ovinos, linfadenite caseosa
+MAPA, Instrução Normativa nº 87, de 10 de dezembro de 2004 (PNSCO), cópia do INDEA-MT
+IMA-MG, Programa Nacional de Sanidade dos Caprinos e Ovinos
+Veja também
+Criação de ovinosControle leiteiroComo emitir GTATodos os guiasDo mesmo assunto
+Criação de galinha caipiraCriação de porcosCriação de tilápiaConversão alimentarCriação de abelhas
+Nesta página
+Quantas cabras existem e onde se criam
+Como a cabra é criada no sertão
+Raças de cabra para leite e para carne
+CAE e linfadenite: as doenças que derrubam o leite
+Verminose, GTA e o programa de sanidade
+O que anotar na criação de caprinos
+A criação de caprinos no FINAGRO
 Perguntas frequentes
 FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
 Grátis para sempre, sem cartão
@@ -8615,7 +8714,7 @@ Embrapa Meio-Norte, Sistema Alternativo de Criação de Galinhas Caipiras (2018)
 Embrapa Meio-Norte, Galinha Caipira: instalações e fases de criação
 Veja também
 Conversão alimentarFluxo de caixa ruralPlanilha de gestão ruralTodos os guiasDo mesmo assunto
-Criação de porcosCriação de tilápiaCriação de abelhasCriação de búfalos
+Criação de ovinosCriação de porcosCriação de tilápiaCriação de abelhasCriação de búfalos
 Nesta página
 Corte ou postura: o que muda na criação
 Galinheiro e piquete: as medidas da Embrapa
@@ -8623,6 +8722,108 @@ Ração, vacina e ave que chega de fora
 O que anotar em cada lote
 Criação de galinha caipira dá lucro? Faça a conta
 O galinheiro no FINAGRO
+Perguntas frequentes
+FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
+Grátis para sempre, sem cartão
+Lote sem limite de cabeças
+14 dias com tudo liberado
+Começar grátisBaixar para iPhone
+
+
+---
+
+## Criação de ovinos: raças, manejo, vermífugo e GTA
+Endereço: https://finagro.app/criacao-de-ovinos
+
+
+FINAGRO
+Guias
+Criação de ovinos
+GuiaOutras criações
+Criação de ovinos: raças, verminose, sanidade e o que a lei pede
+Como começar uma criação de ovinos no Brasil?
+Em 2025, segundo a Pesquisa da Pecuária Municipal do IBGE (Instituto Brasileiro de Geografia e Estatística), o Brasil tinha 22,3 milhões de ovinos, 75,8% no Nordeste. Comece pela raça certa para a região, como Santa Inês, Morada Nova ou Dorper, dê vermífugo só ao animal anêmico pelo método Famacha e tire a GTA (Guia de Trânsito Animal) antes de transportar.
+Atualizado em 19/12/2026
+Quantas ovelhas existem e onde se criam
+A Pesquisa da Pecuária Municipal do IBGE, com dados de 31 de dezembro de 2025, contou 22,3 milhões de ovinos no Brasil, recorde da série histórica. O rebanho cresceu 1,6% sobre 2024, com 341,3 mil cabeças a mais.
+O Nordeste concentra 75,8% dos ovinos do país. A Bahia tem 26,8% do rebanho e Pernambuco 17,3%. O município com mais ovelhas é Casa Nova, na Bahia. O Sul guarda 15,6% do rebanho e o Rio Grande do Sul produziu 94,8% da lã do país em 2025, segundo a mesma pesquisa.
+O IBGE atribui a força do Nordeste à adaptação e à múltipla aptidão desses rebanhos, que comem de tudo e dão carne, leite e couro. No Sul, a lã ainda pesa na criação de ovinos.
+As raças de ovinos mais usadas no Brasil
+A Embrapa lembra que nenhuma raça reúne todas as qualidades que o criador quer. A escolha leva em conta a aptidão da raça, a adaptação à região e o objetivo de quem cria. Três raças aparecem em quase toda conversa sobre ovelha de corte.
+RaçaPonto fortePonto fraco
+Santa InêsDeslanada, grande porte, carne em quase todo o paísExigente na comida, poucas crias por parto
+Morada NovaMuitas crias por parto, cria o ano todo, boa mãeGanha pouco peso, carcaça fraca
+DorperRaça de corte da África do Sul, boa em cruzamentoPouco dado de produção no Brasil
+Agência Embrapa de Informação Tecnológica, árvore Ovinos de Corte.
+A Morada Nova é uma das principais raças naturalizadas de ovinos deslanados do Nordeste e se adapta bem ao semiárido. A Santa Inês, também deslanada, é a alternativa para carne em quase todas as regiões, mas pede comida melhor. A Dorper foi desenvolvida na África do Sul, nos anos 30, e a Embrapa aponta seu valor nos cruzamentos.
+Verminose: o vermífugo pelo método Famacha
+A Embrapa Caprinos e Ovinos alerta que o mesmo esquema de vermífugo usado por mais de cinco anos pode deixar toda a população de vermes resistente ao remédio.
+Para isso existe o método Famacha: pela cor da mucosa do olho, o criador vê o grau de anemia de cada animal, sem exame de laboratório. Só recebe vermífugo quem está anêmico. O resto do lote fica sem remédio, e os vermes que continuam sensíveis atrasam a resistência.
+Prenda o lote no curral, com calma.
+Olhe a cor da mucosa do olho de cada animal.
+Vermifugue só os animais com sinal de anemia.
+Anote o brinco ou a marca de quem recebeu o remédio.
+A anotação conta porque, segundo a Embrapa, o animal que precisa de vermífugo repetidas vezes deve sair do rebanho. Sem ficha, ninguém lembra quem foi tratado três vezes no ano.
+Doenças, linfadenite e GTA na criação de ovinos
+A linfadenite caseosa é uma doença contagiosa crônica que forma abscessos nos gânglios. Segundo a Embrapa, ela entra por ferida, castração, descorna e umbigo, e o controle depende de juntar vacina e medidas de higiene.
+A Instrução Normativa 87/2004 do Ministério da Agricultura (MAPA) criou o regulamento do Programa Nacional de Sanidade dos Caprinos e Ovinos (PNSCO). Pela norma, ovinos e caprinos só podem transitar acompanhados da GTA (Guia de Trânsito Animal), em veículo apropriado, limpo e desinfetado antes do embarque. O passo a passo está em como emitir GTA.
+A mesma norma obriga veterinário e proprietário a avisar o serviço oficial, na hora, de qualquer suspeita de doença de notificação compulsória. A lista dessas doenças está na Instrução Normativa 50/2013 do MAPA.
+As vacinas e o vermífugo da ovelha são definidos pelo veterinário, conforme as doenças da sua região, e as exigências da GTA mudam de estado para estado. Este guia é informativo e não substitui o veterinário nem a defesa agropecuária do seu estado.
+Reprodução: cobertura, prenhez e parição
+Quem sabe a data da cobertura sabe quando separar as ovelhas prenhes e reforçar a comida. A Embrapa explica que o ultrassom dá diagnóstico preciso já no primeiro mês de gestação, e que saber da gestação de gêmeos ajuda a ajustar a comida da ovelha ao longo da prenhez.
+Na prática, a ficha da matriz é o que mostra quem cria bem: data da cobertura, carneiro usado, data da parição, número de cordeiros e peso na desmama. A ovelha que falha duas estações seguidas aparece na hora.
+O que anotar na criação de ovinos
+O que anotarQuandoPara que serve
+FamachaNa revisão do loteSaber quem recebeu vermífugo
+CoberturaNa montaPrever a parição
+PariçãoNo diaCrias por ovelha e mãe de cada cordeiro
+PesagemNascimento, desmama e vendaGanho de peso do cordeiro
+VacinaNo dia da aplicaçãoReforço do ano seguinte
+VendaNo diaCordeiro, lã ou esterco, com o valor
+Cada anotação com a data e o lote. É a data que mostra a parição prevista e o reforço da vacina.
+Quem ainda controla no caderno pode começar pela planilha de gestão rural e passar depois para o aplicativo.
+A criação de ovinos no FINAGRO
+Ovelhas e carneiros é uma criação própria no app, de carne ou de lã. O rebanho se conta por lote, sem limite de cabeças, e a ficha por animal é opcional, com raças como Santa Inês, Morada Nova, Dorper e Texel.
+Os lotes, chamados de piquete, já trazem as categorias da ovelha: matrizes, reprodutores, cordeiros na cria, borregos e borregas, cordeiros de engorda e ovelhas de lã.
+No manejo sanitário, o app sugere o vermífugo pelo Famacha, as vacinas de clostridioses e de linfadenite como recomendadas e a da raiva onde o estado exige.
+Na ovelha com ficha, a cobertura lançada mostra a parição prevista, contada em 147 dias (reprodução a partir do plano Produtor).
+O app não emite GTA: ele guarda as guias que você emitiu, com a validade e o PDF. Venda de ovelhas, de lã e de esterco entra nas receitas.
+Ovelhas, piquetes, vermífugo e vendas da criação no celular.
+Comece grátis: até 50 animais com ficha e lotes sem limite.
+Começar grátis
+Perguntas sobre criação de ovinos
+Quantos ovinos existem no Brasil?
+Segundo a Pesquisa da Pecuária Municipal do IBGE, eram 22,3 milhões de ovinos em 2025, recorde da série. O Nordeste tem 75,8% do rebanho, e Bahia e Pernambuco são os dois maiores estados criadores.
+Qual a melhor raça de ovelha para carne?
+Não há uma só. A Embrapa diz que nenhuma raça reúne todas as qualidades: a Santa Inês serve para carne em quase todo o país, a Morada Nova dá muitas crias no semiárido e a Dorper, de corte, é boa em cruzamento.
+O que é o método Famacha?
+É o jeito, recomendado pela Embrapa Caprinos e Ovinos, de vermifugar só o animal anêmico. Olha-se a cor da mucosa do olho; quem não mostra anemia fica sem remédio, o que atrasa a resistência dos vermes.
+Precisa de GTA para transportar ovelha?
+Sim. Pela Instrução Normativa 87/2004 do Ministério da Agricultura (MAPA), ovinos e caprinos só podem transitar acompanhados da GTA (Guia de Trânsito Animal). As demais exigências mudam de estado para estado.
+O que é a linfadenite caseosa?
+É uma doença contagiosa crônica que forma abscessos nos gânglios. Segundo a Embrapa, ela entra por ferida, castração, descorna e umbigo, e o controle junta vacina e higiene no manejo.
+Fontes
+IBGE, Pesquisa da Pecuária Municipal 2025
+Agência Embrapa, raça Morada Nova
+Agência Embrapa, raça Santa Inês
+Agência Embrapa, raça Dorper
+Agência Embrapa, origem e situação dos ovinos no Brasil
+Embrapa Caprinos e Ovinos, método Famacha
+Embrapa Caprinos e Ovinos, linfadenite caseosa
+Agência Embrapa, diagnóstico de prenhez em ovinos
+MAPA, Instrução Normativa nº 87, de 10 de dezembro de 2004 (PNSCO), cópia do INDEA-MT
+IMA-MG, Programa Nacional de Sanidade dos Caprinos e Ovinos
+Veja também
+Criação de caprinosComo emitir GTAPlanilha de gestão ruralTodos os guiasDo mesmo assunto
+Criação de porcosCriação de tilápiaConversão alimentarCriação de abelhasCriação de búfalos
+Nesta página
+Quantas ovelhas existem e onde se criam
+As raças de ovinos mais usadas no Brasil
+Verminose: o vermífugo pelo método Famacha
+Doenças, linfadenite e GTA na criação de ovinos
+Reprodução: cobertura, prenhez e parição
+O que anotar na criação de ovinos
+A criação de ovinos no FINAGRO
 Perguntas frequentes
 FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
 Grátis para sempre, sem cartão
@@ -8714,7 +8915,7 @@ Adepará, Programa de Sanidade Suídea
 IMA (Minas Gerais), Programa Nacional de Sanidade Suídea
 Veja também
 Como emitir GTAConversão alimentarPlanilha de gestão ruralTodos os guiasDo mesmo assunto
-Criação de tilápiaCriação de abelhasCriação de búfalosCriação de galinha caipira
+Criação de tilápiaCriação de abelhasCriação de búfalosCriação de caprinosCriação de galinha caipira
 Nesta página
 As fases da criação de porcos
 Criação em família e em pequenas propriedades
@@ -8814,7 +9015,7 @@ Embrapa Meio Ambiente, manejo alimentar e da qualidade da água na produção de
 Lei nº 9.433, de 1997, Política Nacional de Recursos Hídricos
 Veja também
 Conversão alimentarCusto por hectareCAR: Cadastro AmbientalTodos os guiasDo mesmo assunto
-Criação de abelhasCriação de búfalosCriação de galinha caipiraCriação de porcos
+Criação de abelhasCriação de búfalosCriação de caprinosCriação de galinha caipiraCriação de ovinos
 Nesta página
 Antes de escavar: água, licença e outorga
 Tanque escavado ou tanque-rede: o sistema de criação
