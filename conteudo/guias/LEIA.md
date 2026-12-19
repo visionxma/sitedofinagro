@@ -121,7 +121,8 @@ tipo: 'diagnostico',
 diag: {
   titulo: 'Faça o diagnóstico', aviso: 'instrução curta acima das perguntas',
   perfil: {   // fora da nota; as duas são opcionais
-    produz: { pergunta: 'O que a fazenda produz?', opcoes: [['corte', 'Gado de corte'], ['leite', 'Gado de leite'], ['lavoura', 'Lavoura'], ['outra', 'Outra criação']] },  // caixas de marcar
+    produz: { pergunta: 'O que a fazenda produz?', opcoes: [['corte', 'Gado de corte'], ['leite', 'Gado de leite'], ['lavoura', 'Lavoura'], ['outra', 'Outra criação']],  // caixas de marcar
+      minimo: { lavoura: 'essencial' }, motivo: { lavoura: 'Com lavoura, o plano começa no Produtor: …' } },  // produção que só existe a partir de um plano (id lido de PLANOS, nunca digitado) e a frase do porquê
     porte: { pergunta: 'Quantos animais?', opcoes: [['campo', 'Até 50'], ['essencial', '51 a 300'], ['profissional', '301 a 1.500'], ['avancado', 'Acima de 1.500']] },  // o valor é o id do plano em PLANOS
   },
   perguntas: [
@@ -131,11 +132,13 @@ diag: {
       custo: 'o que custa não ter', passo: 'o passo de hoje', finagro: 'como o app resolve (só o que está no ar)' },
   ],
   niveis: [ [0, 'Controle no começo', '…'], [3, '…', '…'], [6, '…', '…'], [8.5, 'Fazenda bem controlada', '…'] ],  // [nota a partir de, nome, texto]; o MESMO nome da tabela de níveis do texto
-  planos: [ { id: 'campo', nome, lugar: 'resultado-plano-gratis', preco, anual, texto, botao } ],  // preço importado de conteudo/site.mjs, nunca digitado; `lugar` distinto por plano (rastreio)
+  planos: [ { id: 'campo', nome, lugar: 'resultado-plano-gratis', ano, mes, preco, anual, texto, botao } ],  // preço importado de conteudo/site.mjs, nunca digitado; o ano lidera ('R$ 299 no ano', selo ao lado, '(ou R$ 29,90 por mês)'); `lugar` distinto por plano (rastreio)
+  teste: 'Toda conta nova ganha 14 dias com tudo liberado, sem cartão.',  // junto do botão do plano, à vista com qualquer porte (TESTE_DIAS de site.mjs)
+  indicar: (v) => ({ id, motivo }),  // PURA: v = { produz, porte, ordem, minimo }; plano do porte, subido pelo `minimo` da produção
   semScript: '…',     // conta à mão que aparece em <noscript>
   calcular: (v) => ({ nota, nivel, prioridades, valem }),
   nota: 'o que a nota mede e o que não mede',
-  exemplos: [ { entrada: { pontos: [3, 0, null, …] }, saida: { nota: 7.5, nivel: 2, prioridades: [5, 2, 4] } } ],
+  exemplos: [ { pontos: [3, 0, null, …], nota: 7.5, nivel: 2, prioridades: [5, 2, 4] } ],  // pelo menos 4, conferidos à mão; o portão roda calcular({ pontos, maximos }) e compara nota, nivel e prioridades
 }
 ```
 
