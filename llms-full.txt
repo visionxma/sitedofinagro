@@ -1196,8 +1196,8 @@ Endereço: https://finagro.app/guias
 FINAGRO
 Guias
 Guias, calculadoras e modelos para tocar a fazenda
-85 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
-85páginas
+87 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
+87páginas
 15calculadoras
 8modelos e planilhas
 Escolher um aplicativoGado de corteLeiteLavouraDinheiro e impostoTerra e documentosOutras criações
@@ -1253,6 +1253,7 @@ GuiaCaderno de campoO que anotar em cada talhão e para que serve.
 CalculadoraCusto por hectareCusto por hectare, por saca e ponto de equilíbrio.
 GuiaPluviômetroComo instalar, ler e anotar a chuva da fazenda.
 CalculadoraSacas por hectarePasse a colheita em kg para sacas por hectare.
+GuiaRastreabilidade vegetalO que anotar, o lote na caixa e 18 meses de guarda.
 Dinheiro e imposto
 Caixa, crédito rural, nota e o que a Receita pede.
 GuiaFluxo de caixa ruralComo montar o caixa da fazenda mês a mês.
@@ -1296,6 +1297,7 @@ CalculadoraConversão alimentarRação por quilo ganho e eficiência do lote.
 GuiaCriação de abelhasApicultura, abelha sem ferrão, a lei e o que anotar.
 GuiaCriação de búfalosRaças, leite e carne, brucelose, GTA e o que anotar.
 GuiaCriação de caprinosRaças, leite de cabra, doenças, verme e o que anotar.
+GuiaCriação de cavalosRebanho, exame de anemia, mormo, GTA e a ficha.
 GuiaCriação de galinha caipiraCorte e postura, galinheiro, piquete e a conta do lucro.
 GuiaCriação de ovinosRaças, verminose, guia de trânsito e o que anotar.
 GuiaCriação de porcosFases, o que anotar por baia, conversão e GTA.
@@ -4833,7 +4835,7 @@ Fontes
 Conab, Norma 30.302: Metodologia do Custo de Produção
 Veja também
 Sacas por hectareCaderno de campoFluxo de caixa ruralTodos os guiasDo mesmo assunto
-Pluviômetro
+PluviômetroRastreabilidade vegetal
 Nesta página
 Calcule o custo da lavoura
 A conta do custo por hectare e por saca
@@ -4942,7 +4944,7 @@ ANA, cartilha do observador: pluviometria
 Cemaden Educação, confecção e instalação do pluviômetro de garrafa PET
 Veja também
 Caderno de campoTaxa de lotaçãoSacas por hectareTodos os guiasDo mesmo assunto
-Custo por hectare
+Rastreabilidade vegetalCusto por hectare
 Nesta página
 Converta milímetros em litros
 1 mm de chuva equivale a quantos litros
@@ -4951,6 +4953,95 @@ Pluviômetro caseiro de garrafa PET
 Como ler e quando ler
 Para que serve o histórico de chuva
 A chuva da fazenda no FINAGRO
+Perguntas frequentes
+FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
+Grátis para sempre, sem cartão
+Lote sem limite de cabeças
+14 dias com tudo liberado
+Começar grátisBaixar para iPhone
+
+
+---
+
+## Rastreabilidade de frutas e hortaliças: o que a lei exige
+Endereço: https://finagro.app/rastreabilidade-de-frutas-e-hortalicas
+
+
+FINAGRO
+Guias
+Rastreabilidade vegetal
+GuiaLavoura
+Rastreabilidade de frutas e hortaliças: o que anotar e quanto tempo guardar
+O que a rastreabilidade exige de quem produz fruta e hortaliça?
+Pela Instrução Normativa Conjunta 2/2018, da Anvisa (Agência Nacional de Vigilância Sanitária) e do Ministério da Agricultura, quem produz e vende fruta, hortaliça, raiz, bulbo ou tubérculo fresco tem de anotar os insumos usados em cada lote, com data e receituário, e guardar os registros por 18 meses depois da validade ou da expedição.
+Atualizado em 19/12/2026
+O que é e quem é obrigado
+A rastreabilidade de frutas e hortaliças está na Instrução Normativa Conjunta (INC) 2/2018, assinada pela Anvisa (Agência Nacional de Vigilância Sanitária) e pela Secretaria de Defesa Agropecuária do Ministério da Agricultura, Pecuária e Abastecimento (MAPA), e alterada pela INC 1/2019. O objetivo escrito na norma é monitorar e controlar resíduos de agrotóxicos nos produtos vegetais frescos vendidos para consumo.
+Produto vegetal fresco, para a norma, é fruta, hortaliça, raiz, bulbo e tubérculo, embalado ou não. Produtor primário é a pessoa física ou jurídica que produz e vende esses produtos. Cada elo da cadeia (produtor, embalador, transportador, atacadista e varejo) responde pela rastreabilidade da etapa que é dele.
+A fiscalização é feita pela Vigilância Sanitária e pelo MAPA.
+O que o produtor tem de anotar
+O artigo 8 é o que pesa na roça. O produtor tem de guardar o registro de cada insumo usado na produção e no tratamento fitossanitário (controle de praga e doença), com:
+O produto usado, seja adubo, defensivo ou outro insumo.
+A data em que foi aplicado.
+A recomendação técnica ou o receituário agronômico, emitido por profissional habilitado.
+A identificação do lote que recebeu a aplicação.
+Além disso, cada elo guarda a nota fiscal ou documento equivalente e os dados de quem vendeu para ele e de quem comprou dele. Os registros podem ser impressos ou eletrônicos: caderno de papel, planilha ou aplicativo valem, desde que tenham as informações obrigatórias. A anotação do dia a dia da roça, com praga, doença e chuva, é o caderno de campo.
+Campo do registro de vendaExemplo
+Nome do produtoTomate
+Variedade ou cultivarItaliano
+Quantidade expedida120 caixas
+Identificação do loteTOM-T2-1912
+Data de expedição19/12/2026
+CompradorNome, CPF, inscrição estadual ou CNPJ e endereço
+Anexo II da INC 2/2018: informações de quem comprou. O Anexo I pede os mesmos campos de quem vendeu para você, com a data de recebimento. Na roça, o endereço pode ser a coordenada geográfica ou o CCIR (Certificado de Cadastro de Imóvel Rural). Valores de exemplo.
+O lote e a identificação na caixa
+Lote, pela norma, é o produto da mesma espécie e variedade, do mesmo produtor, colhido num mesmo período e em condições parecidas. Tomate italiano de um talhão colhido na mesma semana pode ser um lote.
+A caixa, a sacaria ou o próprio produto tem de levar uma identificação que leve a fiscalização até os registros daquele lote. A norma aceita etiqueta com letras e números, código de barras, QR Code (o código quadrado que o celular lê) ou outro sistema que identifique o produto de forma única. Produto vendido a granel no varejo tem de mostrar o nome do produtor ou da unidade de consolidação e o país de origem.
+O código do lote é o elo entre a caixa e o caderno: se a etiqueta diz TOM-T2-1912, o registro de aplicações daquele lote tem de dizer o mesmo.
+Por quanto tempo guardar e o que acontece se faltar
+Os registros ficam à disposição da fiscalização por 18 meses depois da validade ou da expedição do produto. A caixa de alface que saiu em dezembro de 2026 tem de ter o registro guardado até meados de 2028.
+Quem descumpre a norma responde pelas penalidades da Lei 6.437/1977, das infrações sanitárias, e da Lei 9.972/2000, da classificação de produtos vegetais, além de outras infrações administrativas, civis e penais.
+Desde quando vale para cada produto
+A INC 1/2019 escalonou a entrada em vigor por grupo de produto. Todos os prazos já passaram: hoje a norma vale inteira para todos os grupos da tabela.
+GrupoExemplosVigência plena
+1Citros, maçã, uva, batata, alface, repolho, tomate, pepino1º/8/2019
+2Melão, morango, coco, goiaba, caqui, mamão, banana, manga, cenoura, batata-doce, beterraba, cebola, alho, couve, agrião, almeirão, brócolis, chicória, couve-flor, pimentão, abóbora, abobrinha1º/8/2020
+3Abacate, abacaxi, maracujá, melancia, açaí, acerola, caju, mandioca, inhame, cará, espinafre, rúcula, cebolinha, coentro, salsa, berinjela, chuchu, jiló, maxixe, pimenta, quiabo1º/8/2021
+Anexo III da INC 2/2018, na redação da INC 1/2019. Em cada grupo, o registro de insumos do artigo 8 entrou na data da vigência plena; o resto da rastreabilidade começou antes (no grupo 1, já na publicação da norma; nos grupos 2 e 3, um ano antes da vigência plena).
+Para conferir se o seu produto está na lista, abra o Anexo III no texto consolidado do MAPA, nas fontes abaixo.
+O caderno de campo no FINAGRO
+O caderno de campo do app é grátis: você escolhe o tipo (ocorrência, praga, doença, planta daninha, observação ou chuva), escreve o que viu e o app grava a data do registro sozinho.
+Cada anotação leva fotos da câmera ou da galeria e, se você quiser, o ponto do GPS (Sistema de Posicionamento Global) de onde você está.
+Sem sinal na roça, a anotação fica guardada no celular e sobe quando a internet volta.
+Quem usa a Lavoura (plano Produtor ou adicional de R$ 9,90 por mês) liga a anotação ao talhão. Safras, talhões, aplicações e colheita ficam na Lavoura.
+O app não emite etiqueta, código de rastreio nem QR Code para a caixa: o caderno guarda o que você viu na roça, com data, foto e local, e o registro de lote da norma continua com você.
+Anote praga, doença e chuva na hora, com foto e local.
+Comece grátis: o caderno de campo é livre e não pede cartão.
+Começar grátis
+Perguntas sobre rastreabilidade de frutas e hortaliças
+Quem é obrigado a fazer a rastreabilidade de frutas e hortaliças?
+Pela Instrução Normativa Conjunta 2/2018, da Anvisa (Agência Nacional de Vigilância Sanitária) e do Ministério da Agricultura, todo elo da cadeia de fruta, hortaliça, raiz, bulbo e tubérculo fresco vendido para consumo, do produtor ao varejo, cada um na etapa que é dele.
+Por quanto tempo tenho de guardar os registros?
+Por 18 meses depois da validade ou da expedição do produto, à disposição da Vigilância Sanitária e do Ministério da Agricultura, pela Instrução Normativa Conjunta 2/2018.
+O que o produtor rural tem de anotar?
+Cada insumo usado na produção e no controle de praga e doença, a data da aplicação, a recomendação técnica ou o receituário agronômico e o lote que recebeu o produto. Além disso, a nota fiscal e os dados de quem comprou.
+Preciso de etiqueta com QR Code na caixa?
+Não necessariamente. A Instrução Normativa Conjunta 2/2018 aceita etiqueta com letras e números, código de barras, QR Code (o código quadrado que o celular lê) ou outro sistema que identifique o lote de forma única.
+Caderno de papel vale para a rastreabilidade?
+Vale. A Instrução Normativa Conjunta 2/2018 aceita registros impressos ou eletrônicos, desde que tragam as informações obrigatórias e fiquem guardados por 18 meses.
+Fontes
+MAPA (Ministério da Agricultura, Pecuária e Abastecimento), SISLEGIS: Instrução Normativa Conjunta Anvisa/SDA nº 2, de 7 de fevereiro de 2018, texto consolidado com a INC nº 1, de 15 de abril de 2019
+MAPA, Instrução Normativa Conjunta nº 2/2018, publicação original (Diário Oficial da União de 8/2/2018)
+Veja também
+Caderno de campoCusto por hectareRastreabilidade bovinaTodos os guiasDo mesmo assunto
+PluviômetroSacas por hectare
+Nesta página
+O que é e quem é obrigado
+O que o produtor tem de anotar
+O lote e a identificação na caixa
+Por quanto tempo guardar e o que acontece se faltar
+Desde quando vale para cada produto
+O caderno de campo no FINAGRO
 Perguntas frequentes
 FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
 Grátis para sempre, sem cartão
@@ -5032,7 +5123,7 @@ Conab, Portaria nº 190 de 10 de junho de 2020, unidades de soja, milho e arroz
 Governo Federal e Conab, serviço Descontos de Armazenagem
 Veja também
 Custo por hectareCaderno de campoFluxo de caixa ruralTodos os guiasDo mesmo assunto
-Pluviômetro
+Rastreabilidade vegetalPluviômetro
 Nesta página
 Calcule a produtividade por hectare
 A conta de sacas por hectare
@@ -8313,7 +8404,7 @@ Embrapa Meio Ambiente, manejo alimentar e da água na produção de tilápia
 Embrapa Suínos e Aves, sistemas de fornecimento de ração para suínos
 Veja também
 Calculadora de GMDÍndices zootécnicosCusto por hectareTodos os guiasDo mesmo assunto
-Criação de abelhasCriação de búfalosCriação de caprinosCriação de galinha caipiraCriação de ovinos
+Criação de abelhasCriação de búfalosCriação de caprinosCriação de cavalosCriação de galinha caipira
 Nesta página
 Calcule conversão e eficiência
 Conversão alimentar e eficiência: qual a diferença
@@ -8418,7 +8509,7 @@ Embrapa Meio-Norte, Sistema de Produção de Mel
 Embrapa, Criação de abelhas-sem-ferrão
 Veja também
 Fluxo de caixa ruralNota fiscal de produtorApp para medir áreaTodos os guiasDo mesmo assunto
-Criação de búfalosCriação de caprinosCriação de galinha caipiraCriação de ovinosCriação de porcos
+Criação de búfalosCriação de caprinosCriação de cavalosCriação de galinha caipiraCriação de ovinos
 Nesta página
 Apicultura e meliponicultura: qual a diferença
 O que a lei pede para criar abelha sem ferrão
@@ -8514,7 +8605,7 @@ MAPA, Instrução Normativa nº 10, de 3 de março de 2017
 MAPA, atualização do PNIB na Câmara Setorial da Carne Bovina
 Veja também
 Vacinação bovinaControle leiteiroComo emitir GTATodos os guiasDo mesmo assunto
-Criação de caprinosCriação de galinha caipiraCriação de ovinosCriação de porcosCriação de tilápia
+Criação de caprinosCriação de cavalosCriação de galinha caipiraCriação de ovinosCriação de porcos
 Nesta página
 As raças de búfalo criadas no Brasil
 Onde o búfalo se cria e quanto rebanho existe
@@ -8612,7 +8703,7 @@ Instrução Normativa nº 87/2004 do MAPA (Ministério da Agricultura, Pecuária
 IMA-MG (Instituto Mineiro de Agropecuária), PNSCO em Minas Gerais
 Veja também
 Criação de ovinosControle leiteiroComo emitir GTATodos os guiasDo mesmo assunto
-Criação de galinha caipiraCriação de porcosCriação de tilápiaConversão alimentarCriação de abelhas
+Criação de cavalosCriação de galinha caipiraCriação de porcosCriação de tilápiaConversão alimentar
 Nesta página
 Quantas cabras existem e onde se criam
 Como a cabra é criada na caatinga
@@ -8621,6 +8712,100 @@ CAE e linfadenite: as doenças que derrubam o leite
 Verminose, GTA e o programa de sanidade
 O que anotar na criação de caprinos
 A criação de caprinos no FINAGRO
+Perguntas frequentes
+FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
+Grátis para sempre, sem cartão
+Lote sem limite de cabeças
+14 dias com tudo liberado
+Começar grátisBaixar para iPhone
+
+
+---
+
+## Criação de cavalos: exame de anemia, mormo e GTA
+Endereço: https://finagro.app/criacao-de-cavalos
+
+
+FINAGRO
+Guias
+Criação de cavalos
+GuiaOutras criações
+Criação de cavalos: rebanho, exames, GTA e a ficha de cada animal
+O que a lei pede de quem cria cavalo no Brasil?
+Para viajar de um estado a outro, cavalo, burro e mula precisam da GTA (Guia de Trânsito Animal) e do exame negativo de anemia infecciosa equina, que vale 60 dias na maioria dos casos. Desde 2023, o mormo saiu da lista federal do trânsito. Eram 5.563.326 equinos em 2025, pela Pesquisa da Pecuária Municipal.
+Atualizado em 19/12/2026
+Quantos cavalos existem no Brasil
+A Pesquisa da Pecuária Municipal do IBGE (Instituto Brasileiro de Geografia e Estatística) contou 5.563.326 equinos no Brasil em 2025, na tabela de efetivo dos rebanhos do SIDRA (Sistema IBGE de Recuperação Automática). Em 2024 eram 5.704.151, pela mesma pesquisa.
+A defesa agropecuária usa outra palavra, mais larga: equídeo. Na Instrução Normativa 45/2004, equídeo é qualquer animal da família dos cavalos, com equinos, asininos e muares. Ou seja, a regra de trânsito vale igual para o cavalo, o jumento, o burro e a mula.
+Anemia infecciosa equina: o exame que a GTA pede
+A anemia infecciosa equina segue a Instrução Normativa 45/2004, da Secretaria de Defesa Agropecuária do Ministério da Agricultura, Pecuária e Abastecimento (MAPA). O MAPA ainda lista essa norma como a da doença no Programa Nacional de Sanidade dos Equídeos (PNSE). Pelo artigo 32, o equídeo só viaja de um estado a outro com documento oficial de trânsito e com resultado negativo no exame de laboratório.
+SituaçãoQuanto vale o exame negativo
+Animal de propriedade controlada180 dias da coleta
+Demais casos60 dias da coleta
+Evento agropecuárioTem de cobrir todo o evento
+Potro com menos de 6 meses, junto da mãe negativaDispensado do exame
+Instrução Normativa 45/2004 do MAPA, artigos 12, 33 e 35. Propriedade controlada é a que cumpre as condições do capítulo VII da norma.
+A conta começa no dia da coleta do sangue, não no dia em que o resultado chega. Quem vai a uma prova de três dias com exame que vence no segundo dia fica de fora, porque a validade tem de cobrir o evento inteiro.
+Mormo: o que mudou em 2023
+O mormo é uma doença infecciosa causada pela bactéria Burkholderia mallei, que afeta principalmente equídeos, segundo o MAPA. As regras estão na Instrução Normativa 6/2018, que na versão original exigia resultado negativo para mormo no trânsito interestadual.
+A Portaria 593/2023 do MAPA reescreveu esse artigo. Desde então, a regra federal para o trânsito interestadual pede o documento oficial de trânsito e as demais exigências sanitárias da legislação específica. O exame de mormo saiu dessa lista. O estado pode ter exigência própria: confira com a defesa agropecuária antes de embarcar.
+O que não mudou: qualquer suspeita de mormo tem de ser avisada ao serviço veterinário oficial do estado em até 24 horas.
+GTA de cavalo, burro e mula
+A GTA é o documento oficial de trânsito animal, emitido pela defesa agropecuária do estado ou por veterinário habilitado por ela. Para cavalo, burro e mula, junte antes do pedido:
+O resultado negativo do exame de anemia infecciosa equina, dentro da validade e cobrindo a viagem.
+A identificação do animal como aparece no exame: nome, marca ou resenha.
+A finalidade da viagem: prova, exposição, leilão, venda, reprodução ou trabalho.
+O que o estado de origem e o de destino pedirem a mais, como vacina ou o exame de mormo.
+O passo a passo da emissão está em como emitir GTA, e o que trava a guia está em GTA.
+As exigências de trânsito de equídeos mudam de estado para estado, e as vacinas do plantel são definidas pelo veterinário. Este guia é informativo e não substitui o veterinário nem a defesa agropecuária do seu estado.
+A ficha individual do cavalo: o que anotar
+Cavalo se controla um por um. Cada animal tem nome, marca, exame com data e vacina com reforço, e é a ficha que junta tudo no dia da viagem ou da venda.
+O que anotarQuandoPara que serve
+Nome, marca e raçaNa chegada do animalBater com o exame e a GTA
+Coleta da anemiaNo dia da coletaSaber até quando o exame vale
+VacinaNo dia da aplicaçãoReforço do ano seguinte
+VermífugoNo diaQuem recebeu e qual produto
+Cobertura e partoNa monta e no diaPrever o potro e ver a égua que falhou
+GTANa emissãoValidade e destino de cada viagem
+Cada anotação com a data. É a data da coleta que mostra se o exame ainda serve para a próxima viagem.
+Quem ainda usa caderno pode começar pela planilha de gestão rural e passar depois para o aplicativo.
+A criação de cavalos no FINAGRO
+No app, "Cavalos, burros e mulas" é uma criação própria, para lida e trabalho ou para criação e venda. Cada animal tem ficha individual, com nome ou marca, sexo e raça, como Mangalarga Marchador, Quarto de Milha, Crioulo, Campolina, jumento, burro ou mula.
+Os lotes, chamados de piquete, já trazem as categorias da tropa: éguas de cria, garanhões, potros e potras, cavalos de lida, burros e mulas e cavalos de esporte.
+O app não emite a GTA (Guia de Trânsito Animal): ele guarda as guias que você emitiu, com a validade e o PDF. Na guia de cavalo, burro e mula, o formulário tem a data da coleta dos exames de anemia infecciosa equina e de mormo e mostra até quando cada resultado vale.
+No manejo sanitário, o app lista o exame de anemia infecciosa equina, as vacinas de raiva, tétano, influenza e encefalomielite e o vermífugo pelo exame de fezes. O aviso de vacina vale para o animal com ficha.
+Na égua com ficha, a cobertura lançada mostra o parto previsto pelo prazo de gestação da espécie (reprodução a partir do plano Produtor). No dinheiro, a venda de cavalos, burros e mulas e o gasto com casco e selaria têm categoria própria.
+Ficha de cada cavalo, exames, GTA e vendas da tropa no celular.
+Comece grátis: até 50 animais com ficha e lotes sem limite.
+Começar grátis
+Perguntas sobre criação de cavalos
+Quantos cavalos existem no Brasil?
+A Pesquisa da Pecuária Municipal do IBGE (Instituto Brasileiro de Geografia e Estatística) contou 5.563.326 equinos em 2025. Em 2024 eram 5.704.151, pela mesma pesquisa.
+Quanto tempo vale o exame de anemia infecciosa equina?
+Pela Instrução Normativa 45/2004 do Ministério da Agricultura, Pecuária e Abastecimento (MAPA), o resultado negativo vale 60 dias da coleta na maioria dos casos e 180 dias para animal de propriedade controlada. Em evento, a validade tem de cobrir todo o evento.
+Precisa de exame de mormo para tirar a GTA?
+Na regra federal, não desde a Portaria 593/2023 do MAPA (Ministério da Agricultura, Pecuária e Abastecimento), que tirou o exame de mormo da lista do trânsito interestadual. O estado pode pedir o exame por conta própria: confira com a defesa agropecuária antes de viajar.
+Potro precisa de exame para viajar?
+O potro com menos de 6 meses fica dispensado do exame de anemia infecciosa equina se viajar junto da mãe e ela tiver resultado negativo, pela Instrução Normativa 45/2004 do MAPA (Ministério da Agricultura, Pecuária e Abastecimento).
+Burro e mula também precisam de GTA e exame?
+Sim. Para a Instrução Normativa 45/2004, equídeo é qualquer animal da família dos cavalos, com equinos, asininos e muares. Burro, mula e jumento seguem a mesma regra do cavalo no trânsito entre estados, com GTA (Guia de Trânsito Animal) e exame negativo de anemia infecciosa equina.
+Fontes
+IBGE (Instituto Brasileiro de Geografia e Estatística), Pesquisa da Pecuária Municipal, tabela 3939 do SIDRA, equinos em 2024 e 2025
+MAPA (Ministério da Agricultura, Pecuária e Abastecimento), Instrução Normativa nº 45, de 15 de junho de 2004, anemia infecciosa equina, cópia do Diário Oficial publicada pela Secretaria da Agricultura do Rio Grande do Sul
+MAPA, Instrução Normativa nº 6, de 16 de janeiro de 2018, diretrizes do mormo (versão original)
+MAPA, Portaria nº 593, de 30 de junho de 2023, que altera a IN 6/2018, cópia do Diário Oficial publicada pela IAGRO-MS (Agência Estadual de Defesa Sanitária Animal e Vegetal de Mato Grosso do Sul)
+MAPA, Sanidade de Equídeos e principais atos normativos do PNSE
+MAPA, notícia sobre a nova legislação do mormo (2023)
+Veja também
+Como emitir GTACriação de búfalosPlanilha de gestão ruralTodos os guiasDo mesmo assunto
+Criação de galinha caipiraCriação de ovinosCriação de porcosCriação de tilápiaConversão alimentar
+Nesta página
+Quantos cavalos existem no Brasil
+Anemia infecciosa equina: o exame que a GTA pede
+Mormo: o que mudou em 2023
+GTA de cavalo, burro e mula
+A ficha individual do cavalo: o que anotar
+A criação de cavalos no FINAGRO
 Perguntas frequentes
 FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
 Grátis para sempre, sem cartão
@@ -8917,7 +9102,7 @@ Adepará, Programa de Sanidade Suídea
 IMA (Minas Gerais), Programa Nacional de Sanidade Suídea
 Veja também
 Como emitir GTAConversão alimentarPlanilha de gestão ruralTodos os guiasDo mesmo assunto
-Criação de tilápiaCriação de abelhasCriação de búfalosCriação de caprinosCriação de galinha caipira
+Criação de tilápiaCriação de abelhasCriação de búfalosCriação de caprinosCriação de cavalos
 Nesta página
 As fases da criação de porcos
 Criação em família e em pequenas propriedades
@@ -9017,7 +9202,7 @@ Embrapa Meio Ambiente, manejo alimentar e da qualidade da água na produção de
 Lei nº 9.433, de 1997, Política Nacional de Recursos Hídricos
 Veja também
 Conversão alimentarCusto por hectareCAR: Cadastro AmbientalTodos os guiasDo mesmo assunto
-Criação de abelhasCriação de búfalosCriação de caprinosCriação de galinha caipiraCriação de ovinos
+Criação de abelhasCriação de búfalosCriação de caprinosCriação de cavalosCriação de galinha caipira
 Nesta página
 Antes de escavar: água, licença e outorga
 Tanque escavado ou tanque-rede: o sistema de criação
