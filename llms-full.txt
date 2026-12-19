@@ -1291,7 +1291,7 @@ CalculadoraMetros por hectareComprimento e largura viram m² e hectares.
 GuiaReserva legalPorcentagem por região, diferença para APP e registro no CAR.
 GuiaTarefa e linha de terraComo cubar e converter medidas que mudam por região.
 Outras criações
-Aves, suínos, peixes e abelhas.
+Búfalos, ovelhas, cabras, aves, suínos, peixes e abelhas.
 CalculadoraConversão alimentarRação por quilo ganho e eficiência do lote.
 GuiaCriação de abelhasApicultura, abelha sem ferrão, a lei e o que anotar.
 GuiaCriação de búfalosRaças, leite e carne, brucelose, GTA e o que anotar.
