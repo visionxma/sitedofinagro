@@ -1196,8 +1196,8 @@ Endereço: https://finagro.app/guias
 FINAGRO
 Guias
 Guias, calculadoras e modelos para tocar a fazenda
-82 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
-82páginas
+83 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
+83páginas
 15calculadoras
 8modelos e planilhas
 Escolher um aplicativoGado de corteLeiteLavouraDinheiro e impostoTerra e documentosOutras criações
@@ -1294,6 +1294,7 @@ Outras criações
 Aves, suínos, peixes e abelhas.
 CalculadoraConversão alimentarRação por quilo ganho e eficiência do lote.
 GuiaCriação de abelhasApicultura, abelha sem ferrão, a lei e o que anotar.
+GuiaCriação de búfalosRaças, leite e carne, brucelose, GTA e o que anotar.
 GuiaCriação de galinha caipiraCorte e postura, galinheiro, piquete e a conta do lucro.
 GuiaCriação de porcosFases, o que anotar por baia, conversão e GTA.
 GuiaCriação de tilápiaÁgua, licença, povoamento, biometria, ração e despesca.
@@ -8310,7 +8311,7 @@ Embrapa Meio Ambiente, manejo alimentar e da água na produção de tilápia
 Embrapa Suínos e Aves, sistemas de fornecimento de ração para suínos
 Veja também
 Calculadora de GMDÍndices zootécnicosCusto por hectareTodos os guiasDo mesmo assunto
-Criação de abelhasCriação de galinha caipiraCriação de porcosCriação de tilápia
+Criação de abelhasCriação de búfalosCriação de galinha caipiraCriação de porcosCriação de tilápia
 Nesta página
 Calcule conversão e eficiência
 Conversão alimentar e eficiência: qual a diferença
@@ -8415,7 +8416,7 @@ Embrapa Meio-Norte, Sistema de Produção de Mel
 Embrapa, Criação de abelhas-sem-ferrão
 Veja também
 Fluxo de caixa ruralNota fiscal de produtorApp para medir áreaTodos os guiasDo mesmo assunto
-Criação de galinha caipiraCriação de porcosCriação de tilápiaConversão alimentar
+Criação de búfalosCriação de galinha caipiraCriação de porcosCriação de tilápiaConversão alimentar
 Nesta página
 Apicultura e meliponicultura: qual a diferença
 O que a lei pede para criar abelha sem ferrão
@@ -8423,6 +8424,103 @@ Onde instalar o apiário e o meliponário
 Revisão, alimentação e colheita do mel
 O que anotar por colmeia e por apiário
 Aplicativo para apicultura: o apiário no FINAGRO
+Perguntas frequentes
+FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
+Grátis para sempre, sem cartão
+Lote sem limite de cabeças
+14 dias com tudo liberado
+Começar grátisBaixar para iPhone
+
+
+---
+
+## Criação de búfalos: raças, leite, carne e sanidade
+Endereço: https://finagro.app/criacao-de-bufalos
+
+
+FINAGRO
+Guias
+Criação de búfalos
+GuiaOutras criações
+Criação de búfalos: raças, leite, carne e o que a lei pede
+Como funciona a criação de búfalos no Brasil?
+Segundo a Emater/RS, quatro raças se destacam no Brasil: Murrah, Mediterrâneo, Jafarabadi e Carabao. A Embrapa descreve o búfalo como animal de leite, carne e trabalho, adaptado a solo fraco e a terreno alagado. Na sanidade, a búfala segue o gado: vacina contra brucelose dos três aos oito meses e GTA (Guia de Trânsito Animal) para sair da fazenda.
+Atualizado em 19/12/2026
+As raças de búfalo criadas no Brasil
+A criação de búfalos começa pela raça, porque é ela que diz se o rebanho vai para o leite, para a carne ou para os dois. A Emater/RS, na Expointer de 2026, listou as quatro que se destacam no país.
+RaçaOrigem e porteAptidão
+MurrahIndianaLeite, também usada para carne
+MediterrâneoDupla aptidãoLeite e carne
+JafarabadiIndiana, de porte maiorLeite e carne
+CarabaoBúfalo-do-pântanoAdaptada a ambiente alagado
+Emater/RS, Expointer 2026.
+A Embrapa lembra que Murrah e Mediterrânea estão entre as raças mais usadas por quem cria búfalo no Brasil. Na hora de comprar matriz ou reprodutor, peça o registro da raça e o histórico sanitário do rebanho de origem.
+Onde o búfalo se cria e quanto rebanho existe
+A Embrapa Rondônia descreve o búfalo como animal de leite, de carne e de força de trabalho no campo. Pela rusticidade, pela adaptação a solo de baixa fertilidade e a terreno alagadiço, e por converter alimento fraco em proteína, ele ocupa regiões consideradas inadequadas para o gado.
+Segundo a Pesquisa da Pecuária Municipal do IBGE, o Brasil tinha cerca de 1,8 milhão de búfalos em 2025. O Pará tem a maior população do país: em 2018 eram cerca de 600 mil cabeças, segundo dados do IBGE citados pela Embrapa. Por isso a criação de búfalos é tão forte nas várzeas da Amazônia, mas o animal se cria em todo o país.
+Leite e carne de búfalo
+Hoje o mercado de produtos de búfalo no país é muito mais focado no leite, segundo a Embrapa. O motivo está no próprio leite: a Emater/RS explica que o teor alto de sólidos dá maior rendimento na produção de queijos e de outros alimentos.
+Outra diferença de manejo: segundo a Emater/RS, não é preciso ordenhar todo dia. Dá para deixar a búfala com o bezerro no campo por alguns períodos e retomar a ordenha depois. Quem faz isso precisa anotar as datas, porque a produção do mês muda junto.
+Na carne, um resultado preliminar divulgado pela Embrapa em 2019, com 50 animais da raça Murrah, apontou carne quase 50% mais magra que a bovina: 1,29% de gordura, contra 2,25% do boi criado a pasto. O rendimento de carcaça ficou parecido com o do boi, perto de 47,7%. O estudo avaliava, desde 2016, carcaças de búfalos abatidos com 27 meses.
+Para medir se o leite paga a conta, o caminho é o mesmo do gado: litros por animal, preço recebido e custo de cada litro. O controle leiteiro mostra como anotar a ordenha.
+Reprodução e melhoramento genético
+O Promebull, programa de melhoramento genético de búfalos apresentado pela Embrapa no Baixo Amazonas, tem quatro linhas: boas práticas de manejo animal, manejo alimentar e nutricional, manejo sanitário e melhoramento genético. A inseminação artificial com sêmen de qualidade superior é um dos pilares do programa.
+Seja com touro, seja com inseminação, o que permite escolher as melhores búfalas é a ficha de cada uma: data da cobertura, touro ou sêmen usado, data do parto, sexo da cria e produção da lactação. Sem essa anotação, a búfala que demora a emprenhar passa anos no rebanho sem ninguém perceber.
+Sanidade, brucelose e GTA na criação de búfalos
+Para a lei, a búfala entra junto com a vaca. Pelo programa nacional de controle da brucelose e da tuberculose (PNCEBT) do Ministério da Agricultura (MAPA), é obrigatória a vacinação contra brucelose de todas as fêmeas bovinas e bubalinas de três a oito meses de idade. A vacinação é feita sob a responsabilidade de um veterinário cadastrado no serviço estadual. A Instrução Normativa 10/2017 proíbe a vacina B19 em fêmea com mais de oito meses.
+A vacina pesa na hora de vender. O MAPA escreve que a emissão de GTA (Guia de Trânsito Animal) para trânsito de bovinos ou bubalinos, qualquer que seja a finalidade, depende de comprovar a vacinação contra brucelose na propriedade de origem. O passo a passo da guia está em como emitir GTA.
+Vem mais uma regra pela frente. O Plano Nacional de Identificação Individual de Bovinos e Búfalos (PNIB) prevê que, a partir de 1º de janeiro de 2033, nenhum bovino ou búfalo poderá ser movimentado sem estar identificado um a um e cadastrado no sistema. O cronograma completo está no guia do PNIB.
+As demais vacinas e o vermífugo do búfalo são definidos pelo veterinário, conforme as doenças da sua região. Este guia é informativo e não substitui o veterinário nem a defesa agropecuária do seu estado.
+O que anotar na criação de búfalos
+O que anotarQuandoPara que serve
+NascimentoNo diaMãe, sexo e data para a vacina
+BruceloseEntre 3 e 8 mesesComprovar na hora da GTA
+CoberturaNa monta ou inseminaçãoPrever o parto
+OrdenhaDiária ou por controleLitros por búfala e por mês
+PesagemEntrada, desmama e vendaGanho de peso do búfalo de corte
+VendaNo diaLeite, queijo ou animal, com o valor
+Cada anotação com a data. É a data que mostra a idade da vacina e o parto previsto.
+Quem ainda controla no caderno pode começar pela planilha de gestão rural e passar depois para o aplicativo.
+A criação de búfalos no FINAGRO
+Búfalos é uma criação própria no app, de leite ou de corte, com as raças Murrah, Mediterrâneo, Jafarabadi, Carabao, Baio e mestiço.
+Os lotes já trazem as categorias do búfalo: búfalas em leite, búfalas secas, novilhas, bezerros e bezerras, búfalos de engorda e reprodutores.
+O app avisa quando há bezerra búfala com ficha, de 3 a 8 meses, sem a vacina de brucelose anotada.
+Na búfala com ficha, a cobertura ou a inseminação lançada mostra o parto previsto, contado em 310 dias (reprodução a partir do plano Produtor).
+O app não emite GTA: ele guarda as guias que você emitiu, com a validade e o PDF. Leite, queijo e venda de animais entram nas receitas.
+Búfalas, ordenha, vacinas e vendas da criação no celular.
+Comece grátis: até 50 animais com ficha e lotes sem limite.
+Começar grátis
+Perguntas sobre criação de búfalos
+Quais são as raças de búfalo no Brasil?
+Segundo a Emater/RS, quatro raças se destacam: Murrah, de leite e também de carne; Mediterrâneo, de dupla aptidão; Jafarabadi, de porte maior e dupla aptidão; e Carabao, o búfalo-do-pântano, adaptado a áreas alagadas.
+Búfala precisa tomar vacina de brucelose?
+Sim. Pelo PNCEBT, o programa de brucelose e tuberculose do Ministério da Agricultura (MAPA), é obrigatória a vacinação contra brucelose de todas as fêmeas bovinas e bubalinas de três a oito meses de idade, sob responsabilidade de veterinário cadastrado no serviço estadual.
+A carne de búfalo é mais magra que a de boi?
+Em resultado preliminar divulgado pela Embrapa em 2019, sim. Em 50 animais da raça Murrah, a gordura média da carne ficou em 1,29%, contra 2,25% da carne de boi criado a pasto, e o rendimento de carcaça foi parecido com o do boi, perto de 47,7%.
+Precisa de GTA para transportar búfalo?
+Sim. E o Ministério da Agricultura (MAPA) condiciona a emissão da GTA (Guia de Trânsito Animal) de bovinos ou bubalinos à comprovação da vacina de brucelose na propriedade de origem. As demais exigências mudam de estado para estado.
+Onde fica o maior rebanho de búfalos do Brasil?
+No Pará: em 2018 eram cerca de 600 mil cabeças, segundo dados do IBGE citados pela Embrapa. No país inteiro, a Pesquisa da Pecuária Municipal do IBGE contou cerca de 1,8 milhão de búfalos em 2025.
+Fontes
+Emater/RS na Expointer 2026, Bubalinocultura mostra potencial produtivo
+Embrapa Rondônia, Produção leiteira de búfalos
+Embrapa, Teor de gordura da carne de búfalo é quase 50% inferior ao da bovina
+Embrapa, Programa de melhoramento genético de búfalos (Promebull)
+IBGE, Pesquisa da Pecuária Municipal 2025
+MAPA, Programa Nacional de Controle e Erradicação da Brucelose e da Tuberculose (PNCEBT)
+MAPA, Instrução Normativa nº 10, de 3 de março de 2017
+MAPA, atualização do PNIB na Câmara Setorial da Carne Bovina
+Veja também
+Vacinação bovinaControle leiteiroComo emitir GTATodos os guiasDo mesmo assunto
+Criação de galinha caipiraCriação de porcosCriação de tilápiaConversão alimentarCriação de abelhas
+Nesta página
+As raças de búfalo criadas no Brasil
+Onde o búfalo se cria e quanto rebanho existe
+Leite e carne de búfalo
+Reprodução e melhoramento genético
+Sanidade, brucelose e GTA na criação de búfalos
+O que anotar na criação de búfalos
+A criação de búfalos no FINAGRO
 Perguntas frequentes
 FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
 Grátis para sempre, sem cartão
@@ -8517,7 +8615,7 @@ Embrapa Meio-Norte, Sistema Alternativo de Criação de Galinhas Caipiras (2018)
 Embrapa Meio-Norte, Galinha Caipira: instalações e fases de criação
 Veja também
 Conversão alimentarFluxo de caixa ruralPlanilha de gestão ruralTodos os guiasDo mesmo assunto
-Criação de porcosCriação de tilápiaCriação de abelhas
+Criação de porcosCriação de tilápiaCriação de abelhasCriação de búfalos
 Nesta página
 Corte ou postura: o que muda na criação
 Galinheiro e piquete: as medidas da Embrapa
@@ -8616,7 +8714,7 @@ Adepará, Programa de Sanidade Suídea
 IMA (Minas Gerais), Programa Nacional de Sanidade Suídea
 Veja também
 Como emitir GTAConversão alimentarPlanilha de gestão ruralTodos os guiasDo mesmo assunto
-Criação de tilápiaCriação de abelhasCriação de galinha caipira
+Criação de tilápiaCriação de abelhasCriação de búfalosCriação de galinha caipira
 Nesta página
 As fases da criação de porcos
 Criação em família e em pequenas propriedades
@@ -8716,7 +8814,7 @@ Embrapa Meio Ambiente, manejo alimentar e da qualidade da água na produção de
 Lei nº 9.433, de 1997, Política Nacional de Recursos Hídricos
 Veja também
 Conversão alimentarCusto por hectareCAR: Cadastro AmbientalTodos os guiasDo mesmo assunto
-Criação de abelhasCriação de galinha caipiraCriação de porcos
+Criação de abelhasCriação de búfalosCriação de galinha caipiraCriação de porcos
 Nesta página
 Antes de escavar: água, licença e outorga
 Tanque escavado ou tanque-rede: o sistema de criação
