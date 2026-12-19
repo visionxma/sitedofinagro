@@ -125,11 +125,11 @@ export default {
   ],
   noFinagro: { h2: 'Antes e depois da guia no FINAGRO', itens: [
     'O app não emite a GTA: ela sai no sistema da defesa do seu estado. O FINAGRO guarda o registro da guia emitida, com a quantidade por categoria.',
-    'Cada GTA registrada fica com a validade, e o app avisa 1 dia antes do vencimento.',
+    'Cada GTA registrada fica na fazenda certa, como compra ou venda, com a validade e o PDF da guia guardados.',
     'A tela "O que vence" lista as vacinas e as declarações obrigatórias do estado do produtor, para o que ele cria.',
     'O app avisa quando há bezerras na idade da vacina de brucelose sem a vacina anotada, para a pendência não travar a venda.',
   ] },
-  cta: { forte: 'Vacina anotada, GTA registrada e vencimento lembrado.', texto: 'Grátis para sempre, sem cartão: vacinas e GTAs sem limite.' },
+  cta: { forte: 'Vacina anotada e GTA registrada, com o PDF da guia guardado.', texto: 'Grátis para sempre, sem cartão: vacinas e GTAs sem limite.' },
   faqTitulo: 'Perguntas sobre como emitir GTA',
   faq: [
     ['Quem pode emitir a GTA?', 'O proprietário ou o representante legal cadastrado no sistema, o servidor da defesa e a pessoa habilitada pelo Ministério da Agricultura. O acesso é liberado depois do cadastro na defesa do estado.'],

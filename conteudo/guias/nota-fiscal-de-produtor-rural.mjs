@@ -12,7 +12,7 @@ export const provas = [
   { afirmacao: 'a nota eletrônica documenta a circulação de mercadorias e produtos primários', trecho: 'documentar, para fins fiscais, uma operação de circulação de mercadorias/produtos primários', url: 'https://atendimento.fazenda.pr.gov.br/sacsefa/portal/assuntosReferente/45' },
   { afirmacao: 'no Paraná o produtor se inscreve no cadastro de produtores antes de começar a circular mercadoria', trecho: 'deverão inscrever-se no Cadastro de Produtores Rurais - CAD/PRO, antes do início de suas atividades, as pessoas físicas que se dediquem à atividade agropecuária e que pretendam realizar operações relativas à circulação de mercadorias', url: 'https://atendimento.fazenda.pr.gov.br/sacsefa/portal/assuntosReferente/45' },
   { afirmacao: 'em São Paulo o produtor rural precisa de inscrição estadual', trecho: 'No estado de São Paulo, o produtor rural precisa de Inscrição Estadual (IE)', url: 'https://portal.fazenda.sp.gov.br/servicos/cadesp/Paginas/Produtor-Rural-abertura,-baixa-e-outras-altera%C3%A7%C3%B5es.aspx' },
-  { afirmacao: 'em São Paulo o pedido é feito pelo portal da Redesim', trecho: 'Local Conteúdo da seção Local HTML Portal da REDESIM', url: 'https://portal.fazenda.sp.gov.br/servicos/cadesp/Paginas/Produtor-Rural-abertura,-baixa-e-outras-altera%C3%A7%C3%B5es.aspx' },
+  { afirmacao: 'em São Paulo o CNPJ se tira com a Receita Federal e a IE é gerada no dia seguinte', trecho: 'Para obter um CNPJ, verifique junto ao atendimento da RFB como proceder. A IE será gerada no dia posterior à geração do CNPJ', url: 'https://portal.fazenda.sp.gov.br/servicos/cadesp/Paginas/Produtor-Rural-abertura,-baixa-e-outras-altera%C3%A7%C3%B5es.aspx' },
   { afirmacao: 'o Nota Fiscal Fácil dispensa certificado digital e é gratuito', trecho: 'torna o preenchimento do documento fiscal simples para o emissor, e sem necessidade de certificado digital. O aplicativo NFF é uma ferramenta totalmente gratuita para utilização em smartphones', url: 'https://portal.fazenda.sp.gov.br/servicos/nff' },
   { afirmacao: 'em Minas Gerais, para emitir basta baixar o app e vincular à conta gov.br do CPF do produtor', trecho: 'basta fazer o download do app no telefone celular (plataformas Android ou IOS) e vincular à conta GOV.BR do CPF do Produtor Rural Pessoa Física', url: 'https://portalsped.fazenda.mg.gov.br/spedmg/nfe/NFF-Produtor-Rural-Pessoa-Fisica/index.html' },
   { afirmacao: 'em Minas Gerais a primeira versão do app só emitia saída interna de hortifrutigranjeiros', trecho: 'Nesta primeira versão será possível emitir NFF do Produtor apenas para saídas em operações internas com hortifrutigranjeiros', url: 'https://portalsped.fazenda.mg.gov.br/spedmg/nfe/NFF-Produtor-Rural-Pessoa-Fisica/index.html' },
@@ -51,7 +51,7 @@ export default {
     ] },
     { h2: 'Inscrição estadual de produtor rural: onde se faz', blocos: [
       { p: 'Sem inscrição estadual de produtor, não há como emitir a nota. A inscrição é do estado, e o nome e o caminho mudam de um lugar para outro:' },
-      { ul: ['**São Paulo:** o produtor rural precisa de Inscrição Estadual (IE), pedida pelo portal da Redesim, a rede nacional de registro de empresas.', '**Paraná:** o produtor se inscreve no Cadastro de Produtores Rurais, o CAD/PRO, antes de começar a circular mercadoria.', '**Os demais estados:** o procedimento é da Secretaria da Fazenda local, com nome, local do pedido e documentos próprios.'] },
+      { ul: ['**São Paulo:** o produtor rural precisa de Inscrição Estadual (IE). O CNPJ se tira com a Receita Federal, e a Fazenda gera a IE no dia seguinte.', '**Paraná:** o produtor se inscreve no Cadastro de Produtores Rurais, o CAD/PRO, antes de começar a circular mercadoria.', '**Os demais estados:** o procedimento é da Secretaria da Fazenda local, com nome, local do pedido e documentos próprios.'] },
       { p: 'Para saber exatamente o que levar, procure no site da Secretaria da Fazenda do seu estado por "inscrição de produtor rural". Em São Paulo, a Fazenda diz que, via de regra, não há documentos a apresentar, mas pode pedir o ITR em nome do dono do imóvel, a matrícula ou o contrato de uso da terra. A lista oficial é a do seu estado.' },
     ] },
     { h2: 'Quando a nota é exigida', blocos: [
@@ -63,7 +63,7 @@ export default {
   ],
   noFinagro: { h2: 'A nota fiscal na rotina do FINAGRO', itens: [
     'A venda emitida em nota entra no app como receita, e o valor a receber entra em contas a receber com a data do acerto.',
-    'O registro das GTAs emitidas guarda o vencimento e avisa 1 dia antes, para a nota e a guia não ficarem fora de data.',
+    'O registro das GTAs emitidas guarda a validade e o PDF de cada guia, para a nota e a guia ficarem juntas na hora da venda.',
     'Relatórios em PDF e em planilha (CSV) reúnem vendas e despesas do período para o contador conferir com as notas.',
     'O app não emite nota fiscal e não faz inscrição estadual: a nota se emite no Nota Fiscal Fácil ou no sistema da Secretaria da Fazenda.',
   ] },
@@ -73,7 +73,7 @@ export default {
     ['O talão de nota fiscal de produtor rural ainda vale?', 'Não. Com a obrigatoriedade da nota eletrônica, o Confaz vedou a emissão da nota fiscal modelo 4. Para os produtores de menor faturamento, a obrigação começou em 5 de janeiro de 2026.'],
     ['Como emitir nota fiscal de produtor rural pelo celular?', 'Com a inscrição estadual ativa, baixe o aplicativo Nota Fiscal Fácil, entre com a conta gov.br do CPF, cadastre produtos e clientes e transmita a nota. Os tipos de operação liberados mudam por estado.'],
     ['Preciso de certificado digital para emitir a nota eletrônica?', 'No Nota Fiscal Fácil não. A Secretaria da Fazenda de São Paulo informa que o aplicativo dispensa certificado digital e é gratuito. Outros emissores podem exigir.'],
-    ['Como fazer inscrição estadual de produtor rural?', 'Pela Secretaria da Fazenda do seu estado. Em São Paulo o pedido sai pelo portal da Redesim. No Paraná o produtor entra no cadastro CAD/PRO. Veja a regra e os documentos no site da Fazenda local.'],
+    ['Como fazer inscrição estadual de produtor rural?', 'Pela Secretaria da Fazenda do seu estado. Em São Paulo, o CNPJ se tira com a Receita Federal e a IE sai no dia seguinte. No Paraná o produtor entra no cadastro CAD/PRO. Veja a regra e os documentos no site da Fazenda local.'],
     ['Quem fatura pouco também precisa emitir nota eletrônica?', 'Sim. A regra do Confaz vale para os demais produtores rurais a partir de 5 de janeiro de 2026, e o estado pode ter antecipado a data.'],
   ],
   fontes: [

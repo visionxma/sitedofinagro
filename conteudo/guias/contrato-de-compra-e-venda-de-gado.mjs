@@ -124,7 +124,7 @@ export default {
     'O FINAGRO não redige contrato e não emite GTA nem nota fiscal. Ele organiza o que vem antes e depois da venda.',
     'O lote mostra as cabeças e o peso, e cada animal tem ficha com brinco, raça, sexo e pesagens para preencher a Cláusula 1ª.',
     'A venda entra como receita, e o saldo a prazo vira conta a receber com data de vencimento.',
-    'A GTA emitida fica registrada no app, com lembrete 1 dia antes de vencer.',
+    'A GTA emitida fica registrada no app, com a validade e o PDF da guia guardados.',
     'A cotação do boi gordo publicada pela CONAB aparece no app para conferir o preço da arroba.',
   ] },
   cta: { forte: 'Lote pesado, venda lançada e saldo a receber com data no celular.', texto: 'Grátis para sempre: lote sem limite de cabeças, vendas e contas a receber, sem cartão.' },

@@ -49,7 +49,7 @@ export default {
     { h2: 'O que o FINAGRO não faz', blocos: [
       { p: 'Melhor saber antes de baixar:' },
       { ul: [
-        'Não emite GTA. A guia sai no sistema da defesa agropecuária do seu estado; o FINAGRO guarda a guia emitida e lembra o vencimento.',
+        'Não emite GTA. A guia sai no sistema da defesa agropecuária do seu estado; o FINAGRO guarda a guia emitida, com a validade e o PDF.',
         'Não se liga a balança eletrônica nem a leitor de brinco. O peso é digitado na hora da pesagem.',
         'Não é coleira nem rastreador: mostra o que foi lançado, não onde o animal está.',
       ] },
@@ -69,7 +69,7 @@ export default {
     '**Pesagem** com o ganho entre uma e outra, e aviso de animal sem pesar há mais de 60 dias.',
     '**Vacinas e sanidade**, com aviso das bezerras na idade da vacina de brucelose ainda sem a vacina anotada.',
     '**Reprodução** com parto previsto e desmame, direto da ficha.',
-    '**GTA** registrada com lembrete 1 dia antes do vencimento, e a tela **O que vence** com as vacinas e declarações do seu estado.',
+    '**GTA** registrada por fazenda, com a validade e o PDF da guia, e a tela **O que vence** com as vacinas e declarações do seu estado.',
   ] },
   cta: { forte: 'Seu rebanho no celular ainda hoje, sem agendar demonstração.', texto: '14 dias com tudo liberado, sem cartão. Depois, 50 animais com ficha grátis para sempre.' },
   faqTitulo: 'Perguntas sobre aplicativo de controle de gado',

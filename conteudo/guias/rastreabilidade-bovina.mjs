@@ -6,6 +6,9 @@
 // 18/12/2026: o gov.br abriu (apresentação do MAPA de nov/2025 com a Portaria SDA/MAPA nº 1.331). A frase "em 2027 começa
 // pelos nascidos" (Adapar, plano de 2024) saiu: pela Portaria, 2027 a 2029 é a vez dos animais em manejo de programa oficial
 // de saúde (vacina de brucelose) e de protocolo privado. O detalhe do cronograma mora no guia `pnib`, ligado daqui.
+// Revisão de 18/12/2026: em 2027 a identificação COMEÇA; a obrigação fica completa ao fim de cada etapa (31/12/2029 e
+// 31/12/2032). A vacina de brucelose é definição do Plano Estratégico, não da Portaria. GTA: o app não avisa mais o
+// vencimento desde 05/12/2026 (conferido no código do app em 18/12/2026); guarda a validade e o PDF da guia.
 const MS_RASTRO = 'https://www.iagro.ms.gov.br/programas-e-projetos/programa-nacional-de-rastreabilidade-animal/';
 const MAPA_SISBOV = 'https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/cgtqa/dpc/sisbov';
 const GOV_PNIB = 'https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/rastreabilidade-animal/pnib';
@@ -25,10 +28,12 @@ export const provas = [
   { afirmacao: 'o PNIB troca o controle por lote pela identificação individual, do nascimento ao abate', trecho: 'Frente às limitações do sistema atual, baseado em lotes, o PNIB propõe a identificação individual de animais, permitindo um monitoramento mais detalhado desde o nascimento até o abate', url: GOV_PNIB },
   { afirmacao: 'na primeira etapa o Ministério cria o sistema federal e a base central de dados', trecho: 'Ao fim da Etapa 1: • Criação de um sistema informatizado federal • Implementação da Base Central de Dados', url: GOV_APRES, semNumero: 'o 1 é o número da etapa na apresentação' },
   { afirmacao: 'Etapa 3 de 01/01/2027 a 31/12/2029 e Etapa 4 de 01/01/2030 a 31/12/2032', trecho: 'Etapa 3 01/01/2027 a 31/12/2029 Etapa 4 01/01/2030 a 31/12/2032', url: GOV_APRES },
-  { afirmacao: 'na Etapa 3 a identificação é obrigatória para animais em manejo de programa oficial de saúde animal e de protocolo privado homologado', trecho: 'Ao fim da Etapa 3: Identificação Individual Obrigatória de: • Animais submetidos a manejo relacionado a programas oficiais de saúde animal • Animais pertencentes a Protocolos Privados homologados pelo MAPA', url: GOV_APRES, semNumero: 'o 3 é o número da etapa na apresentação' },
-  { afirmacao: 'na Etapa 4 entram todos os animais que transitarem, identificados antes da primeira movimentação', trecho: 'Ao fim da Etapa 4: Identificação Individual Obrigatória de: • Todos os animais que transitarem em todo o território nacional, independentemente do motivo • Identificação obrigatória antes da primeira movimentação', url: GOV_APRES, semNumero: 'o 4 é o número da etapa na apresentação' },
+  { afirmacao: 'Etapa 1 a partir de 01/08/2025 e Etapa 2 até 31/12/2026', trecho: 'Etapa 1 A partir de 01/08/2025 Etapa 2 Até 31/12/2026', url: GOV_APRES },
+  { afirmacao: 'na Etapa 3, de 01/01/2027 a 31/12/2029, começa a identificação individual', trecho: 'Na Etapa 3, que terá duração de 3 anos (01/01/2027 – 31/12/2029), inicia-se a identificação individual dos bovinos e búfalos', url: GOV_PLANO },
+  { afirmacao: 'o Plano Estratégico (e não a Portaria) define manejo sanitário como a vacina contra brucelose do PNCEBT', trecho: 'entende-se como Manejo Sanitário a aplicação de vacinas contra Brucelose conforme estabelecido no Programa Nacional de Controle e Erradicação de Brucelose e Tuberculose Animal', url: GOV_PLANO },
+  { afirmacao: 'ao fim da Etapa 3 a identificação é obrigatória para animais em manejo de programa oficial de saúde animal e de protocolo privado homologado', trecho: 'Ao fim da Etapa 3: Identificação Individual Obrigatória de: • Animais submetidos a manejo relacionado a programas oficiais de saúde animal • Animais pertencentes a Protocolos Privados homologados pelo MAPA', url: GOV_APRES, semNumero: 'o 3 é o número da etapa na apresentação' },
+  { afirmacao: 'ao fim da Etapa 4 a identificação é obrigatória para todos os animais que transitarem, antes da primeira movimentação', trecho: 'Ao fim da Etapa 4: Identificação Individual Obrigatória de: • Todos os animais que transitarem em todo o território nacional, independentemente do motivo • Identificação obrigatória antes da primeira movimentação', url: GOV_APRES, semNumero: 'o 4 é o número da etapa na apresentação' },
   { afirmacao: 'a partir de 1º de janeiro de 2033 fica vedada a movimentação de bovino ou búfalo sem identificação individual e cadastro', trecho: 'Art. 7º A partir de 1º de janeiro de 2033, será vedada a movimentação, em território nacional, de qualquer bovino ou búfalo que não esteja individualmente identificado e cadastrado no sistema', url: GOV_APRES },
-  { afirmacao: 'a base de dados nacional é construída entre 2024 e 2026', trecho: 'Entre 2024 e 2026, será construída a base de dados nacional', url: RS_PNIB },
   { afirmacao: 'entre 2027 e 2029 começa a identificação individual, com previsão de atingir todo o rebanho até 2032', trecho: 'Entre 2027 e 2029, terá início a identificação individual dos animais, com a previsão de atingir todo o rebanho até 2032', url: RS_PNIB },
   { afirmacao: 'o plano tem oito anos de adaptação até a adoção obrigatória a partir de 2033', trecho: 'tem escalonamento de prazos que totalizam oito anos de adaptação até a adoção obrigatória, a partir de 2033', url: RS_GT },
 ];
@@ -43,7 +48,7 @@ export default {
   description: 'Rastreabilidade bovina: o que é o SISBOV, o que é o PNIB, quando começa a identificação individual com brinco e o que o produtor faz até lá.',
   h1: 'Rastreabilidade bovina: SISBOV, PNIB e o que o produtor precisa fazer',
   pergunta: 'O que é rastreabilidade bovina e quando o brinco passa a ser obrigatório?',
-  resposta: 'Rastreabilidade bovina é identificar cada animal e registrar sua trajetória. O SISBOV existe e é voluntário, mas obrigatório para o gado que vai à exportação. O PNIB, plano nacional de 2025 a 2032, obriga a identificação a partir de 2027 para os animais vacinados contra brucelose e, a partir de 2033, veda movimentar animal sem identificação.',
+  resposta: 'Rastreabilidade bovina é identificar cada animal e registrar sua trajetória. O SISBOV existe e é voluntário, mas obrigatório para o gado que vai à exportação. O PNIB, plano nacional de 2025 a 2032, começa a identificação em 2027 e a completa até 31/12/2032; a partir de 2033, sem identificação não há movimentação.',
   tela: 'animais',
   atualizado: '2026-12-18',
   secoes: [
@@ -62,19 +67,19 @@ export default {
     { h2: 'PNIB: o plano nacional de identificação individual', blocos: [
       { p: 'O PNIB (Plano Nacional de Identificação Individual de Bovinos e Búfalos) vale de 2025 a 2032. Ele troca o controle por lote, feito hoje na GTA, pela identificação de cada animal, acompanhado do nascimento até o abate.' },
       { tabela: { colunas: ['Período', 'O que acontece', 'O que o produtor faz'], linhas: [
-        ['2024 a 2026', 'Organização do sistema, portarias do Ministério e base de dados nacional', 'Nada novo para o brinco; acompanhar as portarias'],
-        ['2027 a 2029', 'Identificação obrigatória dos animais em manejo de programa oficial de saúde e em protocolo privado homologado', 'Identificar na vacina de brucelose'],
-        ['2030 a 2032', 'Todo animal que for transitar, identificado antes da primeira movimentação', 'Identificar o resto do rebanho antes de ele sair da fazenda'],
+        ['ago/2025 a 2026', 'Sistema federal, base central de dados e ajuste dos sistemas dos estados', 'Nada novo para o brinco; acompanhar as portarias'],
+        ['2027 a 2029', 'Começa a identificação dos animais em manejo de programa oficial de saúde e em protocolo privado homologado; até 31/12/2029, todos eles identificados', 'Identificar esses animais; o Plano Estratégico aponta a vacina de brucelose'],
+        ['2030 a 2032', 'Até 31/12/2032, todo animal que for transitar, identificado antes da primeira movimentação', 'Identificar o resto do rebanho antes de ele sair da fazenda'],
         ['A partir de 2033', 'Fica vedada a movimentação de animal sem identificação e cadastro', 'Gado identificado e registrado'],
       ], nota: 'Datas da Portaria SDA/MAPA nº 1.331, de 21/07/2025, como o Ministério da Agricultura apresentou em novembro de 2025 (gov.br, lido em 18/12/2026). O estado pode antecipar as datas e somar exigências.' } },
-      { p: 'Pela Portaria, 2027 não começa pelos bezerros nascidos: de 2027 a 2029 a obrigação vale para os animais em manejo de programa oficial de saúde animal, que o plano define como a vacina contra brucelose, e para os de protocolo privado homologado. De 2030 a 2032 entra todo animal que for transitar. O passo a passo, com o brinco aceito, está no [guia prático do PNIB](/pnib).' },
+      { p: 'Pela Portaria, 2027 não começa pelos bezerros nascidos: em 2027 começa a identificação dos animais em manejo de programa oficial de saúde animal e dos de protocolo privado homologado, que devem estar identificados até 31/12/2029. A Portaria fala em programas oficiais de saúde animal; o Plano Estratégico define esse manejo como a vacina contra brucelose. Até 31/12/2032 entra todo animal que for transitar, e a partir de 01/01/2033 sem identificação não há movimentação. O passo a passo, com o brinco aceito, está no [guia prático do PNIB](/pnib).' },
     ] },
     { h2: 'O que o produtor precisa fazer e quando', blocos: [
       { ol: [
-        'Agora: mantenha o cadastro e a contagem do rebanho em dia. A [declaração de rebanho](/declaracao-de-rebanho) e a [GTA](/gta) seguem valendo como sempre.',
+        'Agora: mantenha o cadastro e a contagem do rebanho em dia. A [declaração de rebanho](/declaracao-de-rebanho) e a [GTA](/como-emitir-gta) seguem valendo como sempre.',
         'Se você vende para exportação: confira com o comprador e a certificadora se o seu gado precisa estar no SISBOV.',
-        'De 2027 a 2029: identifique os animais na vacina de brucelose, com brinco no padrão PNIB.',
-        'De 2030 a 2032: identifique todo animal antes de ele sair da fazenda pela primeira vez.',
+        'De 2027 a 2029: identifique os animais da etapa 3, com brinco no padrão PNIB; o Plano Estratégico aponta a vacina de brucelose, e a defesa do seu estado diz como aplicar.',
+        'Até 31/12/2032: identifique todo animal antes de ele sair da fazenda pela primeira vez.',
         'A partir de 2033: animal sem identificação e cadastro não pode ser movimentado.',
       ] },
       { p: 'A defesa agropecuária do seu estado pode ter regra própria. Veja sempre o que ela exige e em que prazo.' },
@@ -89,12 +94,12 @@ export default {
     'Cada animal tem ficha com brinco, raça, sexo, nascimento, peso e foto.',
     'As pesagens ficam na ficha, com o ganho entre uma e outra.',
     'As vacinas e a sanidade ficam registradas por animal ou por lote, e o app avisa de bezerras na idade da vacina de brucelose sem a vacina anotada.',
-    'As GTAs emitidas no sistema da defesa podem ser registradas no app, que lembra 1 dia antes do vencimento.',
+    'As GTAs emitidas no sistema da defesa ficam registradas no app, por fazenda, com a validade e o PDF da guia.',
   ] },
   cta: { forte: 'A ficha de cada animal pronta para o dia do brinco.', texto: 'Grátis para sempre, sem cartão: 50 animais com ficha e lote sem limite de cabeças.' },
   faqTitulo: 'Perguntas sobre rastreabilidade bovina',
   faq: [
-    ['O brinco de rastreabilidade já é obrigatório?', 'Ainda não. Pela Portaria nº 1.331, a identificação passa a ser obrigatória de 2027 a 2029 para os animais vacinados contra brucelose e de protocolo privado, de 2030 a 2032 para todo animal que for transitar, e a partir de 2033 animal sem identificação não pode ser movimentado. Hoje o SISBOV é voluntário, exceto na exportação.'],
+    ['O brinco de rastreabilidade já é obrigatório?', 'Ainda não. Pela Portaria nº 1.331, em 2027 começa a identificação dos animais em manejo de programa oficial de saúde animal e de protocolo privado, que devem estar identificados até 31/12/2029; todo animal que for transitar, até 31/12/2032; e a partir de 2033 animal sem identificação não pode ser movimentado. Hoje o SISBOV é voluntário, exceto na exportação.'],
     ['O que é o SISBOV?', 'É o sistema do Ministério da Agricultura para rastrear bovinos e bubalinos. Cada animal é identificado individualmente e os dados de manejo e de movimentação vão para a Base Nacional de Dados.'],
     ['O que é o PNIB?', 'É o Plano Nacional de Identificação Individual de Bovinos e Búfalos, que vale de 2025 a 2032. Troca o controle por lote pela identificação de cada animal, do nascimento até o abate.'],
     ['Preciso estar no SISBOV para vender o boi?', 'Só se o gado for para exportação a países que exigem rastreabilidade. Nesse caso, os animais precisam estar inscritos no SISBOV. Para as demais vendas, hoje a inscrição é voluntária.'],

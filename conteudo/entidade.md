@@ -21,7 +21,7 @@ sempre, sem cartão.
 ## Descrição longa (para diretório)
 O FINAGRO organiza a fazenda num aplicativo só. No rebanho, guarda a ficha de cada animal (brinco, raça, peso, foto),
 os lotes de qualquer tamanho, as pesagens com o ganho entre elas, as vacinas, a reprodução com parto previsto e as
-GTAs emitidas, com lembrete de vencimento. No dinheiro, registra receitas, despesas e contas a pagar e a receber,
+GTAs emitidas, com a validade e o PDF da guia. No dinheiro, registra receitas, despesas e contas a pagar e a receber,
 mostra o fluxo de caixa com o saldo previsto e gera relatórios em PDF e em planilha, além do arquivo do LCDPR no
 leiaute da Receita para o contador. Na lavoura, controla safras, talhões, caderno de campo e custo por hectare. Também
 mede área pelo GPS do celular, controla máquinas, estoque e mão de obra, e dá a cada pessoa da equipe o seu papel.
