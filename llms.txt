@@ -85,9 +85,10 @@ Produtor rural brasileiro de qualquer tamanho: do sítio com 12 vacas de leite �
 - [Rastreabilidade bovina: SISBOV, PNIB e o cronograma](https://finagro.app/rastreabilidade-bovina) (guia): SISBOV, PNIB e o que muda a partir de 2027.
 - [Rendimento de carcaça bovina: calcule a porcentagem](https://finagro.app/rendimento-de-carcaca) (calculadora): Peso vivo e carcaça viram rendimento e arrobas.
 - [Taxa de lotação: calcule UA por hectare da pastagem](https://finagro.app/taxa-de-lotacao) (calculadora): Converta cabeças e peso em UA por hectare.
-- [Calendário de vacinação bovina: obrigatórias e recomendadas](https://finagro.app/calendario-de-vacinacao-bovina) (guia): O que é obrigatório e o que é recomendação.
+- [Calendário de vacinação bovina 2027: mês a mês e por estado](https://finagro.app/calendario-de-vacinacao-bovina) (guia): O que é obrigatório e o que é recomendação.
 
 ### Leite
+- [Aplicativo para pesar gado grátis: fita, peso e GMD](https://finagro.app/aplicativo-para-pesar-gado-gratis) (calculadora): Peso pela fita e GMD na hora, sem balança.
 - [Controle leiteiro: como fazer e planilha para baixar](https://finagro.app/controle-leiteiro) (planilha): Como pesar o leite de cada vaca, com planilha.
 - [Custo do litro de leite: calcule custo e margem](https://finagro.app/custo-do-litro-de-leite) (calculadora): Some os gastos e veja o custo e a margem de cada litro.
 
@@ -117,8 +118,8 @@ Produtor rural brasileiro de qualquer tamanho: do sítio com 12 vacas de leite �
 - [Pronaf 2026: quem tem direito, linhas e juros](https://finagro.app/pronaf) (guia): Quem tem direito, linhas, juros e documentos.
 
 ### Terra e documentos
-- [Um alqueire tem quantos hectares? Tabela e calculadora](https://finagro.app/alqueire-em-hectare) (calculadora): Converta alqueire paulista, mineiro, goiano e baiano.
-- [Aplicativo para medir área rural e terreno pelo celular](https://finagro.app/aplicativo-para-medir-area-rural) (guia): Meça pasto e talhão pelo GPS do celular, até sem sinal.
+- [Um alqueire tem quantos hectares? Tabela até 1.000](https://finagro.app/alqueire-em-hectare) (calculadora): Converta alqueire paulista, mineiro, goiano e baiano.
+- [Aplicativo GPS para medir área rural grátis: 3 áreas](https://finagro.app/aplicativo-para-medir-area-rural) (guia): Meça pasto e talhão pelo GPS do celular, até sem sinal.
 - [CAF agricultura familiar: como tirar e quem tem direito](https://finagro.app/caf-agricultura-familiar) (guia): Quem tem direito ao CAF, como tirar e o que é da DAP.
 - [CAR rural: o que é, como fazer e como consultar o CAR](https://finagro.app/car-cadastro-ambiental-rural) (guia): O que é o CAR rural, como fazer e como consultar.
 - [Baixar CCIR: como emitir e pagar o certificado do Incra](https://finagro.app/ccir) (guia): Emitir o CCIR do Incra, pagar a taxa e atualizar o cadastro.

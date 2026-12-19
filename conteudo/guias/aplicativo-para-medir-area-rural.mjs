@@ -14,13 +14,14 @@ export default {
   tipo: 'guia',
   curto: 'App para medir área',
   resumo: 'Meça pasto e talhão pelo GPS do celular, até sem sinal.',
-  title: 'Aplicativo para medir área rural e terreno pelo celular',
-  description: 'Como medir terra pelo celular: o app FINAGRO mede pasto, terreno e talhão pelo GPS, por pontos ou caminhando, em m² e hectares, mesmo sem internet.',
-  h1: 'Aplicativo para medir área rural: como medir terra pelo celular',
+  title: 'Aplicativo GPS para medir área rural grátis: 3 áreas',
+  description: 'Aplicativo GPS grátis para medir terra pelo celular: pasto, terreno e talhão por pontos ou caminhando, em m² e hectares, sem internet. 3 áreas no Grátis.',
+  h1: 'Aplicativo GPS para medir área rural grátis: medir terra pelo celular',
   pergunta: 'Como medir terra pelo celular?',
   resposta: 'Para medir terra pelo celular, abra Áreas e GPS no FINAGRO, permita a localização e marque os cantos no mapa ou caminhe pela borda. Feche o polígono e a área aparece em m², hectares ou km². O plano grátis guarda 3 áreas (30 no Produtor e sem limite no Fazenda) e, no Android, o GPS mede sem internet.',
   tela: 'inicio',
-  atualizado: '2026-11-14',
+  publicado: '2026-11-14',
+  atualizado: '2026-12-19',
   secoes: [
     { h2: 'Como o GPS do celular calcula a área', blocos: [
       { p: 'O sistema global de navegação por satélite, conhecido pela sigla **GNSS**, calcula a posição do aparelho a partir de sinais de satélites. A Agência Espacial Brasileira informa que são necessários pelo menos quatro satélites visíveis para calcular os primeiros parâmetros da posição.' },

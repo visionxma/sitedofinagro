@@ -1,5 +1,6 @@
 // Consultas-alvo: "calendário de vacinação bovina", "vacinação brucelose", "vacina brucelose bezerra idade", "vacina aftosa 2026",
-// "controle de vacinas do gado", "quais vacinas o gado precisa" (colheita de 08/10/2026). Obrigação (MAPA, estados) separada de
+// "controle de vacinas do gado", "quais vacinas o gado precisa" (colheita de 08/10/2026); "calendário de vacinação bovina 2027",
+// mês a mês e por estado (estudo de queda das páginas, 18/12/2026). Obrigação (MAPA, estados) separada de
 // recomendação técnica (Embrapa); cada afirmação de regra tem trecho oficial.
 const BRU1 = 'https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/programas-de-saude-animal/pncebt/arquivos/vacinacao-contra-brucelose';
 const BRU2 = 'https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/programas-de-saude-animal/pncebt/controle-e-erradicacao-da-brucelose-e-tuberculose-pncebt';
@@ -14,6 +15,9 @@ const PR_AFTOSA = 'https://www.agricultura.pr.gov.br/Noticia/Com-o-Brasil-reconh
 const AP_RAIVA = 'https://diagro.portal.ap.gov.br/pagina/defesa-animal/raiva-dos-herbivoros';
 const PR_RAIVA = 'https://www.adapar.pr.gov.br/Noticia/Portaria-da-Adapar-estabelece-vacinacao-de-herbivoros-contra-raiva-em-30-cidades-do-Oeste';
 const EMB = 'https://old.cnpgc.embrapa.br/publicacoes/naoseriadas/cronograma.html';
+const GO = 'https://goias.gov.br/agrodefesa/wp-content/uploads/sites/49/2014/09/IN-2.2025-BRUCELOSE.pdf';
+const MG_ETAPAS = 'https://ima.mg.gov.br/noticias/2563-vacinacao-contra-a-brucelose-em-minas-primeira-etapa-garantiu-mais-de-1-3-milhao-de-bezerras-imunizadas-e-segunda-fase-ja-esta-em-curso';
+const MT = 'https://www.indea.mt.gov.br/en/w/prazo-para-vacina%C3%A7%C3%A3o-contra-brucelose-termina-no-dia-31-de-dezembro';
 
 export const provas = [
   { afirmacao: 'a vacinação contra brucelose é obrigatória em todas as fêmeas bovinas e bubalinas de 3 a 8 meses', trecho: 'É obrigatória a vacinação de todas as fêmeas bovina e bubalina, de três a oito meses de idade, contra a brucelose', url: BRU2 },
@@ -45,6 +49,13 @@ export const provas = [
   { afirmacao: 'no Paraná os municípios foram escolhidos pela quantidade de focos', trecho: 'a escolha dos municípios considera fatores como a quantidade de focos registrados nos últimos anos', url: PR_RAIVA },
   { afirmacao: 'em Minas Gerais, ao atualizar o rebanho o produtor pode informar a vacinação contra raiva dos herbívoros', trecho: 'Ao atualizar os dados de seu rebanho é possível informar se houve vacinação de bovinos, bubalinos, equídeos, caprinos e ovinos contra raiva dos herbívoros', url: 'https://www.mg.gov.br/servico/atualizar-dados-de-rebanhos' },
   { afirmacao: 'os testes do PNCEBT incluem machos de 8 meses ou mais destinados à reprodução', trecho: 'Machos com idade igual ou superior a 8 meses de idade, destinados à reprodução', url: BRU2 },
+  { afirmacao: 'em Goiás o produtor comprova à Agrodefesa a vacinação das fêmeas a cada 180 dias', trecho: 'de todas as fêmeas bovinas e bubalinas da propriedade a cada 180 dias, contados a partir da data da vacinação', url: GO },
+  { afirmacao: 'em Goiás, passados 180 dias sem comprovação, a propriedade fica bloqueada para trânsito', trecho: 'Decorrido o prazo de 180 dias da última vacinação comprovada dos animais da propriedade, a mesma será considerada inadimplente e será bloqueada para trânsito', url: GO },
+  { afirmacao: 'em Minas a vacinação corre em etapas por semestre, a primeira para bezerras de 3 a 8 meses no primeiro semestre', trecho: 'Na primeira etapa, concluída para os pecuaristas que possuíam bezerras de 3 a 8 meses de idade no primeiro semestre', url: MG_ETAPAS },
+  { afirmacao: 'em Minas, na segunda etapa, o prazo foi vacinar até 31 de dezembro e declarar ao IMA até 10 de janeiro de 2026', trecho: 'realizar a vacinação até 31 de dezembro e declarar a imunização ao IMA até 10 de janeiro de 2026', url: MG_ETAPAS },
+  { afirmacao: 'em Mato Grosso o prazo da vacinação das bezerras de três a oito meses terminou em 31 de dezembro', trecho: 'o prazo para a vacinação obrigatória contra a brucelose em bezerras de três a oito meses termina no dia 31 de dezembro', url: MT },
+  { afirmacao: 'em Mato Grosso o atestado do veterinário teve prazo até 05 de janeiro de 2026', trecho: 'O prazo final para que o produtor rural tenha o atestado de vacinação contra brucelose, emitido por médico veterinário, será até 05 de janeiro de 2026', url: MT },
+  { afirmacao: 'em Mato Grosso quem não vacina fica sujeito a multa de 01 UPF/MT por animal', trecho: 'fica sujeito a multa de 01 Unidade Padrão Fiscal (UPF/MT) por animal', url: MT },
   { afirmacao: 'a Embrapa recomenda cronograma sanitário adaptado pelo veterinário', trecho: 'É importante o acompanhamento do cronograma sanitário e reprodutivo, seguindo sempre as recomendações de um médico-veterinário que fará as adaptações necessárias', url: EMB },
   { afirmacao: 'a Embrapa recomenda duas doses de vacina contra carbúnculo sintomático, a primeira entre 4 e 6 meses', trecho: '1ª dose: 4 - 6 meses de idade. 2ª dose: 6 meses após a primeira dose Vacina contra botulismo', url: EMB },
   { afirmacao: 'a Embrapa recomenda botulismo com a primeira dose no 4º mês, a segunda 40 dias depois e repetição anual', trecho: 'Vacina contra botulismo 1ª dose: 4º mês de idade. 2ª dose: 40 dias após a primeira dose. Repetir anualmente', url: EMB },
@@ -59,15 +70,29 @@ export default {
   tipo: 'guia',
   curto: 'Vacinação bovina',
   resumo: 'O que é obrigatório e o que é recomendação.',
-  title: 'Calendário de vacinação bovina: obrigatórias e recomendadas',
-  description: 'Calendário de vacinação bovina: brucelose das 3 aos 8 meses é obrigatória, aftosa não tem mais vacina e as outras são recomendação do veterinário.',
-  h1: 'Calendário de vacinação bovina: o que é obrigatório e o que é recomendação',
+  title: 'Calendário de vacinação bovina 2027: mês a mês e por estado',
+  description: 'Calendário de vacinação bovina 2027 mês a mês: brucelose obrigatória de 3 a 8 meses, prazos do último ciclo em MG, MT e GO, aftosa sem vacina e as recomendadas.',
+  h1: 'Calendário de vacinação bovina 2027: obrigatórias, recomendadas e por estado',
   pergunta: 'Quais vacinas o gado precisa tomar?',
   resposta: 'Pela norma federal, a vacina obrigatória do gado é a de brucelose, nas bezerras de 3 a 8 meses. A aftosa não tem mais vacinação, porque o Brasil é livre da doença sem vacina. A raiva depende do estado: é obrigatória onde há foco ou portaria. As demais, como clostridioses, são recomendação do veterinário.',
   tela: 'animais',
-  atualizado: '2026-10-08',
+  publicado: '2026-10-08',
+  atualizado: '2026-12-19',
   secoes: [
-    { h2: 'O calendário em uma tabela', blocos: [
+    { h2: 'Calendário 2027 mês a mês', blocos: [
+      { p: 'A brucelose não tem um mês único no país: a bezerra entra na idade da vacina aos 3 meses e sai aos 8, então todo mês tem bezerra para vacinar. O que muda de estado para estado é o prazo para comprovar. A tabela usa os últimos prazos publicados que conferimos, do ciclo de 2025; a defesa de cada estado divulga as datas de 2027.' },
+      { tabela: { colunas: ['Quando', 'O que fazer', 'Base'], linhas: [
+        ['Todo mês', 'Vacinar contra brucelose a bezerra de 3 a 8 meses', 'IN SDA 10/2017'],
+        ['Janeiro', 'MG: declarar ao IMA as bezerras do 2º semestre. MT: atestado do veterinário. Até 10/01 em MG e 05/01 em MT (no último ciclo)', 'IMA e Indea'],
+        ['1º semestre', 'MG: 1ª etapa, para bezerras de 3 a 8 meses no semestre', 'IMA'],
+        ['A cada 180 dias', 'GO: comprovar à Agrodefesa a vacinação das fêmeas', 'IN Agrodefesa 2/2025'],
+        ['Dezembro', 'MG: fim da etapa do 2º semestre. MT: fim do prazo da vacina das bezerras de 3 a 8 meses. Nos dois, 31 de dezembro (no último ciclo)', 'IMA e Indea'],
+        ['Mês da 1ª dose', 'Raiva onde é obrigatória (no Amapá: reforço em 30 dias, depois a cada 12 meses)', 'Defesa do estado'],
+        ['60 dias antes da monta', 'IBR e BVD nas vacas', 'Recomendação (Embrapa)'],
+        ['Ano inteiro', 'Febre aftosa: sem vacina', 'Portarias MAPA 574 e 665'],
+      ], nota: 'Datas de janeiro e dezembro: notícias do IMA (MG, setembro de 2025) e do Indea (MT, dezembro de 2025). Confirme o prazo de 2027 no seu estado antes de marcar a vacina.' } },
+    ] },
+    { h2: 'Por idade: obrigatórias e recomendadas', blocos: [
       { p: 'Obrigação vem de norma do Ministério da Agricultura e do estado. Recomendação é o que a Embrapa e o veterinário indicam para proteger o rebanho. Misturar as duas é o erro mais comum, então a tabela separa.' },
       { tabela: { colunas: ['Quem e quando', 'Vacina', 'Como', 'Situação'], linhas: [
         ['Bezerra, 3 a 8 meses', 'Brucelose', 'Dose única, B19 ou RB51', 'Obrigatória'],
@@ -79,6 +104,16 @@ export default {
         ['Todos', 'Leptospirose', 'Conforme o sorotipo da região', 'Recomendação (Embrapa)'],
       ], nota: 'Obrigações: PNCEBT (Ministério da Agricultura) e defesa de cada estado. Recomendações: cronograma de referência da Embrapa Gado de Corte, que o veterinário adapta à propriedade.' } },
     ] },
+    { h2: 'Prazos de brucelose por estado', blocos: [
+      { p: 'A vacina é a mesma em todo o país. O prazo e a forma de comprovar são do estado, e só entram aqui os que lemos na fonte oficial.' },
+      { ul: [
+        '**Goiás:** a Instrução Normativa 2/2025 da Agrodefesa manda comprovar a vacinação das fêmeas a cada 180 dias, contados da data da vacina. Passados 180 dias sem comprovação, a propriedade fica bloqueada para o trânsito de bovinos e bubalinos.',
+        '**Minas Gerais:** a vacinação corre em duas etapas, uma por semestre. Na segunda etapa de 2025, o prazo foi vacinar até 31 de dezembro e declarar ao IMA até 10 de janeiro de 2026.',
+        '**Mato Grosso:** o prazo da vacina terminou em 31 de dezembro, o atestado do veterinário foi até 05 de janeiro de 2026, e quem não vacina fica sujeito a multa de 01 UPF/MT por animal.',
+        '**Santa Catarina:** só a vacina RB51 é autorizada.',
+      ] },
+      { p: 'Estado que não está na lista segue a regra federal: bezerra de 3 a 8 meses vacinada, com veterinário cadastrado. Para o prazo de comprovar, procure a defesa agropecuária do seu estado.' },
+    ] },
     { h2: 'Brucelose: a vacina obrigatória do PNCEBT', blocos: [
       { p: 'O PNCEBT (Programa Nacional de Controle e Erradicação da Brucelose e da Tuberculose) manda vacinar todas as fêmeas bovinas e bubalinas de 3 a 8 meses de idade. Macho não entra. A dose é única, com a vacina B19, e na espécie bovina ela pode ser trocada pela RB51.' },
       { ul: [
@@ -89,7 +124,7 @@ export default {
       ] },
       { p: 'Esse registro pesa na venda: a GTA de bovinos e bubalinos, para qualquer finalidade, fica condicionada à comprovação da vacinação obrigatória no estabelecimento de origem. Para o trânsito entre estados e para eventos, o programa ainda exige exames negativos. Veja o caminho em [como emitir GTA](/como-emitir-gta).' },
     ] },
-    { h2: 'Febre aftosa em 2026: não tem mais vacina', blocos: [
+    { h2: 'Febre aftosa em 2027: sem vacina', blocos: [
       { p: 'A Portaria nº 574, de 2023, do Ministério da Agricultura, suspendeu a vacinação contra a febre aftosa. Em 29 de maio de 2025, a OMSA (Organização Mundial de Saúde Animal) reconheceu o Brasil como zona livre de aftosa sem vacinação. Segundo o Ministério, cerca de 244 milhões de animais deixaram de precisar da vacina.' },
       { p: 'Nos estados reconhecidos pela Portaria nº 665, o armazenamento, a venda e o uso da vacina contra aftosa são proibidos. Com o país livre da doença sem vacinação, a campanha de vacinar contra aftosa acabou: calendário antigo que ainda traz a aftosa está desatualizado.' },
       { p: 'O fim da vacina não dispensa papel. A defesa lembra que toda movimentação de animais continua precisando da GTA e dos demais documentos sanitários, e a [declaração de rebanho](/declaracao-de-rebanho) segue obrigatória.' },
@@ -114,13 +149,13 @@ export default {
     'Cada vacina fica na ficha do animal ou do lote, com a data, para você saber o que já foi feito.',
     'O app avisa quando há bezerras na idade da vacina de brucelose sem a vacina anotada.',
     'A tela "O que vence" lista as vacinas e as declarações obrigatórias do estado do produtor, para o que ele cria.',
-    'O registro das GTAs emitidas guarda a validade e o PDF de cada guia. O app não emite a GTA nem envia nada à defesa agropecuária.',
+    'O registro das GTAs emitidas guarda o PDF de cada guia para consulta. O app não emite a GTA nem envia nada à defesa agropecuária.',
   ] },
   cta: { forte: 'Vacina anotada e bezerra na idade sem esquecimento.', texto: 'Grátis para sempre, sem cartão: vacinas sem limite e 50 animais com ficha.' },
   faqTitulo: 'Perguntas sobre vacinação do gado',
   faq: [
     ['Com que idade se vacina a bezerra contra brucelose?', 'Dos 3 aos 8 meses de idade. A vacinação é obrigatória em todas as fêmeas bovinas e bubalinas, com dose única, e quem aplica é médico-veterinário cadastrado.'],
-    ['Ainda precisa vacinar contra febre aftosa em 2026?', 'Não. A vacinação foi suspensa e o Brasil foi reconhecido, em 2025, como zona livre de aftosa sem vacinação. Nos estados da Portaria 665 a vacina é até proibida.'],
+    ['Ainda precisa vacinar contra febre aftosa em 2027?', 'Não. A vacinação foi suspensa e o Brasil foi reconhecido, em 2025, como zona livre de aftosa sem vacinação. Nos estados da Portaria 665 a vacina é até proibida.'],
     ['A vacina contra raiva é obrigatória?', 'Depende do estado e do município. Em geral é voluntária e recomendada onde há morcego hematófago, e vira obrigatória quando há foco ou quando a defesa publica portaria, como no Oeste do Paraná.'],
     ['O macho precisa tomar a vacina de brucelose?', 'Não. A vacinação obrigatória do PNCEBT é só para fêmeas bovinas e bubalinas de 3 a 8 meses. O macho entra no programa pelos exames de trânsito, quando exigidos.'],
     ['Como controlar as vacinas do rebanho?', 'Anote em cada vacina a data, o animal ou lote, o nome da vacina e a nota fiscal. Isso serve para a defesa, para a GTA e para o veterinário. Pode ser caderno, planilha ou o registro de sanidade do FINAGRO.'],
@@ -138,6 +173,9 @@ export default {
     { nome: 'Governo do Paraná, Brasil livre de aftosa e trânsito animal', url: PR_AFTOSA },
     { nome: 'DIAGRO (AP), raiva dos herbívoros', url: AP_RAIVA },
     { nome: 'Adapar (PR), vacinação contra raiva no Oeste', url: PR_RAIVA },
+    { nome: 'Agrodefesa (GO), Instrução Normativa nº 2/2025, brucelose', url: GO },
+    { nome: 'IMA (MG), etapas da vacinação contra brucelose', url: MG_ETAPAS },
+    { nome: 'Indea (MT), prazo da vacinação contra brucelose', url: MT },
     { nome: 'Embrapa Gado de Corte, cronograma sanitário e reprodutivo para bovinos de corte', url: EMB },
   ],
   relacionados: ['como-emitir-gta', 'declaracao-de-rebanho', 'rastreabilidade-bovina'],

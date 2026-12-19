@@ -81,12 +81,17 @@ ${t.linhas.map((l) => `<tr><th scope="row">${rico(l[0])}</th>${l.slice(1).map((c
 // Peças da calculadora, separadas para o molde por rota (moldes/<nome>/molde.mjs) vestir a MESMA conta com o
 // desenho da referência: o controle (input/select com data-campo), o número inicial de cada saída e o script.
 // O script só depende de [data-calc], [data-campo] e [data-saida]; o desenho em volta é livre.
+// Opcionais: `campo.virgula` (texto com teclado numérico, aceita "1,5" e "1.5"), `calc.aviso` (frase antes dos campos e
+// do número) e `calc.mensagem` (o `calcular` devolve `mensagem` e a página mostra a frase, ex.: medida fora da faixa).
+// Sem eles a página sai igual, byte a byte.
 const diaDe = (t) => Math.round(Date.parse((t === 'hoje' ? new Date().toISOString().slice(0, 10) : t) + 'T00:00:00Z') / 864e5);
 function controleCalc(f, p, extra = '') {
   return f.tipo === 'data'
     ? `<input id="${p}-${f.id}" data-campo="${f.id}" data-tipo="data" type="date" value="${f.valor === 'hoje' ? '' : esc(f.valor)}"${f.valor === 'hoje' ? ' data-hoje' : ''}${extra}>`
     : f.opcoes
     ? `<select id="${p}-${f.id}" data-campo="${f.id}"${extra}>${f.opcoes.map(([v, r]) => `<option value="${esc(v)}"${String(v) === String(f.valor) ? ' selected' : ''}>${esc(r)}</option>`).join('')}</select>`
+    : f.virgula
+    ? `<input id="${p}-${f.id}" data-campo="${f.id}" type="text" inputmode="decimal" autocomplete="off" value="${f.valor}"${extra}>`
     : `<input id="${p}-${f.id}" data-campo="${f.id}" type="number" inputmode="decimal" min="${f.min ?? 0}"${f.max != null ? ` max="${f.max}"` : ''} step="${f.passo ?? 'any'}" value="${f.valor}"${extra}>`;
 }
 function saidasCalc(c) {
@@ -106,8 +111,8 @@ function calculadora(c, slug) {
   const campo = (f) => `<div class="campo"><label for="${p}-${f.id}">${esc(f.rotulo)}</label>${controleCalc(f, p)}</div>`;
   return `<h2 id="calculadora">${esc(c.titulo)}</h2>
 <div class="calc calc--auto" role="group" aria-labelledby="calculadora" data-calc>
-  <div class="calc__campos calc__campos--auto">${c.campos.map(campo).join('')}</div>
-  <div class="calc__saida calc__saida--n${c.saidas.length}" aria-live="polite">
+  ${c.aviso ? `<p class="destaque-artigo" style="margin:0">${rico(c.aviso)}</p>\n  ` : ''}<div class="calc__campos calc__campos--auto">${c.campos.map(campo).join('')}</div>
+  ${c.mensagem ? '<p class="destaque-artigo" style="margin:0" data-calc-msg role="status" hidden></p>\n  ' : ''}<div class="calc__saida calc__saida--n${c.saidas.length}" aria-live="polite">
     ${saidasCalc(c).map((s) => `<div><b ${s.atributos}>${esc(s.inicial)}</b><span>${esc(s.rotulo)}</span></div>`).join('\n    ')}
   </div>
   ${c.nota ? `<p class="calc__nota">${rico(c.nota)}</p>` : ''}
@@ -132,7 +137,9 @@ function scriptCalc(c) {
     });
     let r = {};
     try { r = calcular(v) || {}; } catch (e) { r = {}; }
-    [].forEach.call(caixa.querySelectorAll('[data-saida]'), (b) => { b.textContent = b.dataset.formato === 'data' ? data(r[b.dataset.saida]) : fmt(r[b.dataset.saida], +b.dataset.casas, b.dataset.prefixo); });
+    [].forEach.call(caixa.querySelectorAll('[data-saida]'), (b) => { b.textContent = b.dataset.formato === 'data' ? data(r[b.dataset.saida]) : fmt(r[b.dataset.saida], +b.dataset.casas, b.dataset.prefixo); });${c.mensagem ? `
+    const msg = caixa.querySelector('[data-calc-msg]');
+    if (msg) { msg.textContent = r.mensagem || ''; msg.hidden = !r.mensagem; }` : ''}
     cabe();
   }
   // Número comprido (valor do lote em reais) encolhe até caber na caixa, sem quebrar no meio.
@@ -450,6 +457,7 @@ export async function carregarMoldes() {
 }
 
 // Escreve as páginas dos guias e o índice /guias; devolve as entradas para o sitemap, o rodapé, o JSON-LD e o llms.txt.
+// `publicado` (opcional no guia) fixa a data de publicação do JSON-LD: sem ele, `datePublished` segue `atualizado`.
 export async function montarGuias({ SITE, ATUALIZADO }) {
   const guias = await carregarGuias();
   const todos = new Map();
@@ -459,7 +467,7 @@ export async function montarGuias({ SITE, ATUALIZADO }) {
   for (const g of guias) fs.writeFileSync(path.join(RAIZ, `${g.slug}.html`), pagina(g, mapa));
   fs.writeFileSync(path.join(RAIZ, 'guias.html'), indice(mapa));
   const ordem = Object.keys(GRUPOS);
-  const entradas = guias.map((g) => ({ caminho: `/${g.slug}`, titulo: g.title, resumo: g.resumo, grupo: g.grupo, tipo: g.tipo, curto: g.curto, atualizado: g.atualizado || ATUALIZADO, guia: true }))
+  const entradas = guias.map((g) => ({ caminho: `/${g.slug}`, titulo: g.title, resumo: g.resumo, grupo: g.grupo, tipo: g.tipo, curto: g.curto, atualizado: g.atualizado || ATUALIZADO, ...(g.publicado ? { publicado: g.publicado } : {}), ...(g.calc && g.calc.nome ? { nomeCalculadora: g.calc.nome } : {}), guia: true }))
     .sort((a, b) => ordem.indexOf(a.grupo) - ordem.indexOf(b.grupo) || a.curto.localeCompare(b.curto));
   return { indice: { caminho: '/guias', titulo: 'Guias, calculadoras e modelos do produtor rural', resumo: 'Todas as páginas gratuitas do FINAGRO, por assunto.', hub: true }, guias: entradas, todos };
 }
