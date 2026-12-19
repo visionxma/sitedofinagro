@@ -42,7 +42,7 @@ export const provas = [
 export default {
   slug: 'igual-ao-nome-do-arquivo',
   grupo: 'corte',            // escolha | corte | leite | lavoura | dinheiro | terra | criacoes
-  tipo: 'calculadora',       // guia | calculadora | modelo | planilha | comparativo
+  tipo: 'calculadora',       // guia | calculadora | diagnostico | modelo | planilha | comparativo
   curto: 'Calculadora de arroba',             // até 28 caracteres: migalha, cartão do índice e "veja também"
   resumo: 'Peso vivo em arrobas e o valor do boi na hora.',   // até 60 caracteres: linha do cartão
   title: 'Calculadora de arroba do boi: peso vivo em @ e valor',   // 30 a 60 caracteres, a pesquisa principal no começo
@@ -110,6 +110,44 @@ Campo de DATA: `{ id: 'cobertura', rotulo: 'Data da cobertura', tipo: 'data', va
 `calcular` é uma função de seta PURA: usa só `v` (os campos, já como número; campo de lista com valor numérico também
 chega como número) e `Math`. Ela é copiada como texto para dentro da página, então não pode usar nada de fora. O portão
 roda os `exemplos` e reprova se a conta não bater. Rótulos com até 34 caracteres.
+
+## Diagnóstico (`diag`, com `tipo: 'diagnostico'`)
+
+Questionário que dá nota de 0 a 10, nível e as 3 prioridades. Referência: `diagnostico-de-gestao-da-fazenda.mjs`.
+Tudo roda no navegador: nada é enviado, nada de e-mail.
+
+```js
+tipo: 'diagnostico',
+diag: {
+  titulo: 'Faça o diagnóstico', aviso: 'instrução curta acima das perguntas',
+  perfil: {   // fora da nota; as duas são opcionais
+    produz: { pergunta: 'O que a fazenda produz?', opcoes: [['corte', 'Gado de corte'], ['leite', 'Gado de leite'], ['lavoura', 'Lavoura'], ['outra', 'Outra criação']],  // caixas de marcar
+      minimo: { lavoura: 'essencial' }, motivo: { lavoura: 'Com lavoura, o plano começa no Produtor: …' } },  // produção que só existe a partir de um plano (id lido de PLANOS, nunca digitado) e a frase do porquê
+    porte: { pergunta: 'Quantos animais?', opcoes: [['campo', 'Até 50'], ['essencial', '51 a 300'], ['profissional', '301 a 1.500'], ['avancado', 'Acima de 1.500']] },  // o valor é o id do plano em PLANOS
+  },
+  perguntas: [
+    { id: 'pesagem', tema: 'Pesagem e ganho de peso', pergunta: '…', opcoes: [['…', 0], ['…', 1], ['…', 2], ['…', 3]],  // 2 a 4, pontos >= 0
+      vale: ['corte'],                 // marcado o perfil SEM nenhuma destas, a pergunta já vem em "Não se aplica"
+      na: 'Não crio gado de corte',    // texto da opção "Não se aplica"; sem `na`, a pergunta vale para toda fazenda
+      custo: 'o que custa não ter', passo: 'o passo de hoje', finagro: 'como o app resolve (só o que está no ar)' },
+  ],
+  niveis: [ [0, 'Controle no começo', '…'], [3, '…', '…'], [6, '…', '…'], [8.5, 'Fazenda bem controlada', '…'] ],  // [nota a partir de, nome, texto]; o MESMO nome da tabela de níveis do texto
+  planos: [ { id: 'campo', nome, lugar: 'resultado-plano-gratis', ano, mes, preco, anual, texto, botao } ],  // preço importado de conteudo/site.mjs, nunca digitado; o ano lidera ('R$ 299 no ano', selo ao lado, '(ou R$ 29,90 por mês)'); `lugar` distinto por plano (rastreio)
+  teste: 'Toda conta nova ganha 14 dias com tudo liberado, sem cartão.',  // junto do botão do plano, à vista com qualquer porte (TESTE_DIAS de site.mjs)
+  indicar: (v) => ({ id, motivo }),  // PURA: v = { produz, porte, ordem, minimo }; plano do porte, subido pelo `minimo` da produção
+  semScript: '…',     // conta à mão que aparece em <noscript>
+  calcular: (v) => ({ nota, nivel, prioridades, valem }),
+  nota: 'o que a nota mede e o que não mede',
+  exemplos: [ { pontos: [3, 0, null, …], nota: 7.5, nivel: 2, prioridades: [5, 2, 4] } ],  // pelo menos 4, conferidos à mão; o portão roda calcular({ pontos, maximos }) e compara nota, nivel e prioridades
+}
+```
+
+`calcular` recebe `v.pontos` (um número por pergunta; `null` = "Não se aplica") e `v.maximos` (o máximo de cada uma).
+Pergunta em `null` sai da média; com todas em `null`, devolve `nota: null` e a página pede ao menos uma resposta.
+Pergunta em `null` nunca vira prioridade. Empate entre prioridades se desfaz por uma ordem fixa de importância escrita
+DENTRO de `calcular` (array `ordem` com os índices das perguntas) e repetida no texto "Como a nota é calculada".
+Os mesmos limites de nível (3 · 6 · 8,5) vão na função, na tabela do texto e em `niveis`. O portão roda os `exemplos`;
+os casos escritos à mão ficam em `scripts/diagnostico.test.mjs` (`node scripts/diagnostico.test.mjs`).
 
 ## Regras que reprovam o arquivo
 

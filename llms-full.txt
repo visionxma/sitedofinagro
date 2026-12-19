@@ -1196,8 +1196,8 @@ Endereço: https://finagro.app/guias
 FINAGRO
 Guias
 Guias, calculadoras e modelos para tocar a fazenda
-87 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
-87páginas
+88 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
+88páginas
 15calculadoras
 8modelos e planilhas
 Escolher um aplicativoGado de corteLeiteLavouraDinheiro e impostoTerra e documentosOutras criações
@@ -1259,6 +1259,7 @@ Caixa, crédito rural, nota e o que a Receita pede.
 GuiaFluxo de caixa ruralComo montar o caixa da fazenda mês a mês.
 GuiaLCDPRQuem é obrigado, o prazo e como gerar o arquivo.
 Modelo prontoContrato de safraModelo pronto e os direitos do safrista pela lei.
+DiagnósticoDiagnóstico da fazenda10 perguntas, nota de 0 a 10 e por onde começar.
 CalculadoraCalculadora de FunruralFunrural de uma venda: parcelas e total, na hora.
 GuiaGestão ruralOs quatro controles que organizam a fazenda.
 GuiaGlossário ruralTermos da pecuária, da lavoura e do dinheiro.
@@ -5358,7 +5359,7 @@ Lei 8.036/1990, FGTS, arts. 15 e 20
 Constituição Federal, art. 7º
 Veja também
 Contrato de parceria ruralCalculadora de FunruralFluxo de caixa ruralTodos os guiasDo mesmo assunto
-Gestão ruralGlossário ruralImposto de renda ruralInscrição estadualNota de produtor na BA
+Diagnóstico da fazendaGestão ruralGlossário ruralImposto de renda ruralInscrição estadual
 Nesta página
 Modelo de contrato de safra
 O que a lei diz do contrato de safra
@@ -5366,6 +5367,162 @@ Direitos do safrista no fim do contrato
 Contrato de trabalhador rural por pequeno prazo
 Safrista, diarista e empreiteiro: a diferença
 A mão de obra da safra no FINAGRO
+Perguntas frequentes
+FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
+Grátis para sempre, sem cartão
+Lote sem limite de cabeças
+14 dias com tudo liberado
+Começar grátisBaixar para iPhone
+
+
+---
+
+## Diagnóstico de gestão da fazenda: sua nota em 2 minutos
+Endereço: https://finagro.app/diagnostico-de-gestao-da-fazenda
+
+
+FINAGRO
+Guias
+Diagnóstico da fazenda
+DiagnósticoDinheiro e imposto
+Diagnóstico de gestão da fazenda: sua nota de 0 a 10 em 2 minutos
+Como saber se a minha fazenda está bem controlada?
+Responda as 10 perguntas sobre caixa, imposto, custo, estoque, equipe, pesagem, vacinas, reprodução, lotes e pasto. Cada resposta vale de 0 a 3 pontos, a pergunta que não vale para a sua fazenda sai da conta, e a página dá a nota de 0 a 10 com as 3 áreas mais fracas e o primeiro passo de cada uma.
+Atualizado em 19/12/2026
+Faça o diagnóstico: 10 perguntas
+Marque a rotina de hoje, não a que você pretende ter. A conta é feita aqui, no seu aparelho.
+Não entra na notaO que a fazenda produz?
+Marque quantas quiser. O que não for da sua fazenda já vem em Não se aplica.
+Gado de corteGado de leiteLavouraOutra criaçãoNão entra na notaQuantas cabeças a fazenda tem hoje?
+Serve só para indicar o plano que cabe.
+Até 5051 a 300301 a 1.500Acima de 1.500
+1Pesagem e ganho de pesoComo você acompanha o peso do gado?
+Não peso, avalio no olhoPeso só na hora de venderPeso o lote às vezes, sem anotar por animalPeso e anoto cada animal, com dataNão crio gado de corte
+2Custo de produçãoVocê sabe quanto custa produzir o que a fazenda vende?
+Não seiTenho uma ideia, sem conta feitaSomo as despesas do ano, sem dividirSei o custo por cabeça, arroba ou hectare
+3Vacinas e manejo sanitárioAs vacinas e os tratamentos ficam anotados, com data?
+Não anotoFica com o veterinário ou nas notas da lojaAnoto no caderno, às vezes sem dataAnoto cada vacina por animal ou lote, com dataNão crio gado
+4Nascimentos e reproduçãoVocê sabe quantas vacas pariram no ano e quais ficaram vazias?
+Não seiSei de memória, mais ou menosAnoto os nascimentos, mas não a coberturaAnoto cobertura, diagnóstico e parto de cada vacaNão tenho cria
+5Compra e venda por loteQuando vende um lote, você sabe se ele deu lucro?
+Não seiSei quanto recebi, não quanto gasteiComparo compra e venda, sem as despesas do meioSei compra, despesas e venda de cada loteNão vendo gado em lote
+6Caixa da fazenda separado do pessoalO dinheiro da fazenda fica separado do dinheiro da casa?
+Tudo junto, na mesma contaSeparo de memória, sem anotarConta separada, mas a retirada não é anotadaSeparado, com cada retirada anotada
+7Livro caixa (LCDPR) e impostoNa hora do imposto, as notas e as contas estão organizadas?
+Não sei o que preciso declararJunto as notas numa caixa e entrego ao contadorAnoto no caderno e guardo as notasTenho o livro caixa em dia, com as notas
+8Estoque de insumosVocê sabe quanto tem de sal, ração, vacina e remédio no depósito?
+Só vejo quando acabaConfiro olhando o depósitoAnoto a compra, não o usoAnoto entrada e saída de cada insumo
+9Lotação e pastoVocê sabe quantas cabeças cada pasto aguenta?
+Não seiVou pelo olho do capimSei a área, mas não conto a lotaçãoSei a área e a lotação de cada pastoNão tenho gado no pasto
+10Quem lança os dadosA equipe anota o serviço que faz na fazenda?
+A equipe não anotaAnota quando lembraA equipe me avisa e eu anoto depoisCada um anota no dia o serviço que fezTrabalho sozinho
+Sem JavaScript a nota não aparece sozinha. Faça à mão: a primeira resposta de cada pergunta vale 0, a segunda 1, a terceira 2 e a quarta 3. Some os pontos, divida por 3 vezes o número de perguntas que valem para a sua fazenda e multiplique por 10.
+Responda as 10 perguntas e a nota aparece aqui. Faltam 10.
+0de 10
+Por onde começar
+O plano que cabe na sua fazenda
+Marque lá em cima quantas cabeças a fazenda tem e o plano certo aparece aqui.
+Grátis
+Grátis para sempre, sem cartão
+1 fazenda, você e mais 1 pessoa e 50 animais com ficha, com caixa, vacinas, GTA e LCDPR.
+Começar grátis Produtor
+R$ 299 no ano pague 10, use 12 (ou R$ 29,90 por mês)
+Até 300 animais com ficha, 2 fazendas e você e mais 3 pessoas, com reprodução e estoque.
+Criar conta grátis Fazenda
+R$ 699 no ano pague 10, use 12 (ou R$ 69,90 por mês)
+Até 1.500 animais com ficha, 5 fazendas e você e mais 10 pessoas, com pesagem pela câmera.
+Criar conta grátis Grande
+R$ 1.999 no ano pague 10, use 12 (ou R$ 199,90 por mês)
+Animais com ficha sem limite, 20 fazendas e você e mais 50 pessoas, com a planilha importada por nós.
+Criar conta grátis Toda conta nova ganha 14 dias com tudo liberado, sem cartão.
+RefazerImprimir
+A nota mede a rotina de controle, não a qualidade do gado nem o lucro. Os números citados nas prioridades têm a fonte no fim da página.
+Como a nota é calculada
+Cada pergunta tem quatro respostas, da rotina sem anotação nenhuma até a rotina com tudo anotado e com data. A pior vale 0 ponto e a melhor vale 3. Com as 10 perguntas valendo, o máximo é 30 pontos.
+A nota é a soma dividida pelo máximo, vezes 10, com uma casa. Pergunta marcada como Não se aplica sai da conta: com 8 perguntas valendo, o máximo é 24, e 18 pontos dão nota 7,5.
+As 3 prioridades são as perguntas de menor ponto. No empate, vence a de mais peso no dinheiro da fazenda, nesta ordem: caixa, vacinas, resultado por lote, custo, pesagem, imposto, reprodução, estoque, pasto e equipe. Área com a melhor resposta ou fora da conta não entra.
+Pontos somadosNota
+00
+93
+155
+186
+268,7
+3010
+Com as 10 perguntas valendo: pontos somados ÷ 3, com uma casa.
+O que cada nível quer dizer
+NotaNívelO que fazer
+0 a 2,9Controle no começoCaderno do caixa e das vacinas
+3 a 5,9Controle pela metadeFechar o resultado de cada atividade
+6 a 8,4Bem encaminhadaFechar as áreas com nota baixa
+8,5 a 10Fazenda bem controladaUsar os números para decidir
+Nota baixa não quer dizer fazenda ruim. Tem fazenda de gado bom que vende bem e não anota nada: ela só não sabe de onde vem o lucro nem para onde vai. O diagnóstico olha a rotina de controle, que é o que deixa repetir o que deu certo.
+As 10 áreas que o diagnóstico olha
+Pesagem: a conta do ganho está na calculadora de GMD.
+Custo: o passo a passo no custo da arroba produzida e no custo por hectare.
+Vacinas: o mês de cada dose no calendário de vacinação.
+Reprodução: prenhez e natalidade explicadas nos índices zootécnicos.
+Lotes: compra, despesa do meio e venda do mesmo lote, na mesma conta.
+Caixa: entradas, saídas e saldo previsto no fluxo de caixa rural.
+Imposto: quem precisa do livro caixa, no guia do LCDPR.
+Estoque: o que tem no depósito antes de faltar.
+Pasto: UA por hectare na taxa de lotação.
+Equipe: o controle continua quando o dono viaja.
+Como saber se a fazenda dá lucro
+Lucro é o que sobra do que entrou depois de pagar o que saiu, no mesmo período e só da fazenda. Para o imposto de renda, a lei chama isso de resultado da atividade rural: a diferença entre as receitas recebidas e as despesas pagas no ano.
+Essa conta só fecha com três coisas anotadas: o caixa da fazenda separado do da casa, toda despesa com nota ou recibo, e toda venda com valor e data.
+Saber o total do ano ainda não diz de onde veio o lucro. O passo seguinte é dividir: custo por cabeça, custo por arroba e resultado de cada lote vendido. Com isso dá para ver qual categoria compensa e qual só ocupa pasto.
+Controle de fazenda: por onde começar
+Faça o diagnóstico acima e anote a nota e as 3 prioridades.
+Ataque a primeira prioridade ainda hoje, com o passo que a página mostra.
+Na semana seguinte, passe para a segunda. Arrumar as 10 áreas de uma vez não funciona.
+Quando o caderno ficar grande demais, leve para uma planilha de controle de gado ou para um aplicativo.
+Depois de um ou dois meses, refaça o diagnóstico e compare a nota.
+O caderno resolve no começo. Ele começa a pesar quando são vários lotes, mais de uma pessoa anotando ou mais de uma fazenda: aí o controle no celular, com a equipe lançando na hora, poupa a digitação dobrada.
+Para quem atende produtores
+Veterinário, consultor, técnico de campo e contador podem usar a página na visita, no celular do produtor ou no seu. Ela não guarda carteira de clientes: o registro é o resultado impresso ou salvo em PDF.
+Na visita: respondam juntos. As 3 prioridades viram a pauta da conversa e o que conferir na volta.
+Para guardar: toque em Imprimir no resultado e escolha salvar em PDF, junto da ficha do cliente.
+Na volta: refaçam e comparem com o PDF. A nota que sobe mostra o trabalho feito.
+Para seguir: a planilha de gestão rural organiza o que as prioridades pediram, e o guia de gestão rural explica cada controle.
+O diagnóstico é uma ferramenta de conversa. Ele não substitui a avaliação do veterinário, do agrônomo ou do contador.
+As 10 áreas no FINAGRO
+O painel se monta pelo que a fazenda cria: gado de corte, leite, aves, suínos, peixes, abelhas, horta ou grãos.
+Quem já anota em planilha importa o arquivo .xlsx ou .csv sem converter: animais, despesas, receitas e fornecedores.
+Relatórios em PDF e em planilha para levar ao contador ou ao sócio.
+No iPhone, no Android e no navegador do computador, com a mesma conta.
+Grátis para sempre com 1 fazenda e 50 animais com ficha. Conta nova ganha 14 dias com tudo liberado.
+Comece pela prioridade número 1, já no celular.
+Grátis para sempre: caixa, vacinas, LCDPR e 50 animais com ficha. Sem cartão.
+Começar grátis
+Perguntas sobre o diagnóstico da fazenda
+Como saber se a minha fazenda dá lucro?
+Some o que entrou e o que saiu da fazenda no ano, com o caixa separado do da casa. A diferença é o resultado. Para saber de onde ele vem, divida o custo pelas cabeças ou pelas arrobas produzidas e compare com o preço de venda de cada lote.
+O diagnóstico guarda ou envia minhas respostas?
+Não. A conta é feita no seu aparelho, na própria página, e nada é enviado. Ao fechar a página as respostas somem. Não pede nome, e-mail nem cadastro.
+Minha fazenda não tem gado de corte. O diagnóstico serve?
+Serve. Marque o que a fazenda produz na primeira pergunta: as perguntas que só valem para gado já vêm em Não se aplica e saem da conta. A nota sai do caixa, do imposto, do custo, do estoque e da equipe.
+Veterinário ou consultor pode aplicar o diagnóstico com o cliente?
+Pode. Respondam juntos, na visita, no celular do produtor ou no seu. A nota e as prioridades servem de pauta, e o botão Imprimir guarda o resultado em PDF para comparar depois.
+Quanto tempo leva o diagnóstico?
+São 10 perguntas de múltipla escolha, com quatro respostas cada, e duas sobre a fazenda que não entram na nota. Quem conhece a rotina responde em cerca de 2 minutos.
+Fontes
+Embrapa Gado de Corte, peso em quilogramas e em arrobas
+Ministério da Agricultura, controle e erradicação da brucelose e tuberculose (PNCEBT)
+Receita Federal, quem deve declarar o imposto de renda
+Receita Federal, orientação tributária da atividade rural (LCDPR)
+Lei 8.023/1990, resultado da atividade rural
+Veja também
+Gestão ruralFluxo de caixa ruralÍndices zootécnicosTodos os guiasDo mesmo assunto
+Calculadora de FunruralGlossário ruralImposto de renda ruralInscrição estadualNota de produtor na BA
+Nesta página
+Faça o diagnóstico: 10 perguntas
+Como a nota é calculada
+O que cada nível quer dizer
+As 10 áreas que o diagnóstico olha
+Como saber se a fazenda dá lucro
+Controle de fazenda: por onde começar
+Para quem atende produtores
+As 10 áreas no FINAGRO
 Perguntas frequentes
 FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
 Grátis para sempre, sem cartão
@@ -6646,7 +6803,7 @@ Secretaria da Fazenda de Minas Gerais, NFF do produtor rural
 Veja também
 GTACalculadora de FunruralFluxo de caixa ruralTodos os guiasPor estado
 Nota de produtor na BANota de produtor no DFNota de produtor no ESNota de produtor em GONota de produtor em MGNota de produtor no PRNota de produtor no RSNota de produtor em SCNota de produtor em SPDo mesmo assunto
-Planilha de gestão ruralPronaf 2026LCDPRContrato de safraGestão rural
+Planilha de gestão ruralPronaf 2026LCDPRContrato de safraDiagnóstico da fazenda
 Nesta página
 O talão de papel acabou: desde quando e para quem
 O que é a nota fiscal de produtor rural eletrônica
@@ -6753,7 +6910,7 @@ Embrapa, análise dos custos de produção na atividade leiteira brasileira
 Embrapa, coeficientes técnicos e custo de produção do leite
 Veja também
 Fluxo de caixa ruralGestão ruralCusto por hectareTodos os guiasDo mesmo assunto
-Pronaf 2026LCDPRContrato de safraCalculadora de FunruralGlossário rural
+Pronaf 2026LCDPRContrato de safraDiagnóstico da fazendaCalculadora de Funrural
 Nesta página
 Planilha de gestão rural para baixar: despesas e receitas
 Categorias que valem a pena
@@ -6852,7 +7009,7 @@ gov.br, como se cadastrar no CAF
 Lei 11.326/2006, agricultura familiar (Planalto)
 Veja também
 CAF da agricultura familiarFluxo de caixa ruralCusto por hectareTodos os guiasDo mesmo assunto
-LCDPRContrato de safraCalculadora de FunruralGestão ruralGlossário rural
+LCDPRContrato de safraDiagnóstico da fazendaCalculadora de FunruralGestão rural
 Nesta página
 Quem tem direito ao Pronaf
 Plano Safra 2026/2027: as linhas, os limites e os juros
