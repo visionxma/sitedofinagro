@@ -1,0 +1,67 @@
+[
+  {
+    "idx": 0,
+    "papel": "conteudo",
+    "tag": "div",
+    "id": "",
+    "classe": "eryz31s3 MuiBox-root css-1beh4vp",
+    "y": 463,
+    "altura": 86,
+    "fundo": "rgb(247, 249, 255)",
+    "imagemDeFundo": "",
+    "padding": "0px / 0px",
+    "titulos": [
+      "H1: Cattle per Acre Calculator"
+    ],
+    "imagens": 0,
+    "botoes": []
+  },
+  {
+    "idx": 1,
+    "papel": "conteudo",
+    "tag": "div",
+    "id": "",
+    "classe": "eryz31s4 MuiBox-root css-1n1w40m",
+    "y": 463,
+    "altura": 5120,
+    "fundo": "rgb(247, 249, 255)",
+    "imagemDeFundo": "",
+    "padding": "0px / 0px",
+    "titulos": [
+      "H2: Results"
+    ],
+    "imagens": 43,
+    "botoes": [
+      "Share result",
+      "Reload calculator",
+      "Clear all changes"
+    ]
+  },
+  {
+    "idx": 2,
+    "papel": "conteudo",
+    "tag": "div",
+    "id": "",
+    "classe": "eryz31s1 MuiBox-root css-16y7a9u",
+    "y": 549,
+    "altura": 5034,
+    "fundo": "rgb(247, 249, 255)",
+    "imagemDeFundo": "",
+    "padding": "0px / 0px",
+    "titulos": [
+      "H3: Based on 2 sources",
+      "H2: The animal unit — how many acres does a cow need?",
+      "H2: How much land does a cow need?",
+      "H2: How to use cattle per acre calculator?",
+      "H2: How many acres do you need per cow? A sample computation",
+      "H2: Tame pasture condition classes explanations"
+    ],
+    "imagens": 15,
+    "botoes": [
+      "59",
+      "",
+      "",
+      ""
+    ]
+  }
+]
