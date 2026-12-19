@@ -356,7 +356,7 @@ function jsonld(p, html, titulo, descricao) {
     // A página da entidade é de onde buscador e assistente tiram o que o FINAGRO é e quanto custa.
     if (pagina === '/o-que-e-o-finagro') grafo.push(app);
     // Calculadora de uso livre na página: aplicação da web, gratuita.
-    if (p.tipo === 'calculadora') grafo.push({ '@type': 'WebApplication', '@id': `${url}#calculadora`, name: p.curto, url, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Qualquer navegador', inLanguage: 'pt-BR',
+    if (p.tipo === 'calculadora') grafo.push({ '@type': 'WebApplication', '@id': `${url}#calculadora`, name: p.nomeCalculadora || p.curto, url, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Qualquer navegador', inLanguage: 'pt-BR',
       isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0.00', priceCurrency: 'BRL' }, publisher: { '@id': ORG_ID } });
   }
   if (lista.length) grafo.push({ '@type': 'FAQPage', mainEntity: lista.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
