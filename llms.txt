@@ -101,7 +101,7 @@ Produtor rural brasileiro de qualquer tamanho: do sítio com 12 vacas de leite �
 ### Dinheiro e imposto
 - [Funrural 2026: valor, cálculo e desconto na venda](https://finagro.app/funrural) (calculadora): Funrural de uma venda: parcelas e total, na hora.
 - [Contrato de safra: modelo pronto e direitos do safrista](https://finagro.app/contrato-de-safra) (modelo pronto): Modelo pronto e os direitos do safrista pela lei.
-- [Diagnóstico de gestão da fazenda: sua nota em 2 minutos](https://finagro.app/diagnostico-de-gestao-da-fazenda) (calculadora): 10 perguntas, nota de 0 a 10 e por onde começar.
+- [Diagnóstico de gestão da fazenda: sua nota em 2 minutos](https://finagro.app/diagnostico-de-gestao-da-fazenda) (diagnóstico): 10 perguntas, nota de 0 a 10 e por onde começar.
 - [Gestão rural: por onde começar a organizar a fazenda](https://finagro.app/gestao-rural) (guia): Os quatro controles que organizam a fazenda.
 - [Glossário rural: termos da pecuária e da lavoura](https://finagro.app/glossario-rural) (guia): Termos da pecuária, da lavoura e do dinheiro.
 - [Imposto de renda do produtor rural 2026: quem declara](https://finagro.app/imposto-de-renda-produtor-rural) (guia): Quem declara, como apurar e o que guardar.

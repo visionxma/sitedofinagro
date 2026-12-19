@@ -195,6 +195,7 @@ async function confere(arquivo) {
   if (totalPalavras < 420) falha(`texto curto: cerca de ${totalPalavras} palavras (pelo menos 420; bom a partir de 600)`);
   // ── calculadora ──
   if (g.tipo === 'calculadora' && !g.calc && !g.diag) falha('tipo calculadora sem o campo `calc` (ou `diag`)');
+  if (g.tipo === 'diagnostico' && !g.diag) falha('tipo diagnostico sem o campo `diag`');
   // ── diagnóstico de múltipla escolha (19/12/2026) ──
   if (g.diag) {
     const d = g.diag;

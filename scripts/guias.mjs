@@ -23,7 +23,7 @@ export const GRUPOS = {
   terra: ['Terra e documentos', 'Medidas agrárias, cadastros e contratos do imóvel rural.'],
   criacoes: ['Outras criações', 'Búfalos, ovelhas, cabras, aves, suínos, peixes e abelhas.'],
 };
-export const TIPOS = { guia: 'Guia', calculadora: 'Calculadora', modelo: 'Modelo pronto', planilha: 'Planilha', comparativo: 'Comparativo' };
+export const TIPOS = { guia: 'Guia', calculadora: 'Calculadora', diagnostico: 'Diagnóstico', modelo: 'Modelo pronto', planilha: 'Planilha', comparativo: 'Comparativo' };
 // Telas reais do app (montagem de demonstração) que podem ir no celular do topo, com o texto alternativo conferido.
 export const TELAS = {
   inicio: 'Tela inicial do FINAGRO: atalhos de Propriedades, Animais, Lotes, Despesas, Receitas, Contas, Mão de obra, Áreas e GPS e FINAGRO AI',
@@ -166,53 +166,69 @@ function scriptCalc(c) {
 function diagnostico(d, slug) {
   const p = `d-${slug.slice(0, 18)}`;
   const n = d.perguntas.length;
-  const dados = JSON.stringify({ niveis: d.niveis.map(([, nome, texto]) => [nome, texto]), perguntas: d.perguntas.map((q) => [q.tema, q.custo, q.passo, q.finagro]) }).replace(/</g, '\\u003c');
+  const maxDe = (q) => Math.max(...q.opcoes.map((o) => o[1]));
+  const dados = JSON.stringify({ niveis: d.niveis.map(([, nome, texto]) => [nome, texto]), perguntas: d.perguntas.map((q) => [q.tema, q.custo, q.passo, q.finagro, q.vale || null]) }).replace(/</g, '\\u003c');
   const pergunta = (q, k) => `<li class="diag__q"><fieldset><legend><span class="diag__num" aria-hidden="true">${k + 1}</span><span class="diag__tema">${esc(q.tema)}</span><span class="diag__texto">${esc(q.pergunta)}</span></legend>
-      <div class="diag__opcoes diag__opcoes--n${q.opcoes.length}">${q.opcoes.map(([rotulo, pontos], j) => `<label class="diag__op"><input type="radio" name="${p}-${q.id}" value="${pontos}" data-max="${Math.max(...q.opcoes.map((o) => o[1]))}"${j === 0 ? ' required' : ''}><span>${esc(rotulo)}</span></label>`).join('')}</div></fieldset></li>`;
+      <div class="diag__opcoes diag__opcoes--n${q.opcoes.length}">${q.opcoes.map(([rotulo, pontos]) => `<label class="diag__op"><input type="radio" name="${p}-${q.id}" value="${pontos}" data-max="${maxDe(q)}"><span>${esc(rotulo)}</span></label>`).join('')}${q.na ? `<label class="diag__op diag__op--na"><input type="radio" name="${p}-${q.id}" value="na" data-max="${maxDe(q)}"><span>${esc(q.na)}</span></label>` : ''}</div></fieldset></li>`;
+  // Perguntas de perfil: não entram na nota (checkbox da produção, rádio do porte).
+  const perfil = (chave, q, tipo) => `<fieldset class="diag__pf" data-diag-${chave}><legend><span class="diag__tema">Não entra na nota</span><span class="diag__texto">${esc(q.pergunta)}</span></legend>
+      ${q.dica ? `<p class="diag__dica">${esc(q.dica)}</p>` : ''}<div class="diag__opcoes">${q.opcoes.map(([valor, rotulo]) => `<label class="diag__op"><input type="${tipo}" name="${p}-${chave}" value="${esc(valor)}"><span>${esc(rotulo)}</span></label>`).join('')}</div></fieldset>`;
+  const planos = (d.planos || []).map((pl) => `<div class="diag__plano" data-diag-plano="${esc(pl.id)}" hidden><p class="diag__plano-nome"><strong>${esc(pl.nome)}</strong>${pl.anual ? '<span class="diag__selo">pague 10, use 12</span>' : ''}</p><p class="diag__plano-preco">${esc(pl.preco)}</p><p>${esc(pl.texto)}</p><a class="botao botao--cheio" href="${APP}" data-lugar="${esc(pl.lugar)}">${esc(pl.botao)} ${seta}</a></div>`).join('');
   return `<h2 id="diagnostico">${esc(d.titulo)}</h2>
 <form class="diag" data-diag aria-labelledby="diagnostico" novalidate>
   ${d.aviso ? `<p class="diag__aviso">${rico(d.aviso)}</p>` : ''}
+  ${d.perfil ? `<div class="diag__perfil">${d.perfil.produz ? perfil('produz', d.perfil.produz, 'checkbox') : ''}${d.perfil.porte ? perfil('porte', d.perfil.porte, 'radio') : ''}</div>` : ''}
   <ol class="diag__lista">
     ${d.perguntas.map(pergunta).join('\n    ')}
   </ol>
+  ${d.semScript ? `<noscript><p class="diag__semjs">${rico(d.semScript)}</p></noscript>` : ''}
   <div class="diag__resultado" id="diagnostico-resultado">
-    <p class="diag__falta" data-diag-falta aria-live="polite">Responda as ${n} perguntas e a nota aparece aqui. Faltam ${n}.</p>
+    <p class="diag__falta" data-diag-falta>Responda as ${n} perguntas e a nota aparece aqui. Faltam ${n}.</p>
+    <p class="diag__voz" data-diag-voz aria-live="polite" aria-atomic="true"></p>
     <div class="diag__pronto" data-diag-pronto hidden>
       <div class="diag__placar"><p class="diag__nota"><b data-diag-nota>0</b><span>de 10</span></p><div><strong data-diag-nivel></strong><p data-diag-nivel-texto></p></div></div>
       <h3 class="diag__h3" data-diag-titulo-prio>Por onde começar</h3>
       <ol class="diag__prio" data-diag-prio></ol>
-      <div class="diag__acoes"><a class="botao botao--cheio" href="${APP}" data-lugar="diagnostico-resultado">Começar grátis ${seta}</a><button class="botao botao--linha" type="reset">Refazer</button></div>
+      ${planos ? `<div class="diag__planos"><h3 class="diag__h3">O plano que cabe na sua fazenda</h3><p class="diag__dica" data-diag-sem-porte>Marque lá em cima quantas cabeças a fazenda tem e o plano certo aparece aqui. Toda conta nova ganha 14 dias com tudo liberado.</p>${planos}</div>` : `<div class="diag__acoes"><a class="botao botao--cheio" href="${APP}" data-lugar="diagnostico-resultado">Começar grátis ${seta}</a></div>`}
+      <div class="diag__acoes"><button class="botao botao--linha" type="reset">Refazer</button><button class="botao botao--linha" type="button" data-diag-imprimir>Imprimir</button></div>
       ${d.nota ? `<p class="diag__rodape">${rico(d.nota)}</p>` : ''}
     </div>
   </div>
 </form>
 <style>
 .diag { display: grid; gap: 1rem; margin-top: 1rem; }
-.diag__aviso { margin: 0; font-size: var(--t-peq); color: var(--tinta-2); }
+.diag__aviso, .diag__semjs { margin: 0; font-size: var(--t-peq); color: var(--tinta-2); }
+.diag__perfil { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; }
 .diag__lista { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; counter-reset: none; }
 .artigo__corpo .diag__lista > li.diag__q { margin: 0; padding: 0; counter-increment: none; }
 .artigo__corpo .diag__lista > li.diag__q::before, .diag__q::marker { content: none; }
 .diag fieldset { min-width: 0; margin: 0; padding: 1rem; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--superficie); box-shadow: var(--sombra-1); transition: border-color .2s var(--saida); }
-.diag__q:has(input:checked) fieldset { border-color: rgb(5 131 1 / .45); }
+.diag__q:has(input:checked) fieldset, .diag__pf:has(input:checked) { border-color: rgb(5 131 1 / .45); }
 .diag legend { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: .6rem; float: left; width: 100%; margin-bottom: .75rem; padding: 0; }
+.diag__pf legend { grid-template-columns: minmax(0, 1fr); margin-bottom: .5rem; }
 .diag legend + * { clear: both; }
 .diag__num { grid-row: span 2; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--verde-botao); color: #fff; font: 700 .9375rem/1 var(--f-titulo); }
 .diag__q:has(input:checked) .diag__num { background: var(--verde-fundo); }
 .diag__tema { font-size: .875rem; font-weight: 700; color: var(--verde-botao); line-height: 1.3; }
+.diag__pf .diag__tema { color: var(--tinta-2); }
 .diag__texto { font: 700 var(--t-h3)/1.25 var(--f-titulo); color: var(--tinta); }
+.diag__dica { margin: 0 0 .6rem; font-size: 1rem; line-height: 1.4; color: var(--tinta-2); }
 .diag__opcoes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
 .diag__opcoes--n3 { grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 40rem) { .diag__opcoes--n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .diag__op { position: relative; display: flex; align-items: center; gap: .55rem; min-height: 3rem; padding: .6rem .7rem; border: 1.5px solid var(--linha); border-radius: .875rem; background: var(--papel); color: var(--tinta); font-size: 1rem; line-height: 1.3; cursor: pointer; transition: border-color .18s var(--saida), background-color .18s var(--saida), transform .14s var(--saida); }
+.diag__op--na { grid-column: 1 / -1; min-height: 2.75rem; padding-block: .45rem; border-style: dashed; background: transparent; color: var(--tinta-2); }
 .diag__op span { min-width: 0; overflow-wrap: break-word; }
 .diag__op input { flex: none; width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--verde-botao); }
 .diag__op:has(input:checked) { border-color: var(--verde-botao); background: var(--verde-claro); font-weight: 600; }
+.diag__op--na:has(input:checked) { border-style: solid; color: var(--tinta); }
 .diag__op:has(input:focus-visible) { outline: 3px solid rgb(0 166 0 / .45); outline-offset: 2px; }
 .diag__op:active { transform: scale(.98); }
 @media (hover: hover) and (pointer: fine) { .diag__op:hover { border-color: var(--verde); } }
 .diag__resultado { padding: 1.25rem; border-radius: var(--raio); background: var(--superficie); border: 1px solid var(--linha); box-shadow: var(--sombra-2); scroll-margin-top: calc(var(--topo-h) + 1rem); }
 .diag__falta { margin: 0; font-weight: 600; color: var(--tinta-2); }
-.diag__pronto { display: grid; gap: 1rem; }
+.diag__voz { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.diag__pronto { display: grid; gap: 1rem; margin-top: 1rem; }
 .diag__pronto[hidden] { display: none; }
 .diag__placar { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1rem; align-items: center; }
 .artigo__corpo .diag__nota { display: grid; justify-items: center; align-content: center; gap: .2rem; min-width: 6.5rem; margin: 0; padding: .9rem 1rem; border-radius: .875rem; background: var(--verde-botao); color: #fff; }
@@ -227,11 +243,23 @@ function diagnostico(d, slug) {
 .diag__prio strong { font: 700 1.0625rem/1.3 var(--f-titulo); color: var(--tinta); }
 .diag__prio p { margin: 0; font-size: 1rem; line-height: 1.45; color: var(--tinta-2); }
 .diag__prio b { color: var(--tinta); }
+.diag__planos { display: grid; gap: .6rem; }
+.diag__planos .diag__dica { margin: 0; }
+.diag__plano { display: grid; gap: .4rem; padding: 1rem; border-radius: .875rem; border: 1.5px solid var(--verde-botao); background: var(--verde-claro); }
+.diag__plano[hidden] { display: none; }
+.diag__plano p { margin: 0; font-size: 1rem; line-height: 1.45; color: var(--tinta-2); }
+.diag__plano-nome { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.diag__plano-nome strong { font: 700 var(--t-h3)/1.2 var(--f-titulo); color: var(--tinta); }
+.diag__selo { padding: .2rem .6rem; border-radius: 999px; background: var(--verde-botao); color: #fff; font-size: .875rem; font-weight: 700; }
+.artigo__corpo .diag__plano-preco { font-weight: 700; color: var(--tinta); }
+.diag__plano .botao { justify-content: center; min-height: 3rem; margin-top: .3rem; }
 .diag__acoes { display: flex; flex-wrap: wrap; gap: .5rem; }
-.diag__acoes > * { flex: 1 1 9rem; justify-content: center; min-height: 3rem; }
+.diag__acoes > * { flex: 1 1 8rem; justify-content: center; min-height: 3rem; }
 .diag__rodape { margin: 0; font-size: var(--t-peq); color: var(--tinta-3); }
+@media (min-width: 48rem) { .diag__perfil { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: no-preference) { .diag__pronto:not([hidden]) { animation: diag-entra .4s var(--saida) both; } }
 @keyframes diag-entra { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media print { body * { visibility: hidden; } .diag__resultado, .diag__resultado * { visibility: visible; } .diag__resultado { position: absolute; inset: 0 0 auto; box-shadow: none; } .diag__acoes, .diag__plano .botao { display: none; } }
 </style>
 <script>
 (() => {
@@ -240,19 +268,49 @@ function diagnostico(d, slug) {
   const caixa = document.querySelector('[data-diag]');
   if (!caixa) return;
   const grupos = [].slice.call(caixa.querySelectorAll('.diag__q'));
-  const falta = caixa.querySelector('[data-diag-falta]'), pronto = caixa.querySelector('[data-diag-pronto]');
+  const falta = caixa.querySelector('[data-diag-falta]'), pronto = caixa.querySelector('[data-diag-pronto]'), voz = caixa.querySelector('[data-diag-voz]');
+  const auto = new Set();
   const el = (tag, texto, classe) => { const e = document.createElement(tag); if (texto) e.textContent = texto; if (classe) e.className = classe; return e; };
   const linha = (rotulo, texto) => { const p = el('p'); p.appendChild(el('b', rotulo + ': ')); p.appendChild(document.createTextNode(texto)); return p; };
-  function roda() {
+  // A produção marcada põe em "Não se aplica" a pergunta de outra criação que a pessoa ainda não respondeu, e tira de
+  // volta o que ela mesma pôs quando a criação passa a valer. Resposta dada à mão nunca é trocada.
+  function producao() {
+    const marcadas = [].slice.call(caixa.querySelectorAll('[data-diag-produz] input:checked')).map((i) => i.value);
+    grupos.forEach((g, i) => {
+      const vale = dados.perguntas[i][4], na = g.querySelector('input[value="na"]');
+      if (!vale || !na) return;
+      const aplica = !marcadas.length || vale.some((v) => marcadas.indexOf(v) >= 0);
+      if (!aplica && !g.querySelector('input:checked')) { na.checked = true; auto.add(i); }
+      else if (aplica && auto.has(i)) { if (na.checked) na.checked = false; auto.delete(i); }
+    });
+  }
+  function plano() {
+    const porte = caixa.querySelector('[data-diag-porte] input:checked'), escolhido = porte ? porte.value : 'campo';
+    [].forEach.call(caixa.querySelectorAll('[data-diag-plano]'), (b) => { b.hidden = b.getAttribute('data-diag-plano') !== escolhido; });
+    const aviso = caixa.querySelector('[data-diag-sem-porte]');
+    if (aviso) aviso.hidden = !!porte;
+  }
+  function roda(ev) {
+    const alvo = ev && ev.target;
+    if (alvo && alvo.closest) {
+      if (alvo.closest('[data-diag-produz]')) producao();
+      else { const g = alvo.closest('.diag__q'); if (g) auto.delete(grupos.indexOf(g)); }
+    }
+    plano();
     const pontos = [], maximos = [];
-    grupos.forEach((g) => { const m = g.querySelector('input:checked'); pontos.push(m ? Number(m.value) : NaN); maximos.push(Number(g.querySelector('input').dataset.max)); });
-    const faltam = pontos.filter((x) => isNaN(x)).length;
+    grupos.forEach((g) => { const m = g.querySelector('input:checked'); pontos.push(!m ? NaN : m.value === 'na' ? null : Number(m.value)); maximos.push(Number(g.querySelector('input').dataset.max)); });
+    const faltam = pontos.filter((x) => typeof x === 'number' && isNaN(x)).length;
     if (faltam) {
       falta.textContent = faltam === pontos.length ? 'Responda as ' + pontos.length + ' perguntas e a nota aparece aqui. Faltam ' + faltam + '.' : 'Falta' + (faltam > 1 ? 'm ' + faltam + ' perguntas' : ' 1 pergunta') + ' para a nota.';
       pronto.hidden = true; return;
     }
     const r = calcular({ pontos, maximos });
-    caixa.querySelector('[data-diag-nota]').textContent = r.nota.toLocaleString('pt-BR', { minimumFractionDigits: r.nota % 1 ? 1 : 0, maximumFractionDigits: 1 });
+    if (r.nota === null) {
+      falta.textContent = 'Todas estão em Não se aplica. Responda ao menos uma pergunta da rotina da fazenda para ver a nota.';
+      voz.textContent = falta.textContent; pronto.hidden = true; return;
+    }
+    const notaTexto = r.nota.toLocaleString('pt-BR', { minimumFractionDigits: r.nota % 1 ? 1 : 0, maximumFractionDigits: 1 });
+    caixa.querySelector('[data-diag-nota]').textContent = notaTexto;
     caixa.querySelector('[data-diag-nivel]').textContent = dados.niveis[r.nivel][0];
     caixa.querySelector('[data-diag-nivel-texto]').textContent = dados.niveis[r.nivel][1];
     const lista = caixa.querySelector('[data-diag-prio]');
@@ -266,11 +324,14 @@ function diagnostico(d, slug) {
       li.appendChild(linha('No FINAGRO', q[3]));
       lista.appendChild(li);
     });
-    falta.textContent = 'As ' + pontos.length + ' respondidas. Mude qualquer resposta e a nota se refaz na hora.';
+    falta.textContent = (r.valem === pontos.length ? 'As ' + pontos.length + ' respondidas.' : r.valem + ' de ' + pontos.length + ' perguntas valem para a sua fazenda.') + ' Mude qualquer resposta e a nota se refaz na hora.';
+    voz.textContent = 'Nota ' + notaTexto + ' de 10: ' + dados.niveis[r.nivel][0] + '. ' + (r.prioridades.length ? 'Prioridades: ' + r.prioridades.map((i, k) => (k + 1) + ', ' + dados.perguntas[i][0]).join('; ') + '.' : 'Nenhuma prioridade.');
     pronto.hidden = false;
   }
   caixa.addEventListener('change', roda);
-  caixa.addEventListener('reset', () => setTimeout(() => { roda(); grupos[0].querySelector('input').focus(); }, 0));
+  caixa.addEventListener('reset', () => setTimeout(() => { auto.clear(); voz.textContent = ''; roda(); (caixa.querySelector('.diag__perfil input') || grupos[0].querySelector('input')).focus(); }, 0));
+  const imprimir = caixa.querySelector('[data-diag-imprimir]');
+  if (imprimir) imprimir.addEventListener('click', () => window.print());
   roda();
 })();
 </script>`;
