@@ -83,7 +83,7 @@ conferir(planos.find((p) => p.nome === 'Fazenda').preco === 'R$ 69,90 por mês, 
 conferir(planos.find((p) => p.nome === 'Grande').preco === 'R$ 199,90 por mês, ou R$ 1.999 no ano', 'preço do Grande');
 conferir(planos.filter((p) => p.anual).map((p) => p.nome).join() === 'Produtor,Fazenda,Grande', '"pague 10, use 12" só nos pagos');
 conferir(PLANOS.every((p) => !p.mes || p.ano === p.mes * 10), 'anual da página de planos = 10 meses');
-conferir(igual(planos.map((p) => p.lugar), ['diagnostico-resultado-gratis', 'diagnostico-resultado-produtor', 'diagnostico-resultado-fazenda', 'diagnostico-resultado-grande']), 'lugar do rastreio por faixa');
+conferir(igual(planos.map((p) => p.lugar), ['resultado-plano-gratis', 'resultado-plano-produtor', 'resultado-plano-fazenda', 'resultado-plano-grande']), 'lugar do rastreio por faixa');
 conferir(igual(perfil.produz.opcoes.map((o) => o[0]), ['corte', 'leite', 'lavoura', 'outra']), 'o que a fazenda produz: 4 opções');
 
 // ---------- 4) página gerada ----------
@@ -97,6 +97,8 @@ if (fs.existsSync(html)) {
   conferir((form.match(/value="na"/g) || []).length === perguntas.filter((q) => q.na).length, 'Não se aplica nas perguntas que têm');
   conferir((form.match(/type="checkbox"/g) || []).length === 4 && (form.match(/name="d-[^"]+-porte"/g) || []).length === 4, 'perfil: 4 produções e 4 faixas');
   for (const p of planos) conferir(new RegExp(`<a [^>]*href="https://app\\.finagro\\.app/[^"]*src=[^"]*"[^>]*data-lugar="${p.lugar}"|<a [^>]*data-lugar="${p.lugar}"[^>]*href="https://app\\.finagro\\.app/[^"]*src=`).test(h), `botão do plano ${p.nome} com rastreio (${p.lugar})`);
+  // o rastreio corta o lugar em 26 caracteres: o lugar inteiro tem de chegar ao src, senão o painel mistura os planos
+  for (const p of planos) conferir(p.lugar.length <= 26 && h.includes(`src=diagnostico-de-gestao-da-fazenda:${p.lugar}&`), `lugar inteiro no src: ${p.lugar}`);
   conferir(h.indexOf('data-diag-prio') < h.indexOf('O plano que cabe na sua fazenda'), 'o plano vem DEPOIS das prioridades');
   conferir(/data-diag-voz aria-live="polite"/.test(h) && /voz\.textContent = 'Nota '/.test(h), 'leitor de tela recebe nota, nível e prioridades');
   conferir(/<noscript><p class="diag__semjs">/.test(h), 'noscript ensina a conta à mão');

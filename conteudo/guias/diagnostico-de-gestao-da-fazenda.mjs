@@ -59,10 +59,10 @@ export default {
         opcoes: [['campo', 'Até 50'], ['essencial', '51 a 300'], ['profissional', '301 a 1.500'], ['avancado', 'Acima de 1.500']] },
     },
     planos: [
-      plano('campo', 'diagnostico-resultado-gratis', '1 fazenda, você e mais 1 pessoa e 50 animais com ficha, com caixa, vacinas, GTA e LCDPR.'),
-      plano('essencial', 'diagnostico-resultado-produtor', 'Até 300 animais com ficha, 2 fazendas e você e mais 3 pessoas, com reprodução e estoque.'),
-      plano('profissional', 'diagnostico-resultado-fazenda', 'Até 1.500 animais com ficha, 5 fazendas e você e mais 10 pessoas, com pesagem pela câmera.'),
-      plano('avancado', 'diagnostico-resultado-grande', 'Animais com ficha sem limite, 20 fazendas e você e mais 50 pessoas, com a planilha importada por nós.'),
+      plano('campo', 'resultado-plano-gratis', '1 fazenda, você e mais 1 pessoa e 50 animais com ficha, com caixa, vacinas, GTA e LCDPR.'),
+      plano('essencial', 'resultado-plano-produtor', 'Até 300 animais com ficha, 2 fazendas e você e mais 3 pessoas, com reprodução e estoque.'),
+      plano('profissional', 'resultado-plano-fazenda', 'Até 1.500 animais com ficha, 5 fazendas e você e mais 10 pessoas, com pesagem pela câmera.'),
+      plano('avancado', 'resultado-plano-grande', 'Animais com ficha sem limite, 20 fazendas e você e mais 50 pessoas, com a planilha importada por nós.'),
     ],
     semScript: 'Sem JavaScript a nota não aparece sozinha. Faça à mão: a primeira resposta de cada pergunta vale 0, a segunda 1, a terceira 2 e a quarta 3. Some os pontos, divida por 3 vezes o número de perguntas que valem para a sua fazenda e multiplique por 10.',
     perguntas: [

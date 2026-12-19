@@ -197,7 +197,7 @@ function diagnostico(d, slug) {
 </form>
 <style>
 .diag { display: grid; gap: 1rem; margin-top: 1rem; }
-.diag__aviso, .diag__semjs { margin: 0; font-size: var(--t-peq); color: var(--tinta-2); }
+.diag__aviso, .diag__semjs { margin: 0; font-size: 1rem; color: var(--tinta-2); }
 .diag__perfil { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; }
 .diag__lista { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; counter-reset: none; }
 .artigo__corpo .diag__lista > li.diag__q { margin: 0; padding: 0; counter-increment: none; }
@@ -207,9 +207,9 @@ function diagnostico(d, slug) {
 .diag legend { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: .6rem; float: left; width: 100%; margin-bottom: .75rem; padding: 0; }
 .diag__pf legend { grid-template-columns: minmax(0, 1fr); margin-bottom: .5rem; }
 .diag legend + * { clear: both; }
-.diag__num { grid-row: span 2; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--verde-botao); color: #fff; font: 700 .9375rem/1 var(--f-titulo); }
+.diag__num { grid-row: span 2; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--verde-botao); color: #fff; font: 700 1rem/1 var(--f-titulo); }
 .diag__q:has(input:checked) .diag__num { background: var(--verde-fundo); }
-.diag__tema { font-size: .875rem; font-weight: 700; color: var(--verde-botao); line-height: 1.3; }
+.diag__tema { font-size: 1rem; font-weight: 700; color: var(--verde-botao); line-height: 1.3; }
 .diag__pf .diag__tema { color: var(--tinta-2); }
 .diag__texto { font: 700 var(--t-h3)/1.25 var(--f-titulo); color: var(--tinta); }
 .diag__dica { margin: 0 0 .6rem; font-size: 1rem; line-height: 1.4; color: var(--tinta-2); }
@@ -250,7 +250,7 @@ function diagnostico(d, slug) {
 .diag__plano p { margin: 0; font-size: 1rem; line-height: 1.45; color: var(--tinta-2); }
 .diag__plano-nome { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
 .diag__plano-nome strong { font: 700 var(--t-h3)/1.2 var(--f-titulo); color: var(--tinta); }
-.diag__selo { padding: .2rem .6rem; border-radius: 999px; background: var(--verde-botao); color: #fff; font-size: .875rem; font-weight: 700; }
+.diag__selo { padding: .2rem .6rem; border-radius: 999px; background: var(--verde-botao); color: #fff; font-size: 1rem; font-weight: 700; }
 .artigo__corpo .diag__plano-preco { font-weight: 700; color: var(--tinta); }
 .diag__plano .botao { justify-content: center; min-height: 3rem; margin-top: .3rem; }
 .diag__acoes { display: flex; flex-wrap: wrap; gap: .5rem; }

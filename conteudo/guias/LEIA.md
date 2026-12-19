@@ -131,7 +131,7 @@ diag: {
       custo: 'o que custa não ter', passo: 'o passo de hoje', finagro: 'como o app resolve (só o que está no ar)' },
   ],
   niveis: [ [0, 'Controle no começo', '…'], [3, '…', '…'], [6, '…', '…'], [8.5, 'Fazenda bem controlada', '…'] ],  // [nota a partir de, nome, texto]; o MESMO nome da tabela de níveis do texto
-  planos: [ { id: 'campo', nome, lugar: 'diagnostico-resultado-gratis', preco, anual, texto, botao } ],  // preço importado de conteudo/site.mjs, nunca digitado; `lugar` distinto por plano (rastreio)
+  planos: [ { id: 'campo', nome, lugar: 'resultado-plano-gratis', preco, anual, texto, botao } ],  // preço importado de conteudo/site.mjs, nunca digitado; `lugar` distinto por plano (rastreio)
   semScript: '…',     // conta à mão que aparece em <noscript>
   calcular: (v) => ({ nota, nivel, prioridades, valem }),
   nota: 'o que a nota mede e o que não mede',
