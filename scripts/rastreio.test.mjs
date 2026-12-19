@@ -39,14 +39,18 @@ for (const arq of htmls(RAIZ)) {
   for (const m of html.matchAll(RE_APP)) {
     achou = true;
     const u = new URL(m[1].replace(/&amp;/g, '&'));
-    const src = u.searchParams.get('src'), entrada = u.searchParams.get('entrada');
+    const utm = u.searchParams.get('utm_source');
+    // Link com utm_source própria (página do Instagram, municípios): o app decide `if (src) canal = 'site-finagro'`, então
+    // ele NÃO leva src (o painel de Aquisição continuaria contando instagram/seo); página e lugar vão no utm_term.
+    if (utm) conferir(!u.searchParams.has('src'), `${rel}: link com utm própria não leva src (${m[1]})`);
+    const src = utm ? u.searchParams.get('utm_term') : u.searchParams.get('src'), entrada = u.searchParams.get('entrada');
     if (!src || !entrada) { puros++; console.log('FAIL link puro:', rel, m[1]); continue; }
     conferir(src.startsWith(paginaDe(caminho).slice(0, 20)) && src.split(':').length === 2, `${rel}: src da própria página (${src})`);
     conferir(src.length <= MAX.src && entrada.length <= MAX.entrada, `${rel}: cortes (${src})`);
     conferir(entrada === entradaDe(caminho), `${rel}: entrada = caminho (${entrada})`);
     conferir(!srcs.has(src), `${rel}: src repetido na página (${src})`);
     srcs.add(src);
-    todos.push({ rel, caminho, href: u.toString(), src, entrada, utm: u.searchParams.get('utm_source') });
+    todos.push({ rel, caminho, href: u.toString(), src, entrada, utm });
   }
   for (const m of html.matchAll(RE_PLAY)) {
     achou = true;
@@ -81,8 +85,44 @@ if (app) {
   const agora = new Date('2026-12-19T12:00:00Z');
   for (const l of todos) {
     const o = app.origemDaVisita(new URL(l.href).search, 'https://finagro.app/', '/', agora);
-    conferir(o.canal === 'site-finagro' && o.src === l.src && o.entrada === l.entrada && o.landing === '/', `app lê ${l.href} -> ${JSON.stringify(o)}`);
-    if (l.utm) conferir(o.utm_source === l.utm, `app mantém a utm do link ${l.href}`);
+    if (l.utm) {
+      conferir(o.canal === app.canalDoHost(l.utm) && !o.src && o.utm_term === l.src && o.entrada === l.entrada && o.landing === '/', `app lê ${l.href} -> ${JSON.stringify(o)}`);
+      conferir(o.utm_source === l.utm, `app mantém a utm do link ${l.href}`);
+    } else {
+      conferir(o.canal === 'site-finagro' && o.src === l.src && o.entrada === l.entrada && o.landing === '/', `app lê ${l.href} -> ${JSON.stringify(o)}`);
+    }
+  }
+
+  // O painel de Aquisição de hoje (FINAGRO origin/no-ar web-deploy/api/_lib/admin/rotas/aquisicao.js) agrupa por
+  // `o.canal` e monta a campanha com `canal · utm_campaign (utm_content)`. Página por página, o que cada link grava
+  // nesses três campos tem que ser IGUAL ao da main publicada (mesmo referrer de quem clica dentro de finagro.app).
+  const leituraDoPainel = (href) => {
+    const o = app.origemDaVisita(new URL(href).search, 'https://finagro.app/', '/', agora);
+    return `${o.canal} | ${o.utm_campaign || ''} | ${o.utm_content || ''}`;
+  };
+  const porPagina = new Map();
+  for (const l of todos) { if (!porPagina.has(l.rel)) porPagina.set(l.rel, []); porPagina.get(l.rel).push(l.href); }
+  let comparadas = 0;
+  const totalMain = new Map(), totalRamo = new Map();
+  const somar = (m, k) => m.set(k, (m.get(k) || 0) + 1);
+  for (const [rel, hrefs] of porPagina) {
+    let velho;
+    try { velho = execFileSync('git', ['-C', RAIZ, 'show', `origin/main:${rel}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch (e) { continue; } // página nova
+    const naMain = [...velho.matchAll(RE_APP)].map((m) => leituraDoPainel(m[1].replace(/&amp;/g, '&'))).sort();
+    const noRamo = hrefs.map(leituraDoPainel).sort();
+    naMain.forEach((k) => somar(totalMain, k)); noRamo.forEach((k) => somar(totalRamo, k));
+    comparadas++;
+    conferir(JSON.stringify(naMain) === JSON.stringify(noRamo), `${rel}: painel lê os links como na main (main ${JSON.stringify(naMain)} × ramo ${JSON.stringify(noRamo)})`);
+  }
+  conferir(comparadas > 300, `páginas comparadas com a main: ${comparadas}`);
+  const canaisDe = (m) => JSON.stringify([...m].filter(([k]) => !k.startsWith('site-finagro')).sort());
+  console.log('leitura do painel fora de site-finagro, main:', canaisDe(totalMain));
+  console.log('leitura do painel fora de site-finagro, ramo:', canaisDe(totalRamo));
+  // cada tipo de link, nomeado: botão comum, página do Instagram, página de município
+  const tipo = (rel, re) => todos.find((l) => l.rel === rel && re.test(l.src));
+  for (const [rel, re, canal] of [['calculadora-gmd.html', /:cta-fim$/, 'site-finagro'], ['instagram.html', /:ig$/, 'instagram'], ['instagram.html', /:chamada$/, 'instagram'], ['gado/ma/grajau.html', /:cta-fim$/, 'seo'], ['gado/ma/grajau.html', /:convite-lateral$/, 'seo']]) {
+    const l = tipo(rel, re);
+    conferir(l && leituraDoPainel(l.href).startsWith(`${canal} |`), `${rel} ${re}: canal ${canal} como na main (${l && l.href})`);
   }
   // O endereço completo no clique (canal de quem trouxe ao site) vira canal_site no app.
   const g = todos.find((l) => l.rel === 'calculadora-gmd.html' && /:cta-fim$/.test(l.src));
@@ -112,7 +152,7 @@ if (app) {
   conferir(arquivos.length === 0, `só origemCadastro.js lê src/entrada/canal (achados: ${arquivos.join(', ') || 'nenhum'}; nomes na busca: ${fora.join(',')})`);
 
   // ---------- 3) o script do canal: mesma régua do app e primeiro toque ----------
-  const loja = () => { const m = new Map(); return { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)), m }; };
+  const loja = () => { const m = new Map(); return { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)), removeItem: (k) => m.delete(k), m }; };
   const janela = ({ busca = '', ref = '', caminho = '/calculadora-gmd', ls = loja() } = {}) => ({
     document: { referrer: ref, addEventListener() {} }, location: { search: busca, pathname: caminho }, localStorage: ls, URL, URLSearchParams,
   });
@@ -141,22 +181,78 @@ if (app) {
   canalNoNavegador(janela({ caminho: '/', ls: ls2 }));
   conferir(canalNoNavegador(janela({ ref: 'https://bing.com/', caminho: '/itr', ls: ls2 })).vale.canal === 'bing', '"direto" guardado cede ao Bing');
   conferir(canalNoNavegador(janela({ ref: 'https://chatgpt.com/', caminho: '/gta', ls: ls2 })).vale.canal === 'bing', 'Bing guardado não cede ao ChatGPT');
-  // UTM da chegada passa igual quando o link não tem utm própria; link com utm própria fica com a dele
+  // UTM da chegada passa (só source, medium e campaign) quando o link não tem utm própria; link com utm própria fica com a dele
   const ls3 = loja();
-  const r4 = canalNoNavegador(janela({ busca: '?utm_source=instagram&utm_medium=bio&utm_campaign=perfil', caminho: '/', ls: ls3 }));
+  const r4 = canalNoNavegador(janela({ busca: '?utm_source=instagram&utm_medium=bio&utm_campaign=perfil&utm_content=story&utm_term=boi', caminho: '/', ls: ls3 }));
   const b = { href: todos.find((l) => l.rel === 'index.html' && /:heroi$/.test(l.src)).href };
   r4.completar(b);
   const ub = new URL(b.href);
-  conferir(ub.searchParams.get('utm_source') === 'instagram' && ub.searchParams.get('utm_campaign') === 'perfil' && ub.searchParams.get('canal') === 'instagram', `utm da chegada passa igual: ${b.href}`);
+  conferir(ub.searchParams.get('utm_source') === 'instagram' && ub.searchParams.get('utm_campaign') === 'perfil' && ub.searchParams.get('canal') === 'instagram', `utm da chegada passa: ${b.href}`);
+  conferir(!ub.searchParams.has('utm_content') && !ub.searchParams.has('utm_term') && !/utm_(content|term)/.test(ls3.m.get('finagro_site_origem')), `utm_content e utm_term da chegada não passam nem ficam guardados: ${b.href}`);
   const c = { href: todos.find((l) => l.rel === 'gado/ma/grajau.html' && /:cta-fim$/.test(l.src)).href };
   r4.completar(c);
-  conferir(new URL(c.href).searchParams.get('utm_source') === 'seo' && new URL(c.href).searchParams.get('canal') === 'instagram', `utm própria do link fica: ${c.href}`);
-  // recusa da medição: nada guardado
-  const ls4 = loja(); ls4.setItem('finagro-medicao', 'recusado');
+  const uc = new URL(c.href);
+  conferir(uc.searchParams.get('utm_source') === 'seo' && uc.searchParams.get('utm_content') === 'ma-grajau' && uc.searchParams.get('canal') === 'instagram', `utm própria do link fica: ${c.href}`);
+  conferir(app.origemDaVisita(uc.search, 'https://finagro.app/', '/', agora).canal === 'seo', `clique completado no link de município continua canal seo: ${c.href}`);
+  // valor com @ (e-mail posto numa UTM por ferramenta de disparo) não passa, nem vira canal
+  const ls3b = loja();
+  const r4b = canalNoNavegador(janela({ busca: '?utm_source=fulano%40x.com&utm_medium=email&utm_campaign=ze%40roca.com', ref: 'https://www.google.com/', caminho: '/', ls: ls3b }));
+  const b2 = { href: todos.find((l) => l.rel === 'index.html' && /:heroi$/.test(l.src)).href };
+  r4b.completar(b2);
+  conferir(!/%40|@/.test(b2.href) && !/@/.test(ls3b.m.get('finagro_site_origem') || '') && r4b.vale.canal === 'google', `valor com @ descartado (canal pelo referrer): ${b2.href}`);
+
+  // recusa da medição: nada enviado e nada guardado (e a chave velha some)
+  const ls4 = loja(); ls4.setItem('finagro-medicao', 'recusado'); ls4.setItem('finagro_site_origem', JSON.stringify({ canal: 'bing', entrada: '/itr', t: Date.now() }));
   const r5 = canalNoNavegador(janela({ ref: 'https://www.google.com/', ls: ls4 }));
-  conferir(r5.vale.canal === 'google' && !ls4.m.has('finagro_site_origem'), 'quem recusou a medição: vale a visita, nada guardado');
-  // o texto que vai na página roda sozinho (sem módulo)
+  const d5 = { href: todos.find((l) => l.rel === 'calculadora-gmd.html' && /:cta-fim$/.test(l.src)).href };
+  const antes5 = d5.href; r5.completar(d5);
+  conferir(r5.vale === null && !ls4.m.has('finagro_site_origem') && d5.href === antes5, `quem recusou a medição: sem canal no link e sem nada guardado (${d5.href})`);
+
+  // ---------- 4) o TEXTO que vai na página, tirado de um HTML gerado, roda sozinho (sem módulo) ----------
   conferir(SCRIPT_CANAL.length < 6000 && /^<script>try\{\(function canalNoNavegador/.test(SCRIPT_CANAL), `script embutido (${SCRIPT_CANAL.length} caracteres)`);
+  const pagina = fs.readFileSync(path.join(RAIZ, 'calculadora-gmd.html'), 'utf8');
+  const texto = [...pagina.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]).find((t) => t.includes('finagro_site_origem'));
+  conferir(texto && `<script>${texto}</script>` === SCRIPT_CANAL, 'o texto da página é o mesmo SCRIPT_CANAL do gerador');
+  const rodarTexto = ({ ls, ref = 'https://www.google.com/', busca = '' }) => {
+    const ouvintes = [];
+    const w = { document: { referrer: ref, addEventListener: (ev, fn) => ouvintes.push([ev, fn]) }, location: { search: busca, pathname: '/calculadora-gmd' }, localStorage: ls, URL, URLSearchParams };
+    new Function('window', texto)(w);
+    // clique num botão da página: o ouvinte do script completa o href do <a> antes de o navegador seguir
+    const clicar = (href) => {
+      const a = { href, closest: () => a };
+      for (const [ev, fn] of ouvintes) if (ev === 'click') fn({ target: a });
+      return a.href;
+    };
+    return { ouvintes, clicar };
+  };
+  const botao = todos.find((l) => l.rel === 'calculadora-gmd.html' && /:cta-fim$/.test(l.src)).href;
+  {
+    // aceitou (ou nunca escolheu): canal no link e primeiro toque guardado
+    const lsA = loja();
+    const p = rodarTexto({ ls: lsA });
+    const h = p.clicar(botao);
+    conferir(p.ouvintes.length === 3 && new URL(h).searchParams.get('canal') === 'google' && JSON.parse(lsA.m.get('finagro_site_origem')).canal === 'google', `texto da página, aceitou: ${h}`);
+    const lsA2 = loja(); lsA2.setItem('finagro-medicao', 'aceito');
+    const h2 = rodarTexto({ ls: lsA2 }).clicar(botao);
+    conferir(new URL(h2).searchParams.get('canal') === 'google' && lsA2.m.has('finagro_site_origem'), `texto da página, aceitou explícito: ${h2}`);
+  }
+  {
+    // recusou antes: nada enviado, nada guardado, chave velha apagada
+    const lsR = loja(); lsR.setItem('finagro-medicao', 'recusado'); lsR.setItem('finagro_site_origem', JSON.stringify({ canal: 'bing', entrada: '/itr', t: Date.now() }));
+    const h = rodarTexto({ ls: lsR }).clicar(botao);
+    conferir(h === botao && !lsR.m.has('finagro_site_origem'), `texto da página, recusou antes: ${h}`);
+  }
+  {
+    // recusou no meio da visita (link "Recusar a medição" do rodapé, depois de o script rodar): o clique seguinte já não leva canal
+    const lsM = loja();
+    const p = rodarTexto({ ls: lsM });
+    conferir(lsM.m.has('finagro_site_origem'), 'texto da página, recusou no meio: guardado antes da recusa');
+    lsM.setItem('finagro-medicao', 'recusado');
+    const h = p.clicar(botao);
+    conferir(h === botao && !lsM.m.has('finagro_site_origem'), `texto da página, recusou no meio: ${h}`);
+    const play = todos.length && 'https://play.google.com/store/apps/details?id=com.raykkony.fblogin&referrer=utm_source%3Dsite-finagro%26utm_campaign%3Dcalculadora-gmd%26utm_content%3Dcta-fim';
+    conferir(p.clicar(play) === play, 'texto da página, recusou no meio: recado da Google Play sem o canal de quem trouxe');
+  }
 }
 
 console.log(`Total: ${ok} OK, ${falhas} FAIL`);

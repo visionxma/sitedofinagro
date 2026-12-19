@@ -58,38 +58,45 @@ if (/(^|\.)x\.com$|twitter\.com$|(^|\.)t\.co$/.test(h)) return 'x';
 if (/visionxma\.com$/.test(h)) return 'visionx';
 return h.slice(0, 60);
 }
-var recusou = false;
-try { recusou = !!ls && ls.getItem('finagro-medicao') === 'recusado'; } catch (e) {}
+function recusou() {
+var r = false;
+try { r = !!ls && ls.getItem('finagro-medicao') === 'recusado'; } catch (e) {}
+if (r) { try { ls.removeItem(K); } catch (e) {} }
+return r;
+}
+if (recusou()) return { vale: null, completar: function () {} };
 var q = new w.URLSearchParams(w.location.search || ''), utm = null;
-['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
+function daUtm(k) {
 var v = q.get(k);
-if (v) { utm = utm || {}; utm[k] = String(v).replace(/[\u0000-\u001f<>"'`]/g, '').slice(0, 80); }
+return v && v.indexOf('@') < 0 ? String(v).replace(/[\u0000-\u001f<>"'`]/g, '').slice(0, 80) : '';
+}
+['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) {
+var v = daUtm(k);
+if (v) { utm = utm || {}; utm[k] = v; }
 });
 var refHost = '';
 try { refHost = d.referrer ? new w.URL(d.referrer).hostname : ''; } catch (e) {}
-var canal = q.get('utm_source') ? canalDoHost(q.get('utm_source')) : canalDoHost(refHost);
+var canal = daUtm('utm_source') ? canalDoHost(daUtm('utm_source')) : canalDoHost(refHost);
 if (canal === 'site-finagro' || canal === 'interno') canal = null;
 var visita = canal ? { canal: canal.slice(0, 40), entrada: String(w.location.pathname || '/').slice(0, 120), utm: utm, t: Date.now() } : null;
 var guardada = null;
-if (!recusou) {
 try {
 var g = JSON.parse(ls.getItem(K) || 'null');
 if (g && g.canal && Date.now() - g.t >= 0 && Date.now() - g.t < DIAS * 864e5) guardada = g;
 } catch (e) {}
-}
 var vale = guardada;
 if (visita && (!guardada || (guardada.canal === 'direto' && visita.canal !== 'direto'))) {
 vale = visita;
-if (!recusou) { try { ls.setItem(K, JSON.stringify(visita)); } catch (e) {} }
+try { ls.setItem(K, JSON.stringify(visita)); } catch (e) {}
 }
 function completar(a) {
-if (!vale) return;
+if (!vale || recusou()) return;
 var u;
 try { u = new w.URL(a.href); } catch (e) { return; }
 if (u.hostname === 'app.finagro.app') {
 u.searchParams.set('canal', vale.canal);
 if (vale.entrada) u.searchParams.set('entrada', vale.entrada);
-if (vale.utm && !u.searchParams.has('utm_source')) for (var k in vale.utm) u.searchParams.set(k, vale.utm[k]);
+if (vale.utm && !u.searchParams.has('utm_source')) for (var k in vale.utm) if (/^utm_(source|medium|campaign)$/.test(k) && String(vale.utm[k]).indexOf('@') < 0) u.searchParams.set(k, vale.utm[k]);
 } else if (u.hostname === 'play.google.com' && u.searchParams.get('referrer')) {
 var r = new w.URLSearchParams(u.searchParams.get('referrer'));
 r.set('utm_source', vale.canal);
@@ -146,8 +153,8 @@ return { vale: vale, completar: completar };
     <h1 id="ig-titulo"><span>Quanto cada lote</span> <span>te dá de <em>lucro?</em></span></h1>
     <p class="ig-heroi__sub">Pesagem, ganho de peso, vacina e GTA do gado de corte no celular, com a cotação do boi ao lado do seu custo.</p>
     <div class="ig-acoes">
-      <a class="botao botao--cheio ig-criar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-heroi&src=instagram/gado-de-corte:ig&entrada=/instagram/gado-de-corte">Criar conta grátis</a>
-      <a class="ig-entrar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-heroi-entrar&src=instagram/gado-de-corte:ig-2&entrada=/instagram/gado-de-corte" data-pre="Já tem conta?" aria-label="Já tem conta? Entrar"><svg class="ig-entrar__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 3h3a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="ig-entrar__seta" d="M3 12h11M10 8l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ig-entrar__txt">Entrar</span></a>
+      <a class="botao botao--cheio ig-criar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-heroi&utm_term=instagram/gado-de-corte:ig&entrada=/instagram/gado-de-corte">Criar conta grátis</a>
+      <a class="ig-entrar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-heroi-entrar&utm_term=instagram/gado-de-corte:ig-2&entrada=/instagram/gado-de-corte" data-pre="Já tem conta?" aria-label="Já tem conta? Entrar"><svg class="ig-entrar__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 3h3a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="ig-entrar__seta" d="M3 12h11M10 8l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ig-entrar__txt">Entrar</span></a>
     </div>
     <div class="ig-selos">
       <a class="ig-selo ig-selo--apple" href="https://apps.apple.com/br/app/finagro/id6827268381" target="_blank" rel="noopener" data-lugar="heroi" aria-label="Baixar na App Store (abre em nova aba)"><img src="/assets/marca/app-store-selo.svg?v=8c15379d" width="120" height="40" alt="Baixar na App Store"></a>
@@ -181,7 +188,7 @@ return { vale: vale, completar: completar };
         <p class="ig-rotulo">Lotes</p>
         <h2 class="ig-h2">Lote de qualquer tamanho, <em>sem limite.</em></h2>
         <p>Separe cria, recria e engorda. O lote não tem limite de cabeças em nenhum plano, nem no Grátis.</p>
-        <a class="ig-link" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-recurso-1&src=instagram/gado-de-corte:recursos&entrada=/instagram/gado-de-corte">Começar grátis <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="ig-link" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-recurso-1&utm_term=instagram/gado-de-corte:recursos&entrada=/instagram/gado-de-corte">Começar grátis <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
       <div class="ig-recurso__arte revelar"><div class="ig-iphone"><img class="ig-iphone__moldura" src="/assets/telas/iphone-16-pro-max-preto.webp?v=f4a20765" width="481" height="991" alt="" decoding="async" loading="lazy"><div class="ig-iphone__tela"><span class="ig-iphone__status" aria-hidden="true"><span>9:41</span></span><picture><source type="image/avif" srcset="/assets/telas/lotes-824.avif?v=dbec350d 824w, /assets/telas/lotes-1236.avif?v=51369909 1236w" sizes="(min-width: 64rem) 22rem, 46vw"><img src="/assets/telas/lotes-824.webp?v=a5884801" width="824" height="1670" loading="lazy" decoding="async" alt="Lotes: tela real do app FINAGRO"></picture></div><span class="ig-iphone__ilha" aria-hidden="true"></span></div></div>
     </article>
@@ -190,7 +197,7 @@ return { vale: vale, completar: completar };
         <p class="ig-rotulo">Pesagem</p>
         <h2 class="ig-h2">O ganho de peso <em>na ficha.</em></h2>
         <p>Cada pesagem fica na ficha do animal e no lote, com a evolução do peso. No plano Fazenda, dá para pesar pela câmera.</p>
-        <a class="ig-link" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-recurso-2&src=instagram/gado-de-corte:recursos-2&entrada=/instagram/gado-de-corte">Começar grátis <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="ig-link" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-recurso-2&utm_term=instagram/gado-de-corte:recursos-2&entrada=/instagram/gado-de-corte">Começar grátis <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
       <div class="ig-recurso__arte revelar"><div class="ig-iphone"><img class="ig-iphone__moldura" src="/assets/telas/iphone-16-pro-max-preto.webp?v=f4a20765" width="481" height="991" alt="" decoding="async" loading="lazy"><div class="ig-iphone__tela"><span class="ig-iphone__status" aria-hidden="true"><span>9:41</span></span><picture><source type="image/avif" srcset="/assets/telas/animais-824.avif?v=519f919a 824w, /assets/telas/animais-1236.avif?v=bccdc1d8 1236w" sizes="(min-width: 64rem) 22rem, 46vw"><img src="/assets/telas/animais-824.webp?v=e24253ab" width="824" height="1670" loading="lazy" decoding="async" alt="Pesagem: tela real do app FINAGRO"></picture></div><span class="ig-iphone__ilha" aria-hidden="true"></span></div></div>
     </article>
@@ -199,7 +206,7 @@ return { vale: vale, completar: completar };
         <p class="ig-rotulo">Mercado</p>
         <h2 class="ig-h2">A arroba do dia <em>ao lado do custo.</em></h2>
         <p>A cotação da semana pela CONAB para vender e comprar com o número na mão.</p>
-        <a class="ig-link" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-recurso-3&src=instagram/gado-de-corte:recursos-3&entrada=/instagram/gado-de-corte">Começar grátis <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="ig-link" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-recurso-3&utm_term=instagram/gado-de-corte:recursos-3&entrada=/instagram/gado-de-corte">Começar grátis <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
       <div class="ig-recurso__arte revelar"><div class="ig-iphone"><img class="ig-iphone__moldura" src="/assets/telas/iphone-16-pro-max-preto.webp?v=f4a20765" width="481" height="991" alt="" decoding="async" loading="lazy"><div class="ig-iphone__tela"><span class="ig-iphone__status" aria-hidden="true"><span>9:41</span></span><picture><source type="image/avif" srcset="/assets/telas/cotacoes-824.avif?v=e7d7bf3b 824w, /assets/telas/cotacoes-1236.avif?v=7bb61613 1236w" sizes="(min-width: 64rem) 22rem, 46vw"><img src="/assets/telas/cotacoes-824.webp?v=864fb838" width="824" height="1670" loading="lazy" decoding="async" alt="Mercado: tela real do app FINAGRO"></picture></div><span class="ig-iphone__ilha" aria-hidden="true"></span></div></div>
     </article>
@@ -289,8 +296,8 @@ return { vale: vale, completar: completar };
     <h2 class="ig-h2 revelar" id="chamada-titulo">Comece hoje. <span>É grátis para sempre.</span></h2>
     <p class="revelar">14 dias com tudo liberado, sem cartão. Depois, o plano Grátis continua seu.</p>
     <div class="ig-acoes revelar">
-      <a class="botao botao--cheio ig-criar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-final&src=instagram/gado-de-corte:chamada&entrada=/instagram/gado-de-corte">Criar conta grátis</a>
-      <a class="ig-entrar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-final-entrar&src=instagram/gado-de-corte:chamada-2&entrada=/instagram/gado-de-corte" data-pre="Já tem conta?" aria-label="Já tem conta? Entrar"><svg class="ig-entrar__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 3h3a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="ig-entrar__seta" d="M3 12h11M10 8l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ig-entrar__txt">Entrar</span></a>
+      <a class="botao botao--cheio ig-criar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-final&utm_term=instagram/gado-de-corte:chamada&entrada=/instagram/gado-de-corte">Criar conta grátis</a>
+      <a class="ig-entrar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=gado-de-corte-final-entrar&utm_term=instagram/gado-de-corte:chamada-2&entrada=/instagram/gado-de-corte" data-pre="Já tem conta?" aria-label="Já tem conta? Entrar"><svg class="ig-entrar__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 3h3a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="ig-entrar__seta" d="M3 12h11M10 8l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ig-entrar__txt">Entrar</span></a>
     </div>
     <div class="ig-selos">
       <a class="ig-selo ig-selo--apple" href="https://apps.apple.com/br/app/finagro/id6827268381" target="_blank" rel="noopener" data-lugar="final" aria-label="Baixar na App Store (abre em nova aba)"><img src="/assets/marca/app-store-selo.svg?v=8c15379d" width="120" height="40" alt="Baixar na App Store"></a>

@@ -58,38 +58,45 @@ if (/(^|\.)x\.com$|twitter\.com$|(^|\.)t\.co$/.test(h)) return 'x';
 if (/visionxma\.com$/.test(h)) return 'visionx';
 return h.slice(0, 60);
 }
-var recusou = false;
-try { recusou = !!ls && ls.getItem('finagro-medicao') === 'recusado'; } catch (e) {}
+function recusou() {
+var r = false;
+try { r = !!ls && ls.getItem('finagro-medicao') === 'recusado'; } catch (e) {}
+if (r) { try { ls.removeItem(K); } catch (e) {} }
+return r;
+}
+if (recusou()) return { vale: null, completar: function () {} };
 var q = new w.URLSearchParams(w.location.search || ''), utm = null;
-['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
+function daUtm(k) {
 var v = q.get(k);
-if (v) { utm = utm || {}; utm[k] = String(v).replace(/[\u0000-\u001f<>"'`]/g, '').slice(0, 80); }
+return v && v.indexOf('@') < 0 ? String(v).replace(/[\u0000-\u001f<>"'`]/g, '').slice(0, 80) : '';
+}
+['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) {
+var v = daUtm(k);
+if (v) { utm = utm || {}; utm[k] = v; }
 });
 var refHost = '';
 try { refHost = d.referrer ? new w.URL(d.referrer).hostname : ''; } catch (e) {}
-var canal = q.get('utm_source') ? canalDoHost(q.get('utm_source')) : canalDoHost(refHost);
+var canal = daUtm('utm_source') ? canalDoHost(daUtm('utm_source')) : canalDoHost(refHost);
 if (canal === 'site-finagro' || canal === 'interno') canal = null;
 var visita = canal ? { canal: canal.slice(0, 40), entrada: String(w.location.pathname || '/').slice(0, 120), utm: utm, t: Date.now() } : null;
 var guardada = null;
-if (!recusou) {
 try {
 var g = JSON.parse(ls.getItem(K) || 'null');
 if (g && g.canal && Date.now() - g.t >= 0 && Date.now() - g.t < DIAS * 864e5) guardada = g;
 } catch (e) {}
-}
 var vale = guardada;
 if (visita && (!guardada || (guardada.canal === 'direto' && visita.canal !== 'direto'))) {
 vale = visita;
-if (!recusou) { try { ls.setItem(K, JSON.stringify(visita)); } catch (e) {} }
+try { ls.setItem(K, JSON.stringify(visita)); } catch (e) {}
 }
 function completar(a) {
-if (!vale) return;
+if (!vale || recusou()) return;
 var u;
 try { u = new w.URL(a.href); } catch (e) { return; }
 if (u.hostname === 'app.finagro.app') {
 u.searchParams.set('canal', vale.canal);
 if (vale.entrada) u.searchParams.set('entrada', vale.entrada);
-if (vale.utm && !u.searchParams.has('utm_source')) for (var k in vale.utm) u.searchParams.set(k, vale.utm[k]);
+if (vale.utm && !u.searchParams.has('utm_source')) for (var k in vale.utm) if (/^utm_(source|medium|campaign)$/.test(k) && String(vale.utm[k]).indexOf('@') < 0) u.searchParams.set(k, vale.utm[k]);
 } else if (u.hostname === 'play.google.com' && u.searchParams.get('referrer')) {
 var r = new w.URLSearchParams(u.searchParams.get('referrer'));
 r.set('utm_source', vale.canal);
@@ -204,7 +211,7 @@ return { vale: vale, completar: completar };
 <p>O bloco formado por Itiquira e essas três cidades reúne 1.482.025 bovinos, ou 4,7% do gado do estado.</p>
       <div class="gd-vizinhas"><a class="gd-viz" href="/gado/mt/pedra-preta"><strong>Pedra Preta</strong><span>351.717 cabeças · 74 km</span></a><a class="gd-viz" href="/gado/mt/rondonopolis"><strong>Rondonópolis</strong><span>372.168 cabeças · 98 km</span></a><a class="gd-viz" href="/gado/mt/poxoreu"><strong>Poxoréu</strong><span>388.073 cabeças · 157 km</span></a></div>
 
-      <div class="cta-artigo"><p><strong>370.067 cabeças em Itiquira. Quantas são as suas?</strong><br>Brinco, pesagem, vacina, GTA e o caixa da fazenda no FINAGRO, no celular e no computador. Grátis para sempre, sem cartão.</p><a class="botao botao--cheio" href="https://app.finagro.app/?utm_source=seo&utm_medium=organico&utm_campaign=municipio&utm_content=mt-itiquira&src=gado/mt/itiquira:cta-fim&entrada=/gado/mt/itiquira">Controlar meu rebanho <svg aria-hidden="true" width="18" height="18"><use href="#i-seta"/></svg></a></div>
+      <div class="cta-artigo"><p><strong>370.067 cabeças em Itiquira. Quantas são as suas?</strong><br>Brinco, pesagem, vacina, GTA e o caixa da fazenda no FINAGRO, no celular e no computador. Grátis para sempre, sem cartão.</p><a class="botao botao--cheio" href="https://app.finagro.app/?utm_source=seo&utm_medium=organico&utm_campaign=municipio&utm_content=mt-itiquira&utm_term=gado/mt/itiquira:cta-fim&entrada=/gado/mt/itiquira">Controlar meu rebanho <svg aria-hidden="true" width="18" height="18"><use href="#i-seta"/></svg></a></div>
 
 <h2 id="calculadora">Quanto vale um lote em Itiquira</h2>
 <div class="calc calc--auto" role="group" aria-labelledby="calculadora" data-calc>
@@ -272,7 +279,7 @@ return { vale: vale, completar: completar };
       <nav class="artigo__indice" aria-label="Seções desta página"><p>Nesta página</p><ol>
         <li><a href="#rebanho-em-dez-anos">O rebanho em dez anos</a></li><li><a href="#posicao">A posição no Mato Grosso</a></li><li><a href="#leite">Vacas ordenhadas e leite</a></li><li><a href="#credito">Crédito rural pecuário em 2025</a></li><li><a href="#vizinhas">Cidades vizinhas</a></li><li><a href="#calculadora">Quanto vale um lote</a></li><li><a href="#perguntas">Perguntas sobre o gado de Itiquira</a></li>
       </ol></nav>
-      <div class="artigo__convite"><strong>FINAGRO</strong><p>Rebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.</p><ul><li>Grátis para sempre, sem cartão</li><li>Lote sem limite de cabeças</li><li>14 dias com tudo liberado</li></ul><a class="botao botao--cheio" href="https://app.finagro.app/?utm_source=seo&utm_medium=organico&utm_campaign=municipio&utm_content=mt-itiquira&src=gado/mt/itiquira:convite-lateral&entrada=/gado/mt/itiquira">Começar grátis</a><a class="artigo__convite-loja" href="https://apps.apple.com/br/app/finagro/id6827268381" target="_blank" rel="noopener">Baixar para iPhone</a></div>
+      <div class="artigo__convite"><strong>FINAGRO</strong><p>Rebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.</p><ul><li>Grátis para sempre, sem cartão</li><li>Lote sem limite de cabeças</li><li>14 dias com tudo liberado</li></ul><a class="botao botao--cheio" href="https://app.finagro.app/?utm_source=seo&utm_medium=organico&utm_campaign=municipio&utm_content=mt-itiquira&utm_term=gado/mt/itiquira:convite-lateral&entrada=/gado/mt/itiquira">Começar grátis</a><a class="artigo__convite-loja" href="https://apps.apple.com/br/app/finagro/id6827268381" target="_blank" rel="noopener">Baixar para iPhone</a></div>
     </aside>
     </div>
   </article>

@@ -58,38 +58,45 @@ if (/(^|\.)x\.com$|twitter\.com$|(^|\.)t\.co$/.test(h)) return 'x';
 if (/visionxma\.com$/.test(h)) return 'visionx';
 return h.slice(0, 60);
 }
-var recusou = false;
-try { recusou = !!ls && ls.getItem('finagro-medicao') === 'recusado'; } catch (e) {}
+function recusou() {
+var r = false;
+try { r = !!ls && ls.getItem('finagro-medicao') === 'recusado'; } catch (e) {}
+if (r) { try { ls.removeItem(K); } catch (e) {} }
+return r;
+}
+if (recusou()) return { vale: null, completar: function () {} };
 var q = new w.URLSearchParams(w.location.search || ''), utm = null;
-['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
+function daUtm(k) {
 var v = q.get(k);
-if (v) { utm = utm || {}; utm[k] = String(v).replace(/[\u0000-\u001f<>"'`]/g, '').slice(0, 80); }
+return v && v.indexOf('@') < 0 ? String(v).replace(/[\u0000-\u001f<>"'`]/g, '').slice(0, 80) : '';
+}
+['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) {
+var v = daUtm(k);
+if (v) { utm = utm || {}; utm[k] = v; }
 });
 var refHost = '';
 try { refHost = d.referrer ? new w.URL(d.referrer).hostname : ''; } catch (e) {}
-var canal = q.get('utm_source') ? canalDoHost(q.get('utm_source')) : canalDoHost(refHost);
+var canal = daUtm('utm_source') ? canalDoHost(daUtm('utm_source')) : canalDoHost(refHost);
 if (canal === 'site-finagro' || canal === 'interno') canal = null;
 var visita = canal ? { canal: canal.slice(0, 40), entrada: String(w.location.pathname || '/').slice(0, 120), utm: utm, t: Date.now() } : null;
 var guardada = null;
-if (!recusou) {
 try {
 var g = JSON.parse(ls.getItem(K) || 'null');
 if (g && g.canal && Date.now() - g.t >= 0 && Date.now() - g.t < DIAS * 864e5) guardada = g;
 } catch (e) {}
-}
 var vale = guardada;
 if (visita && (!guardada || (guardada.canal === 'direto' && visita.canal !== 'direto'))) {
 vale = visita;
-if (!recusou) { try { ls.setItem(K, JSON.stringify(visita)); } catch (e) {} }
+try { ls.setItem(K, JSON.stringify(visita)); } catch (e) {}
 }
 function completar(a) {
-if (!vale) return;
+if (!vale || recusou()) return;
 var u;
 try { u = new w.URL(a.href); } catch (e) { return; }
 if (u.hostname === 'app.finagro.app') {
 u.searchParams.set('canal', vale.canal);
 if (vale.entrada) u.searchParams.set('entrada', vale.entrada);
-if (vale.utm && !u.searchParams.has('utm_source')) for (var k in vale.utm) u.searchParams.set(k, vale.utm[k]);
+if (vale.utm && !u.searchParams.has('utm_source')) for (var k in vale.utm) if (/^utm_(source|medium|campaign)$/.test(k) && String(vale.utm[k]).indexOf('@') < 0) u.searchParams.set(k, vale.utm[k]);
 } else if (u.hostname === 'play.google.com' && u.searchParams.get('referrer')) {
 var r = new w.URLSearchParams(u.searchParams.get('referrer'));
 r.set('utm_source', vale.canal);
@@ -146,8 +153,8 @@ return { vale: vale, completar: completar };
     <h1 id="ig-titulo"><span>Onde vai o dinheiro</span> <span>da sua <em>fazenda?</em></span></h1>
     <p class="ig-heroi__sub">Receitas, despesas e contas a pagar no celular, com o saldo do mês e o custo de cada atividade.</p>
     <div class="ig-acoes">
-      <a class="botao botao--cheio ig-criar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-heroi&src=instagram/custos:ig&entrada=/instagram/custos">Criar conta grátis</a>
-      <a class="ig-entrar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-heroi-entrar&src=instagram/custos:ig-2&entrada=/instagram/custos" data-pre="Já tem conta?" aria-label="Já tem conta? Entrar"><svg class="ig-entrar__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 3h3a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="ig-entrar__seta" d="M3 12h11M10 8l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ig-entrar__txt">Entrar</span></a>
+      <a class="botao botao--cheio ig-criar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-heroi&utm_term=instagram/custos:ig&entrada=/instagram/custos">Criar conta grátis</a>
+      <a class="ig-entrar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-heroi-entrar&utm_term=instagram/custos:ig-2&entrada=/instagram/custos" data-pre="Já tem conta?" aria-label="Já tem conta? Entrar"><svg class="ig-entrar__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 3h3a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="ig-entrar__seta" d="M3 12h11M10 8l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ig-entrar__txt">Entrar</span></a>
     </div>
     <div class="ig-selos">
       <a class="ig-selo ig-selo--apple" href="https://apps.apple.com/br/app/finagro/id6827268381" target="_blank" rel="noopener" data-lugar="heroi" aria-label="Baixar na App Store (abre em nova aba)"><img src="/assets/marca/app-store-selo.svg?v=8c15379d" width="120" height="40" alt="Baixar na App Store"></a>
@@ -181,7 +188,7 @@ return { vale: vale, completar: completar };
         <p class="ig-rotulo">Contas</p>
         <h2 class="ig-h2">A conta que vence <em>avisa antes.</em></h2>
         <p>Contas a pagar e a receber com data e valor, para nada vencer no esquecimento.</p>
-        <a class="ig-link" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-recurso-1&src=instagram/custos:recursos&entrada=/instagram/custos">Começar grátis <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="ig-link" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-recurso-1&utm_term=instagram/custos:recursos&entrada=/instagram/custos">Começar grátis <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
       <div class="ig-recurso__arte revelar"><div class="ig-iphone"><img class="ig-iphone__moldura" src="/assets/telas/iphone-16-pro-max-preto.webp?v=f4a20765" width="481" height="991" alt="" decoding="async" loading="lazy"><div class="ig-iphone__tela"><span class="ig-iphone__status" aria-hidden="true"><span>9:41</span></span><picture><source type="image/avif" srcset="/assets/telas/contas-824.avif?v=2600600c 824w, /assets/telas/contas-1236.avif?v=e0912dd8 1236w" sizes="(min-width: 64rem) 22rem, 46vw"><img src="/assets/telas/contas-824.webp?v=65cf359c" width="824" height="1670" loading="lazy" decoding="async" alt="Contas: tela real do app FINAGRO"></picture></div><span class="ig-iphone__ilha" aria-hidden="true"></span></div></div>
     </article>
@@ -190,7 +197,7 @@ return { vale: vale, completar: completar };
         <p class="ig-rotulo">Fluxo de caixa</p>
         <h2 class="ig-h2">O saldo do mês <em>na palma da mão.</em></h2>
         <p>Entradas e saídas por atividade e por fazenda, com o saldo previsto e o centro de custo.</p>
-        <a class="ig-link" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-recurso-2&src=instagram/custos:recursos-2&entrada=/instagram/custos">Começar grátis <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="ig-link" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-recurso-2&utm_term=instagram/custos:recursos-2&entrada=/instagram/custos">Começar grátis <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
       <div class="ig-recurso__arte revelar"><div class="ig-iphone"><img class="ig-iphone__moldura" src="/assets/telas/iphone-16-pro-max-preto.webp?v=f4a20765" width="481" height="991" alt="" decoding="async" loading="lazy"><div class="ig-iphone__tela"><span class="ig-iphone__status" aria-hidden="true"><span>9:41</span></span><picture><source type="image/avif" srcset="/assets/telas/fluxo-824.avif?v=4380d70c 824w, /assets/telas/fluxo-1236.avif?v=547471b3 1236w" sizes="(min-width: 64rem) 22rem, 46vw"><img src="/assets/telas/fluxo-824.webp?v=b54353c1" width="824" height="1670" loading="lazy" decoding="async" alt="Fluxo de caixa: tela real do app FINAGRO"></picture></div><span class="ig-iphone__ilha" aria-hidden="true"></span></div></div>
     </article>
@@ -199,7 +206,7 @@ return { vale: vale, completar: completar };
         <p class="ig-rotulo">Relatórios</p>
         <h2 class="ig-h2">PDF e planilha <em>para o contador.</em></h2>
         <p>Relatório em PDF e CSV e o arquivo do LCDPR no leiaute da Receita, com os lançamentos do ano.</p>
-        <a class="ig-link" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-recurso-3&src=instagram/custos:recursos-3&entrada=/instagram/custos">Começar grátis <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="ig-link" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-recurso-3&utm_term=instagram/custos:recursos-3&entrada=/instagram/custos">Começar grátis <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
       <div class="ig-recurso__arte revelar"><div class="ig-iphone"><img class="ig-iphone__moldura" src="/assets/telas/iphone-16-pro-max-preto.webp?v=f4a20765" width="481" height="991" alt="" decoding="async" loading="lazy"><div class="ig-iphone__tela"><span class="ig-iphone__status" aria-hidden="true"><span>9:41</span></span><picture><source type="image/avif" srcset="/assets/telas/relatorios-824.avif?v=730c86c2 824w, /assets/telas/relatorios-1236.avif?v=50753c15 1236w" sizes="(min-width: 64rem) 22rem, 46vw"><img src="/assets/telas/relatorios-824.webp?v=1418d7aa" width="824" height="1670" loading="lazy" decoding="async" alt="Relatórios: tela real do app FINAGRO"></picture></div><span class="ig-iphone__ilha" aria-hidden="true"></span></div></div>
     </article>
@@ -289,8 +296,8 @@ return { vale: vale, completar: completar };
     <h2 class="ig-h2 revelar" id="chamada-titulo">Comece hoje. <span>É grátis para sempre.</span></h2>
     <p class="revelar">14 dias com tudo liberado, sem cartão. Depois, o plano Grátis continua seu.</p>
     <div class="ig-acoes revelar">
-      <a class="botao botao--cheio ig-criar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-final&src=instagram/custos:chamada&entrada=/instagram/custos">Criar conta grátis</a>
-      <a class="ig-entrar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-final-entrar&src=instagram/custos:chamada-2&entrada=/instagram/custos" data-pre="Já tem conta?" aria-label="Já tem conta? Entrar"><svg class="ig-entrar__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 3h3a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="ig-entrar__seta" d="M3 12h11M10 8l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ig-entrar__txt">Entrar</span></a>
+      <a class="botao botao--cheio ig-criar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-final&utm_term=instagram/custos:chamada&entrada=/instagram/custos">Criar conta grátis</a>
+      <a class="ig-entrar" href="https://app.finagro.app/?utm_source=instagram&utm_medium=social&utm_campaign=lp-instagram&utm_content=custos-final-entrar&utm_term=instagram/custos:chamada-2&entrada=/instagram/custos" data-pre="Já tem conta?" aria-label="Já tem conta? Entrar"><svg class="ig-entrar__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 3h3a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="ig-entrar__seta" d="M3 12h11M10 8l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ig-entrar__txt">Entrar</span></a>
     </div>
     <div class="ig-selos">
       <a class="ig-selo ig-selo--apple" href="https://apps.apple.com/br/app/finagro/id6827268381" target="_blank" rel="noopener" data-lugar="final" aria-label="Baixar na App Store (abre em nova aba)"><img src="/assets/marca/app-store-selo.svg?v=8c15379d" width="120" height="40" alt="Baixar na App Store"></a>

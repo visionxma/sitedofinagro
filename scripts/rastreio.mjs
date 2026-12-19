@@ -10,12 +10,16 @@
 //
 // Duas camadas:
 //   1) `marcarLinks` (aqui, no gerador): todo <a href="https://app.finagro.app/..."> da página ganha src e entrada fixos
-//      no HTML; funciona sem JavaScript. Os links da Google Play ganham o recado de instalação (referrer=utm_...).
+//      no HTML; funciona sem JavaScript. O link que já tem utm_source própria (Instagram, município) leva "pagina:lugar"
+//      no utm_term em vez do src, para o painel de Aquisição continuar contando o canal de hoje (ver enderecoDoApp).
+//      Os links da Google Play ganham o recado de instalação (referrer=utm_...).
 //      Roda em cima do que já foi marcado (tira src/entrada/canal velhos e refaz), então gerar duas vezes dá o mesmo HTML.
 //   2) `SCRIPT_CANAL` (no <head> de toda página): na hora do clique completa o link com o canal (lido do utm_source ou do
 //      document.referrer, pela mesma régua de canalDoHost do app) e com a entrada do PRIMEIRO toque útil, guardado 90 dias
-//      no localStorage deste site. Sem cookie, sem dado pessoal; quem recusou a medição (finagro-medicao = recusado) não
-//      tem nada guardado: vale só a visita de agora.
+//      no localStorage deste site. Sem cookie, sem dado pessoal: da UTM da chegada passam só utm_source, utm_medium e
+//      utm_campaign, e valor com "@" (e-mail posto numa UTM) é jogado fora. Quem recusou a medição (finagro-medicao =
+//      recusado, antes da visita ou no meio dela) não tem canal enviado nem guardado, e a chave guardada é apagada; o
+//      src e a entrada fixos do HTML continuam (dizem só em que botão do site a pessoa tocou).
 // App Store: o link de campanha precisa do número do provedor (pt=), que não está escrito no plano nem no repositório;
 // sem ele os links da App Store ficam como estão.
 
@@ -76,16 +80,28 @@ function lugarNaPagina(html, i, tag) {
 // Só ':' e '/' ficam crus (são válidos na busca do endereço e deixam o src legível no painel).
 const cod = (s) => encodeURIComponent(s).replace(/%3A/gi, ':').replace(/%2F/gi, '/');
 
-/** Endereço do app com src e entrada, mantendo o que o link já tinha (utm da página de município, do Instagram…). */
+/**
+ * Endereço do app com src e entrada, mantendo o que o link já tinha.
+ * Link que já tem utm_source própria (página do Instagram, páginas de município) NÃO leva src: o app publicado decide
+ * `if (src) canal = 'site-finagro'` antes de olhar a UTM (origemCadastro.js), e o painel de Aquisição agrupa por canal;
+ * com src, a linha "Instagram" e a de busca orgânica ("seo") do painel passariam a contar "Site FINAGRO". Esses links
+ * levam a página e o lugar no utm_term ("pagina:lugar"), que o app guarda e que nem o painel nem o aviso do grupo leem,
+ * e a entrada, que o painel só lê quando o canal é site-finagro. Assim o canal, a campanha (utm_campaign + utm_content)
+ * e a página de entrada que o painel mostra ficam iguais aos de hoje.
+ */
 export function enderecoDoApp(href, src, entrada) {
   const [semHash, hash = ''] = href.split('#');
   const [base, busca = ''] = semHash.split('?');
-  const resto = busca.split('&').filter((p) => p && !/^(src|entrada|canal)=/.test(p));
-  resto.push(`src=${cod(src)}`, `entrada=${cod(entrada)}`);
+  const utmPropria = busca.split('&').some((p) => /^utm_source=./.test(p));
+  const resto = busca.split('&').filter((p) => p && !/^(src|entrada|canal)=/.test(p) && !(utmPropria && /^utm_term=/.test(p)));
+  resto.push(utmPropria ? `utm_term=${cod(src)}` : `src=${cod(src)}`, `entrada=${cod(entrada)}`);
   return `${base}?${resto.join('&')}${hash ? `#${hash}` : ''}`;
 }
 
-/** Link da Google Play com o recado de instalação que o app Android pode ler (Install Referrer). */
+/**
+ * Link da Google Play com o recado de instalação (Install Referrer). Hoje só o Play Console aproveita esse recado, em
+ * números somados por campanha; o app publicado ainda não lê o Install Referrer (não há leitura dele em origin/no-ar).
+ */
 export function enderecoDaPlay(pagina, lugar, canal = 'site-finagro') {
   const recado = `utm_source=${canal}&utm_campaign=${pagina}&utm_content=${lugar}`;
   return `${PLAY}&referrer=${encodeURIComponent(recado)}`;
@@ -142,41 +158,50 @@ export function canalNoNavegador(w) {
     if (/visionxma\.com$/.test(h)) return 'visionx';
     return h.slice(0, 60);
   }
-  var recusou = false;
-  try { recusou = !!ls && ls.getItem('finagro-medicao') === 'recusado'; } catch (e) {}
+  // Recusa da medição (assets/medir.js grava 'recusado'): lida de novo a cada clique, porque pode vir no meio da visita.
+  function recusou() {
+    var r = false;
+    try { r = !!ls && ls.getItem('finagro-medicao') === 'recusado'; } catch (e) {}
+    if (r) { try { ls.removeItem(K); } catch (e) {} }
+    return r;
+  }
+  if (recusou()) return { vale: null, completar: function () {} };
   var q = new w.URLSearchParams(w.location.search || ''), utm = null;
-  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
+  function daUtm(k) {
     var v = q.get(k);
-    if (v) { utm = utm || {}; utm[k] = String(v).replace(/[\u0000-\u001f<>"'`]/g, '').slice(0, 80); }
+    return v && v.indexOf('@') < 0 ? String(v).replace(/[\u0000-\u001f<>"'`]/g, '').slice(0, 80) : '';
+  }
+  ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) {
+    var v = daUtm(k);
+    if (v) { utm = utm || {}; utm[k] = v; }
   });
   var refHost = '';
   try { refHost = d.referrer ? new w.URL(d.referrer).hostname : ''; } catch (e) {}
-  var canal = q.get('utm_source') ? canalDoHost(q.get('utm_source')) : canalDoHost(refHost);
+  var canal = daUtm('utm_source') ? canalDoHost(daUtm('utm_source')) : canalDoHost(refHost);
   // Vindo de outra página do próprio site (ou do app), a visita não diz quem trouxe: vale o primeiro toque guardado.
   if (canal === 'site-finagro' || canal === 'interno') canal = null;
   var visita = canal ? { canal: canal.slice(0, 40), entrada: String(w.location.pathname || '/').slice(0, 120), utm: utm, t: Date.now() } : null;
   var guardada = null;
-  if (!recusou) {
-    try {
-      var g = JSON.parse(ls.getItem(K) || 'null');
-      if (g && g.canal && Date.now() - g.t >= 0 && Date.now() - g.t < DIAS * 864e5) guardada = g;
-    } catch (e) {}
-  }
+  try {
+    var g = JSON.parse(ls.getItem(K) || 'null');
+    if (g && g.canal && Date.now() - g.t >= 0 && Date.now() - g.t < DIAS * 864e5) guardada = g;
+  } catch (e) {}
   var vale = guardada;
   // Primeiro toque ÚTIL vence (mesma regra de deveSubstituir do app): "direto" cede lugar; o contrário nunca.
   if (visita && (!guardada || (guardada.canal === 'direto' && visita.canal !== 'direto'))) {
     vale = visita;
-    if (!recusou) { try { ls.setItem(K, JSON.stringify(visita)); } catch (e) {} }
+    try { ls.setItem(K, JSON.stringify(visita)); } catch (e) {}
   }
   function completar(a) {
-    if (!vale) return;
+    if (!vale || recusou()) return;
     var u;
     try { u = new w.URL(a.href); } catch (e) { return; }
     if (u.hostname === 'app.finagro.app') {
       u.searchParams.set('canal', vale.canal);
       if (vale.entrada) u.searchParams.set('entrada', vale.entrada);
-      // UTM que veio no endereço passa igual, inteira, só quando o link não tem UTM própria (município, Instagram).
-      if (vale.utm && !u.searchParams.has('utm_source')) for (var k in vale.utm) u.searchParams.set(k, vale.utm[k]);
+      // UTM que veio no endereço passa (source, medium e campaign, sem "@") só quando o link não tem UTM própria
+      // (município, Instagram). O filtro vale também para o que um script mais velho tenha guardado.
+      if (vale.utm && !u.searchParams.has('utm_source')) for (var k in vale.utm) if (/^utm_(source|medium|campaign)$/.test(k) && String(vale.utm[k]).indexOf('@') < 0) u.searchParams.set(k, vale.utm[k]);
     } else if (u.hostname === 'play.google.com' && u.searchParams.get('referrer')) {
       var r = new w.URLSearchParams(u.searchParams.get('referrer'));
       r.set('utm_source', vale.canal);
