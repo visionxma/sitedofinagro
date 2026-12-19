@@ -86,7 +86,7 @@ Produtor rural brasileiro de qualquer tamanho: do sítio com 12 vacas de leite �
 - [Rastreabilidade bovina: SISBOV, PNIB e o cronograma](https://finagro.app/rastreabilidade-bovina) (guia): SISBOV, PNIB e o que muda a partir de 2027.
 - [Rendimento de carcaça bovina: calcule a porcentagem](https://finagro.app/rendimento-de-carcaca) (calculadora): Peso vivo e carcaça viram rendimento e arrobas.
 - [Taxa de lotação: calcule UA por hectare da pastagem](https://finagro.app/taxa-de-lotacao) (calculadora): Converta cabeças e peso em UA por hectare.
-- [Calendário de vacinação bovina: obrigatórias e recomendadas](https://finagro.app/calendario-de-vacinacao-bovina) (guia): O que é obrigatório e o que é recomendação.
+- [Calendário de vacinação bovina 2027: mês a mês e por estado](https://finagro.app/calendario-de-vacinacao-bovina) (guia): O que é obrigatório e o que é recomendação.
 
 ### Leite
 - [Controle leiteiro: como fazer e planilha para baixar](https://finagro.app/controle-leiteiro) (planilha): Como pesar o leite de cada vaca, com planilha.
