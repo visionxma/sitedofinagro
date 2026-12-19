@@ -44,7 +44,7 @@ export default {
     ] },
     { h2: 'Quanto custa', blocos: [
       { p: 'No FINAGRO, o plano Grátis é para sempre e não pede cartão. Entram **1 fazenda**, **você e mais 1 pessoa** e **50 animais com ficha**, com vacinas, GTA, dinheiro e tarefas sem limite. Lote não tem limite de cabeças: o confinamento, o galpão de aves e o tanque de peixe contam como um lote só.' },
-      { p: 'Os planos pagos começam no **Produtor**, R$ 29,90 por mês, com 300 animais com ficha, reprodução e índices. O **Fazenda**, R$ 69,90, vai a 1.500 animais e libera a pesagem pela câmera e as máquinas; o **Grande**, R$ 199,90, não tem limite de animais. No anual, o Produtor sai por R$ 299 por ano e o Fazenda por R$ 699 por ano: pague 10 meses, use 12. Toda conta nova ganha 14 dias com tudo liberado.' },
+      { p: 'Os planos pagos começam no **Produtor**, R$ 29,90 por mês, com 300 animais com ficha, reprodução e índices. O **Fazenda**, R$ 69,90, vai a 1.500 animais e libera a pesagem pela câmera e as máquinas; o **Grande**, R$ 199,90, não tem limite de animais. No anual, o Produtor sai por R$ 299 por ano, o Fazenda por R$ 699 por ano e o Grande por R$ 1.999 por ano: pague 10 meses, use 12. Toda conta nova ganha 14 dias com tudo liberado.' },
       { destaque: 'Não há demonstração para agendar nem vendedor para esperar. Você baixa, conta o que cria e começa a lançar no mesmo dia.' },
     ] },
     { h2: 'Dá para pesar gado pelo celular?', blocos: [
