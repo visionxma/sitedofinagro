@@ -80,13 +80,13 @@ export default {
   atualizado: '2026-12-19',
   secoes: [
     { h2: 'Calendário 2027 mês a mês', blocos: [
-      { p: 'As datas de 2027 saem pela defesa agropecuária de cada estado, em portaria ou aviso; enquanto não saem, cada data da tabela é a última publicada, com o ano. A brucelose não tem um mês único no país: a bezerra entra na idade da vacina aos 3 meses e sai aos 8, então todo mês tem bezerra para vacinar. O que muda de estado para estado é o prazo para comprovar.' },
+      { p: 'As datas de 2027 saem pela defesa agropecuária de cada estado, em portaria ou aviso; enquanto não saem, cada data da tabela é a última que conferimos na fonte oficial, em 19/12/2026, com o ano. A brucelose não tem um mês único no país: a bezerra entra na idade da vacina aos 3 meses e sai aos 8, então todo mês tem bezerra para vacinar. O que muda de estado para estado é o prazo para comprovar.' },
       { tabela: { colunas: ['Quando', 'O que fazer', 'Base'], linhas: [
         ['Todo mês', 'Vacinar contra brucelose a bezerra de 3 a 8 meses', 'IN SDA 10/2017'],
-        ['Janeiro', 'MG: declarar ao IMA as bezerras do 2º semestre. MT: atestado do veterinário. Até 10/01/2026 em MG e 05/01/2026 em MT (última data publicada)', 'IMA e Indea'],
+        ['Janeiro', 'MG: declarar ao IMA as bezerras do 2º semestre. MT: atestado do veterinário. Até 10/01/2026 em MG e 05/01/2026 em MT (a última que conferimos, em 19/12/2026)', 'IMA e Indea'],
         ['1º semestre', 'MG: 1ª etapa, para bezerras de 3 a 8 meses no semestre', 'IMA'],
         ['A cada 180 dias', 'GO: comprovar à Agrodefesa a vacinação das fêmeas', 'IN Agrodefesa 2/2025'],
-        ['Dezembro', 'MG: fim da etapa do 2º semestre. MT: fim do prazo da vacina das bezerras de 3 a 8 meses. Nos dois, 31/12/2025 (última data publicada)', 'IMA e Indea'],
+        ['Dezembro', 'MG: fim da etapa do 2º semestre. MT: fim do prazo da vacina das bezerras de 3 a 8 meses. Nos dois, 31/12/2025 (a última que conferimos, em 19/12/2026)', 'IMA e Indea'],
         ['Mês da 1ª dose', 'Raiva onde é obrigatória (no Amapá: reforço em 30 dias, depois a cada 12 meses)', 'Defesa do estado'],
         ['60 dias antes da monta', 'IBR e BVD nas vacas', 'Recomendação (Embrapa)'],
         ['Ano inteiro', 'Febre aftosa: sem vacina', 'Portarias MAPA 574 e 665'],

@@ -61,6 +61,9 @@ sistemas oficiais; o FINAGRO guarda, soma e lembra.
 Guias, calculadoras e modelos gratuitos para o produtor: finagro.app/guias
 
 ## O que conferir antes de aplicar
-- Importação: o app aceita planilha do Excel (.xlsx) e em CSV, sem converter.
+- Importação: o app aceita planilha do Excel (.xlsx) e em CSV, sem converter. A regra antiga desta lista ("Não
+  escrever 'importa Excel' na loja") caiu em 19/12/2026: o app publicado lê o .xlsx desde 11/10/2026
+  (FINAGRO `origin/no-ar`, `lerPlanilha` em `src/core/planilhaXlsx.js`, usada pela tela de importar,
+  `src/screens/home/importacao/ImportacaoScreen.js`).
 - Preço: não citar planos pagos enquanto a cobrança do app estiver desligada.
 - As capturas de tela da loja não foram avaliadas aqui.
