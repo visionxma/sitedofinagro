@@ -162,7 +162,7 @@ return { vale: vale, completar: completar };
     <div><b data-saida="ganho" data-casas="1" data-prefixo="">31,1</b><span>kg ganhos no período</span></div>
     <div><b data-saida="pesoAntes" data-casas="0" data-prefixo="">462</b><span>kg estimados na anterior</span></div>
   </div>
-  <p class="calc__nota">Equação de Reis e outros, Embrapa Gado de Leite, EPAMIG e UFMG, feita com 483 vacas mestiças leiteiras (principalmente Holandês/Gir). A calculadora aceita de 175 a 220 cm de tórax: abaixo de 175 cm a equação da fonte quase não muda com a fita, e o GMD sairia menor que o real. Aceita vírgula ou ponto (180,5 ou 180.5).</p>
+  <p class="calc__nota">Equação de Reis e outros, Embrapa Gado de Leite, EPAMIG e UFMG, feita com 483 vacas mestiças leiteiras (principalmente Holandês/Gir). A calculadora aceita de 175 a 220 cm de tórax, um corte escolhido por esta página: entre 170 e 174 cm a equação ainda sobe de 2,3 a 3,4 kg por centímetro, menos que os 5 kg de perto de 185 cm, e o GMD tenderia a sair menor que o real. Aceita vírgula ou ponto (180,5 ou 180.5).</p>
 </div>
 <script>
 (() => {
@@ -171,7 +171,7 @@ return { vale: vale, completar: completar };
       const peso = (pt) => (dentro(pt) ? 12174 - 187.41 * pt + 0.9719696 * pt * pt - 0.00162382 * pt * pt * pt : NaN);
       const antes = peso(v.toraxAntes), hoje = peso(v.toraxHoje);
       const mensagem = !dentro(v.toraxAntes) || !dentro(v.toraxHoje)
-        ? 'A calculadora aceita tórax de 175 a 220 cm, a faixa de vaca adulta em que a equação acompanha a fita. Confira as duas medidas.'
+        ? 'A calculadora aceita tórax de 175 a 220 cm. Abaixo de 175 cm (bezerro, novilha pequena), a equação desta página não vale: use a balança ou a tabela da própria fita. Confira as duas medidas.'
         : !(v.dias > 0) ? 'Informe os dias entre as duas medidas: 1 ou mais.' : '';
       return { pesoHoje: hoje, pesoAntes: antes, ganho: hoje - antes, gmd: v.dias > 0 ? (hoje - antes) / v.dias : NaN, mensagem };
     };
@@ -243,7 +243,7 @@ return { vale: vale, completar: completar };
 <tr><th scope="row">220</th><td data-rotulo="Peso estimado">697 kg</td></tr>
 </tbody></table></div>
 <p class="tabela__nota">Calculado pela equação da Embrapa para vacas mestiças leiteiras adultas, de 175 a 220 cm, arredondado ao quilo.</p>
-<p>A tabela e a calculadora começam em 175 cm porque, abaixo disso, a equação da fonte quase não muda com a fita: perto de 165 cm cada centímetro vale menos de 1 kg, contra uns 5 kg perto de 185 cm. Um GMD medido nessa faixa sairia várias vezes menor que o real. Para bezerro, novilha e boi de corte, use a escala impressa na fita própria da categoria. O guia <a href="/peso-do-boi-pela-fita">peso do boi pela fita</a> mostra como passar a fita sem errar a leitura.</p>
+<p>A tabela e a calculadora começam em 175 cm por escolha desta página. Abaixo disso a equação ainda muda com a fita, só que cada vez menos: entre 170 e 174 cm cada centímetro vale de 2,3 a 3,4 kg, perto de 165 cm vale menos de 1 kg, contra uns 5 kg perto de 185 cm. Um GMD medido nessa faixa tenderia a sair menor que o real. Para animal abaixo de 175 cm de tórax (bezerro, novilha pequena), a equação desta página não vale: use a balança ou a tabela impressa na própria fita. Boi de corte também pede a fita da categoria dele. O guia <a href="/peso-do-boi-pela-fita">peso do boi pela fita</a> mostra como passar a fita sem errar a leitura.</p>
 
       <h2 id="como-medir-para-o-gmd-sair-certo">Como medir para o GMD sair certo</h2>
 <ol>

@@ -61,6 +61,6 @@ sistemas oficiais; o FINAGRO guarda, soma e lembra.
 Guias, calculadoras e modelos gratuitos para o produtor: finagro.app/guias
 
 ## O que conferir antes de aplicar
-- Importação: o app aceita planilha em CSV. Não escrever "importa Excel" na loja.
+- Importação: o app aceita planilha do Excel (.xlsx) e em CSV, sem converter.
 - Preço: não citar planos pagos enquanto a cobrança do app estiver desligada.
 - As capturas de tela da loja não foram avaliadas aqui.

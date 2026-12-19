@@ -34,7 +34,7 @@ export const PAGINAS_IG = [
     recursos: [
       ['animais', 'Rebanho', 'Cada boi com <em>ficha e peso.</em>', 'Brinco, raça, lote, pesagem e ganho de peso. A ficha do animal fica no bolso, no curral e no escritório.'],
       ['fluxo', 'Dinheiro', 'O lucro do mês, <em>sem planilha.</em>', 'Venda de gado, compra de ração e conta a pagar no mesmo lugar, com o saldo previsto e o relatório em PDF.'],
-      ['tarefas', 'Sanidade', 'A vacina <em>avisa antes</em> de vencer.', 'O app avisa a vacina antes de vencer, guarda a GTA com a validade e mostra o que fazer hoje na fazenda. Sem limite, inclusive no Grátis.'],
+      ['tarefas', 'Sanidade', 'A vacina <em>avisa antes</em> de vencer.', 'O app avisa a vacina antes de vencer e mostra o que fazer hoje na fazenda. A GTA emitida fica guardada, com a validade e o PDF. Sem limite, inclusive no Grátis.'],
     ],
     faqTitulo: 'Perguntas de quem está começando',
     faq: [],
