@@ -49,7 +49,7 @@ export default {
   description: 'Criação de búfalos no Brasil: as quatro raças, leite para queijo, carne mais magra, vacina de brucelose na búfala, GTA e o que anotar por animal e por lote.',
   h1: 'Criação de búfalos: raças, leite, carne e o que a lei pede',
   pergunta: 'Como funciona a criação de búfalos no Brasil?',
-  resposta: 'Segundo a Emater/RS, quatro raças se destacam no Brasil: Murrah, Mediterrâneo, Jafarabadi e Carabao. A Embrapa descreve o búfalo como animal de leite, de carne e de trabalho, adaptado a solo fraco e a terreno alagado. Na sanidade, a búfala segue o gado: vacina contra brucelose dos três aos oito meses e GTA para sair da fazenda.',
+  resposta: 'Segundo a Emater/RS, quatro raças se destacam no Brasil: Murrah, Mediterrâneo, Jafarabadi e Carabao. A Embrapa descreve o búfalo como animal de leite, carne e trabalho, adaptado a solo fraco e a terreno alagado. Na sanidade, a búfala segue o gado: vacina contra brucelose dos três aos oito meses e GTA (Guia de Trânsito Animal) para sair da fazenda.',
   tela: 'lotes',
   atualizado: '2026-12-19',
   secoes: [
@@ -65,12 +65,12 @@ export default {
     ] },
     { h2: 'Onde o búfalo se cria e quanto rebanho existe', blocos: [
       { p: 'A Embrapa Rondônia descreve o búfalo como animal de leite, de carne e de força de trabalho no campo. Pela rusticidade, pela adaptação a solo de baixa fertilidade e a terreno alagadiço, e por converter alimento fraco em proteína, ele ocupa regiões consideradas inadequadas para o gado.' },
-      { p: 'Segundo a Pesquisa da Pecuária Municipal do IBGE, o Brasil tinha cerca de **1,8 milhão de búfalos** em 2025. O Pará tem a maior população do país, com cerca de 600 mil cabeças, segundo dados do IBGE citados pela Embrapa. Por isso a criação de búfalos é tão forte nas várzeas da Amazônia, mas o animal se cria em todo o país.' },
+      { p: 'Segundo a Pesquisa da Pecuária Municipal do IBGE, o Brasil tinha cerca de **1,8 milhão de búfalos** em 2025. O Pará tem a maior população do país: em 2018 eram cerca de 600 mil cabeças, segundo dados do IBGE citados pela Embrapa. Por isso a criação de búfalos é tão forte nas várzeas da Amazônia, mas o animal se cria em todo o país.' },
     ] },
     { h2: 'Leite e carne de búfalo', blocos: [
-      { p: 'Hoje o mercado de produtos de búfalo no país é muito mais focado no leite, segundo a Embrapa. O motivo está no próprio leite: a Emater/RS explica que o teor alto de sólidos rende mais queijo e outros derivados do que o leite de vaca. Por isso muito criador vende o leite já transformado em queijo.' },
+      { p: 'Hoje o mercado de produtos de búfalo no país é muito mais focado no leite, segundo a Embrapa. O motivo está no próprio leite: a Emater/RS explica que o teor alto de sólidos dá maior rendimento na produção de queijos e de outros alimentos.' },
       { p: 'Outra diferença de manejo: segundo a Emater/RS, não é preciso ordenhar todo dia. Dá para deixar a búfala com o bezerro no campo por alguns períodos e retomar a ordenha depois. Quem faz isso precisa anotar as datas, porque a produção do mês muda junto.' },
-      { p: 'Na carne, a Embrapa analisou 50 animais da raça Murrah e encontrou carne quase 50% mais magra que a bovina: 1,29% de gordura, contra 2,25% do boi criado a pasto. O rendimento de carcaça ficou parecido com o do boi, em 47,7%. Desde 2016 a Embrapa avalia carcaças de búfalos abatidos com 27 meses.' },
+      { p: 'Na carne, um resultado preliminar divulgado pela Embrapa em 2019, com 50 animais da raça Murrah, apontou carne quase 50% mais magra que a bovina: 1,29% de gordura, contra 2,25% do boi criado a pasto. O rendimento de carcaça ficou parecido com o do boi, perto de 47,7%. O estudo avaliava, desde 2016, carcaças de búfalos abatidos com 27 meses.' },
       { p: 'Para medir se o leite paga a conta, o caminho é o mesmo do gado: litros por animal, preço recebido e custo de cada litro. O [controle leiteiro](/controle-leiteiro) mostra como anotar a ordenha.' },
     ] },
     { h2: 'Reprodução e melhoramento genético', blocos: [
@@ -78,8 +78,8 @@ export default {
       { p: 'Seja com touro, seja com inseminação, o que permite escolher as melhores búfalas é a ficha de cada uma: data da cobertura, touro ou sêmen usado, data do parto, sexo da cria e produção da lactação. Sem essa anotação, a búfala que demora a emprenhar passa anos no rebanho sem ninguém perceber.' },
     ] },
     { h2: 'Sanidade, brucelose e GTA na criação de búfalos', blocos: [
-      { p: 'Para a lei, a búfala entra junto com a vaca. Pelo programa nacional de controle da brucelose e da tuberculose (PNCEBT) do MAPA, é obrigatória a vacinação contra brucelose de todas as fêmeas bovinas e bubalinas de três a oito meses de idade. A vacinação é feita sob a responsabilidade de um veterinário cadastrado no serviço estadual. A IN 10/2017 proíbe a vacina B19 em fêmea com mais de oito meses.' },
-      { p: 'A vacina pesa na hora de vender. O MAPA escreve que a emissão de **GTA** para trânsito de bovinos ou bubalinos, qualquer que seja a finalidade, depende de comprovar a vacinação contra brucelose na propriedade de origem. O passo a passo da guia está em [como emitir GTA](/como-emitir-gta).' },
+      { p: 'Para a lei, a búfala entra junto com a vaca. Pelo programa nacional de controle da brucelose e da tuberculose (PNCEBT) do Ministério da Agricultura (MAPA), é obrigatória a vacinação contra brucelose de todas as fêmeas bovinas e bubalinas de três a oito meses de idade. A vacinação é feita sob a responsabilidade de um veterinário cadastrado no serviço estadual. A Instrução Normativa 10/2017 proíbe a vacina B19 em fêmea com mais de oito meses.' },
+      { p: 'A vacina pesa na hora de vender. O MAPA escreve que a emissão de **GTA** (Guia de Trânsito Animal) para trânsito de bovinos ou bubalinos, qualquer que seja a finalidade, depende de comprovar a vacinação contra brucelose na propriedade de origem. O passo a passo da guia está em [como emitir GTA](/como-emitir-gta).' },
       { p: 'Vem mais uma regra pela frente. O Plano Nacional de Identificação Individual de Bovinos e Búfalos (PNIB) prevê que, a partir de 1º de janeiro de 2033, nenhum bovino ou búfalo poderá ser movimentado sem estar identificado um a um e cadastrado no sistema. O cronograma completo está no guia do [PNIB](/pnib).' },
       { destaque: 'As demais vacinas e o vermífugo do búfalo são definidos pelo veterinário, conforme as doenças da sua região. Este guia é informativo e não substitui o veterinário nem a defesa agropecuária do seu estado.' },
     ] },
@@ -98,7 +98,7 @@ export default {
   noFinagro: { h2: 'A criação de búfalos no FINAGRO', itens: [
     'Búfalos é uma criação própria no app, de leite ou de corte, com as raças Murrah, Mediterrâneo, Jafarabadi, Carabao, Baio e mestiço.',
     'Os lotes já trazem as categorias do búfalo: búfalas em leite, búfalas secas, novilhas, bezerros e bezerras, búfalos de engorda e reprodutores.',
-    'O app avisa quando há bezerra búfala de 3 a 8 meses sem a vacina de brucelose anotada.',
+    'O app avisa quando há bezerra búfala com ficha, de 3 a 8 meses, sem a vacina de brucelose anotada.',
     'Na búfala com ficha, a cobertura ou a inseminação lançada mostra o parto previsto, contado em 310 dias (reprodução a partir do plano Produtor).',
     'O app não emite GTA: ele guarda as guias que você emitiu, com a validade e o PDF. Leite, queijo e venda de animais entram nas receitas.',
   ] },
@@ -106,10 +106,10 @@ export default {
   faqTitulo: 'Perguntas sobre criação de búfalos',
   faq: [
     ['Quais são as raças de búfalo no Brasil?', 'Segundo a Emater/RS, quatro raças se destacam: Murrah, de leite e também de carne; Mediterrâneo, de dupla aptidão; Jafarabadi, de porte maior e dupla aptidão; e Carabao, o búfalo-do-pântano, adaptado a áreas alagadas.'],
-    ['Búfala precisa tomar vacina de brucelose?', 'Sim. Pelo PNCEBT do MAPA, é obrigatória a vacinação contra brucelose de todas as fêmeas bovinas e bubalinas de três a oito meses de idade, sob responsabilidade de veterinário cadastrado no serviço estadual.'],
-    ['A carne de búfalo é mais magra que a de boi?', 'Segundo a Embrapa, sim. Em 50 animais da raça Murrah, a gordura média da carne ficou em 1,29%, contra 2,25% da carne de boi criado a pasto, e o rendimento de carcaça foi parecido, em 47,7%.'],
-    ['Precisa de GTA para transportar búfalo?', 'Sim. E o MAPA condiciona a emissão da GTA de bovinos ou bubalinos à comprovação da vacina de brucelose na propriedade de origem. As demais exigências mudam de estado para estado.'],
-    ['Onde fica o maior rebanho de búfalos do Brasil?', 'No Pará, com cerca de 600 mil cabeças, segundo dados do IBGE citados pela Embrapa. No país inteiro, a Pesquisa da Pecuária Municipal do IBGE contou cerca de 1,8 milhão de búfalos em 2025.'],
+    ['Búfala precisa tomar vacina de brucelose?', 'Sim. Pelo PNCEBT, o programa de brucelose e tuberculose do Ministério da Agricultura (MAPA), é obrigatória a vacinação contra brucelose de todas as fêmeas bovinas e bubalinas de três a oito meses de idade, sob responsabilidade de veterinário cadastrado no serviço estadual.'],
+    ['A carne de búfalo é mais magra que a de boi?', 'Em resultado preliminar divulgado pela Embrapa em 2019, sim. Em 50 animais da raça Murrah, a gordura média da carne ficou em 1,29%, contra 2,25% da carne de boi criado a pasto, e o rendimento de carcaça foi parecido com o do boi, perto de 47,7%.'],
+    ['Precisa de GTA para transportar búfalo?', 'Sim. E o Ministério da Agricultura (MAPA) condiciona a emissão da GTA (Guia de Trânsito Animal) de bovinos ou bubalinos à comprovação da vacina de brucelose na propriedade de origem. As demais exigências mudam de estado para estado.'],
+    ['Onde fica o maior rebanho de búfalos do Brasil?', 'No Pará: em 2018 eram cerca de 600 mil cabeças, segundo dados do IBGE citados pela Embrapa. No país inteiro, a Pesquisa da Pecuária Municipal do IBGE contou cerca de 1,8 milhão de búfalos em 2025.'],
   ],
   fontes: [
     { nome: 'Emater/RS na Expointer 2026, Bubalinocultura mostra potencial produtivo', url: EXPO26 },
