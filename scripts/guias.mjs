@@ -158,6 +158,124 @@ function scriptCalc(c) {
 </script>`;
 }
 
+// Diagnóstico de múltipla escolha (`diag`, 19/12/2026): perguntas com 2 a 4 opções que valem pontos, nota de 0 a 10,
+// nível em palavras e as 3 prioridades (as de pior resposta), cada uma com o custo, o primeiro passo e o que o app faz.
+// A calculadora (`calc`) não serve: aceita até 6 campos e só devolve número. Mesma regra dela: `diag.calcular` é função
+// PURA, copiada como texto para a página e conferida pelo portão com os `exemplos`. Nada vai a servidor. Guia sem `diag`
+// sai igual, byte a byte. Formato no conteudo/guias/LEIA.md.
+function diagnostico(d, slug) {
+  const p = `d-${slug.slice(0, 18)}`;
+  const n = d.perguntas.length;
+  const dados = JSON.stringify({ niveis: d.niveis.map(([, nome, texto]) => [nome, texto]), perguntas: d.perguntas.map((q) => [q.tema, q.custo, q.passo, q.finagro]) }).replace(/</g, '\\u003c');
+  const pergunta = (q, k) => `<li class="diag__q"><fieldset><legend><span class="diag__num" aria-hidden="true">${k + 1}</span><span class="diag__tema">${esc(q.tema)}</span><span class="diag__texto">${esc(q.pergunta)}</span></legend>
+      <div class="diag__opcoes diag__opcoes--n${q.opcoes.length}">${q.opcoes.map(([rotulo, pontos], j) => `<label class="diag__op"><input type="radio" name="${p}-${q.id}" value="${pontos}" data-max="${Math.max(...q.opcoes.map((o) => o[1]))}"${j === 0 ? ' required' : ''}><span>${esc(rotulo)}</span></label>`).join('')}</div></fieldset></li>`;
+  return `<h2 id="diagnostico">${esc(d.titulo)}</h2>
+<form class="diag" data-diag aria-labelledby="diagnostico" novalidate>
+  ${d.aviso ? `<p class="diag__aviso">${rico(d.aviso)}</p>` : ''}
+  <ol class="diag__lista">
+    ${d.perguntas.map(pergunta).join('\n    ')}
+  </ol>
+  <div class="diag__resultado" id="diagnostico-resultado">
+    <p class="diag__falta" data-diag-falta aria-live="polite">Responda as ${n} perguntas e a nota aparece aqui. Faltam ${n}.</p>
+    <div class="diag__pronto" data-diag-pronto hidden>
+      <div class="diag__placar"><p class="diag__nota"><b data-diag-nota>0</b><span>de 10</span></p><div><strong data-diag-nivel></strong><p data-diag-nivel-texto></p></div></div>
+      <h3 class="diag__h3" data-diag-titulo-prio>Por onde começar</h3>
+      <ol class="diag__prio" data-diag-prio></ol>
+      <div class="diag__acoes"><a class="botao botao--cheio" href="${APP}" data-lugar="diagnostico-resultado">Começar grátis ${seta}</a><button class="botao botao--linha" type="reset">Refazer</button></div>
+      ${d.nota ? `<p class="diag__rodape">${rico(d.nota)}</p>` : ''}
+    </div>
+  </div>
+</form>
+<style>
+.diag { display: grid; gap: 1rem; margin-top: 1rem; }
+.diag__aviso { margin: 0; font-size: var(--t-peq); color: var(--tinta-2); }
+.diag__lista { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; counter-reset: none; }
+.diag__q { margin: 0; padding: 0; }
+.diag__q::before, .diag__q::marker { content: none; }
+.diag fieldset { min-width: 0; margin: 0; padding: 1rem; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--superficie); box-shadow: var(--sombra-1); transition: border-color .2s var(--saida); }
+.diag__q:has(input:checked) fieldset { border-color: rgb(5 131 1 / .45); }
+.diag legend { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: .6rem; float: left; width: 100%; margin-bottom: .75rem; padding: 0; }
+.diag legend + * { clear: both; }
+.diag__num { grid-row: span 2; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--verde-botao); color: #fff; font: 700 .9375rem/1 var(--f-titulo); }
+.diag__q:has(input:checked) .diag__num { background: var(--verde-fundo); }
+.diag__tema { font-size: .875rem; font-weight: 700; color: var(--verde-botao); line-height: 1.3; }
+.diag__texto { font: 700 var(--t-h3)/1.25 var(--f-titulo); color: var(--tinta); }
+.diag__opcoes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+.diag__opcoes--n3 { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 40rem) { .diag__opcoes--n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.diag__op { position: relative; display: flex; align-items: center; gap: .55rem; min-height: 3rem; padding: .6rem .7rem; border: 1.5px solid var(--linha); border-radius: .875rem; background: var(--papel); color: var(--tinta); font-size: 1rem; line-height: 1.3; cursor: pointer; transition: border-color .18s var(--saida), background-color .18s var(--saida), transform .14s var(--saida); }
+.diag__op span { min-width: 0; overflow-wrap: break-word; }
+.diag__op input { flex: none; width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--verde-botao); }
+.diag__op:has(input:checked) { border-color: var(--verde-botao); background: var(--verde-claro); font-weight: 600; }
+.diag__op:has(input:focus-visible) { outline: 3px solid rgb(0 166 0 / .45); outline-offset: 2px; }
+.diag__op:active { transform: scale(.98); }
+@media (hover: hover) and (pointer: fine) { .diag__op:hover { border-color: var(--verde); } }
+.diag__resultado { padding: 1.25rem; border-radius: var(--raio); background: var(--superficie); border: 1px solid var(--linha); box-shadow: var(--sombra-2); scroll-margin-top: calc(var(--topo-h) + 1rem); }
+.diag__falta { margin: 0; font-weight: 600; color: var(--tinta-2); }
+.diag__pronto { display: grid; gap: 1rem; }
+.diag__pronto[hidden] { display: none; }
+.diag__placar { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1rem; align-items: center; }
+.diag__nota { display: grid; justify-items: center; align-content: center; gap: .2rem; min-width: 6.5rem; margin: 0; padding: .9rem 1rem; border-radius: .875rem; background: var(--verde-botao); color: #fff; }
+.diag__nota b { font: 800 clamp(2.25rem, 1.8rem + 2vw, 3.25rem)/1 var(--f-titulo); }
+.diag__nota span { font-size: .875rem; color: rgb(255 255 255 / .9); }
+.diag__placar strong { display: block; font: 700 var(--t-h3)/1.25 var(--f-titulo); color: var(--verde-fundo); }
+.diag__placar p { margin: .3rem 0 0; font-size: 1rem; color: var(--tinta-2); }
+.diag__h3 { margin: 0; font: 700 var(--t-h3)/1.25 var(--f-titulo); }
+.diag__prio { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
+.diag__prio li { display: grid; gap: .45rem; padding: 1rem; border-radius: .875rem; background: var(--papel); border: 1px solid var(--linha); }
+.diag__prio li::before, .diag__prio li::marker { content: none; }
+.diag__prio strong { font: 700 1.0625rem/1.3 var(--f-titulo); color: var(--tinta); }
+.diag__prio p { margin: 0; font-size: 1rem; line-height: 1.45; color: var(--tinta-2); }
+.diag__prio b { color: var(--tinta); }
+.diag__acoes { display: flex; flex-wrap: wrap; gap: .5rem; }
+.diag__acoes > * { flex: 1 1 9rem; justify-content: center; min-height: 3rem; }
+.diag__rodape { margin: 0; font-size: var(--t-peq); color: var(--tinta-3); }
+@media (prefers-reduced-motion: no-preference) { .diag__pronto:not([hidden]) { animation: diag-entra .4s var(--saida) both; } }
+@keyframes diag-entra { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+</style>
+<script>
+(() => {
+  const calcular = ${d.calcular.toString()};
+  const dados = ${dados};
+  const caixa = document.querySelector('[data-diag]');
+  if (!caixa) return;
+  const grupos = [].slice.call(caixa.querySelectorAll('.diag__q'));
+  const falta = caixa.querySelector('[data-diag-falta]'), pronto = caixa.querySelector('[data-diag-pronto]');
+  const el = (tag, texto, classe) => { const e = document.createElement(tag); if (texto) e.textContent = texto; if (classe) e.className = classe; return e; };
+  const linha = (rotulo, texto) => { const p = el('p'); p.appendChild(el('b', rotulo + ': ')); p.appendChild(document.createTextNode(texto)); return p; };
+  function roda() {
+    const pontos = [], maximos = [];
+    grupos.forEach((g) => { const m = g.querySelector('input:checked'); pontos.push(m ? Number(m.value) : NaN); maximos.push(Number(g.querySelector('input').dataset.max)); });
+    const faltam = pontos.filter((x) => isNaN(x)).length;
+    if (faltam) {
+      falta.textContent = faltam === pontos.length ? 'Responda as ' + pontos.length + ' perguntas e a nota aparece aqui. Faltam ' + faltam + '.' : 'Falta' + (faltam > 1 ? 'm ' + faltam + ' perguntas' : ' 1 pergunta') + ' para a nota.';
+      pronto.hidden = true; return;
+    }
+    const r = calcular({ pontos, maximos });
+    caixa.querySelector('[data-diag-nota]').textContent = r.nota.toLocaleString('pt-BR', { minimumFractionDigits: r.nota % 1 ? 1 : 0, maximumFractionDigits: 1 });
+    caixa.querySelector('[data-diag-nivel]').textContent = dados.niveis[r.nivel][0];
+    caixa.querySelector('[data-diag-nivel-texto]').textContent = dados.niveis[r.nivel][1];
+    const lista = caixa.querySelector('[data-diag-prio]');
+    lista.textContent = '';
+    caixa.querySelector('[data-diag-titulo-prio]').textContent = r.prioridades.length ? (r.prioridades.length > 1 ? 'Suas ' + r.prioridades.length + ' prioridades, por onde começar' : 'Sua prioridade') : 'Nenhuma área com falta: mantenha o controle em dia';
+    r.prioridades.forEach((i, k) => {
+      const q = dados.perguntas[i], li = el('li');
+      li.appendChild(el('strong', (k + 1) + '. ' + q[0]));
+      li.appendChild(linha('O que custa', q[1]));
+      li.appendChild(linha('Hoje, no papel', q[2]));
+      li.appendChild(linha('No FINAGRO', q[3]));
+      lista.appendChild(li);
+    });
+    falta.textContent = 'As ' + pontos.length + ' respondidas. Mude qualquer resposta e a nota se refaz na hora.';
+    pronto.hidden = false;
+  }
+  caixa.addEventListener('change', roda);
+  caixa.addEventListener('reset', () => setTimeout(() => { roda(); grupos[0].querySelector('input').focus(); }, 0));
+  roda();
+})();
+</script>`;
+}
+
 function modelo(m) {
   const parte = (p) => {
     const t = Object.keys(p)[0], v = p[t];
@@ -336,7 +454,7 @@ function pagina(g, mapa) {
     </div>
     <div class="artigo__grade">
     <div class="artigo__corpo">
-${g.calc ? calculadora(g.calc, g.slug) + '\n' : ''}${(() => {
+${g.calc ? calculadora(g.calc, g.slug) + '\n' : ''}${g.diag ? diagnostico(g.diag, g.slug) + '\n' : ''}${(() => {
   // A seção do app fica no fim, ou depois da seção de número `noFinagro.depoisDe` nas páginas de quem está escolhendo.
   const partes = g.secoes.map((s) => `      <h2 id="${id(s.h2)}">${esc(s.h2)}</h2>\n${s.blocos.map(bloco).join('\n')}`);
   const app = `      <h2 id="no-finagro">${esc(g.noFinagro.h2)}</h2>\n      <ul>\n${g.noFinagro.itens.map((i) => `        <li>${rico(i)}</li>`).join('\n')}\n      </ul>`;
@@ -356,7 +474,7 @@ ${g.faq.map(([q, a]) => `        <details name="faq"><summary>${esc(q)}</summary
     </div>
     <aside class="artigo__lado" aria-label="Nesta página">
       <nav class="artigo__indice" aria-label="Seções desta página"><p>Nesta página</p><ol>
-        ${[...(g.calc ? [['calculadora', g.calc.titulo]] : []), ...(() => { const l = g.secoes.map((s) => [id(s.h2), s.h2]); l.splice(Number.isInteger(g.noFinagro.depoisDe) ? g.noFinagro.depoisDe : l.length, 0, ['no-finagro', g.noFinagro.h2]); return l; })(), ['perguntas', 'Perguntas frequentes']].map(([a, t]) => `<li><a href="#${a}">${esc(t)}</a></li>`).join('')}
+        ${[...(g.calc ? [['calculadora', g.calc.titulo]] : []), ...(g.diag ? [['diagnostico', g.diag.titulo]] : []), ...(() => { const l = g.secoes.map((s) => [id(s.h2), s.h2]); l.splice(Number.isInteger(g.noFinagro.depoisDe) ? g.noFinagro.depoisDe : l.length, 0, ['no-finagro', g.noFinagro.h2]); return l; })(), ['perguntas', 'Perguntas frequentes']].map(([a, t]) => `<li><a href="#${a}">${esc(t)}</a></li>`).join('')}
       </ol></nav>
       <div class="artigo__convite"><strong>FINAGRO</strong><p>Rebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.</p><ul><li>Grátis para sempre, sem cartão</li><li>Lote sem limite de cabeças</li><li>14 dias com tudo liberado</li></ul><a class="botao botao--cheio" href="${APP}">Começar grátis</a><a class="artigo__convite-loja" href="${LOJA}" target="_blank" rel="noopener">Baixar para iPhone</a></div>
     </aside>

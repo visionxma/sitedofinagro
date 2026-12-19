@@ -194,7 +194,42 @@ async function confere(arquivo) {
   }
   if (totalPalavras < 420) falha(`texto curto: cerca de ${totalPalavras} palavras (pelo menos 420; bom a partir de 600)`);
   // ── calculadora ──
-  if (g.tipo === 'calculadora' && !g.calc) falha('tipo calculadora sem o campo `calc`');
+  if (g.tipo === 'calculadora' && !g.calc && !g.diag) falha('tipo calculadora sem o campo `calc` (ou `diag`)');
+  // ── diagnóstico de múltipla escolha (19/12/2026) ──
+  if (g.diag) {
+    const d = g.diag;
+    if (!d.titulo || !Array.isArray(d.perguntas) || !Array.isArray(d.niveis) || typeof d.calcular !== 'function') falha('diag precisa de titulo, perguntas, niveis e calcular');
+    else {
+      if (d.perguntas.length < 5 || d.perguntas.length > 12) falha(`diag com ${d.perguntas.length} perguntas (de 5 a 12)`);
+      const ids = new Set();
+      for (const q of d.perguntas) {
+        if (!/^[a-z][a-zA-Z0-9]*$/.test(q.id || '') || ids.has(q.id)) falha(`diag: id de pergunta inválido ou repetido "${q.id}"`);
+        ids.add(q.id);
+        for (const k of ['tema', 'pergunta', 'custo', 'passo', 'finagro']) if (!q[k]) falha(`diag: pergunta ${q.id} sem ${k}`);
+        if ((q.tema || '').length > 40) falha(`diag: tema longo (${q.tema.length}, até 40): ${q.tema}`);
+        if (!String(q.pergunta || '').trim().endsWith('?')) falha(`diag: pergunta sem interrogação: ${q.pergunta}`);
+        if (!Array.isArray(q.opcoes) || q.opcoes.length < 2 || q.opcoes.length > 4) falha(`diag: pergunta ${q.id} com ${q.opcoes?.length} opções (de 2 a 4)`);
+        else {
+          const pts = q.opcoes.map((o) => o[1]);
+          if (pts.some((x) => !Number.isFinite(x) || x < 0)) falha(`diag: pergunta ${q.id} com pontos que não são número`);
+          if (Math.min(...pts) !== 0 || Math.max(...pts) <= 0) falha(`diag: pergunta ${q.id} precisa de uma opção com 0 ponto e uma com mais de 0`);
+          for (const [r] of q.opcoes) if (!r || r.length > 70) falha(`diag: opção vazia ou longa (até 70): ${r}`);
+        }
+        for (const k of ['custo', 'passo', 'finagro']) if (/\*\*|\]\(/.test(q[k] || '')) falha(`diag: ${k} de ${q.id} com negrito ou link (vai como texto puro)`);
+      }
+      let pura;
+      try { pura = new Function(`return (${d.calcular.toString()})`)(); } catch (e) { falha(`diag.calcular não se sustenta sozinha: ${e.message}`); }
+      const maximos = d.perguntas.map((q) => Math.max(...(q.opcoes || [[0, 1]]).map((o) => o[1])));
+      if (!Array.isArray(d.exemplos) || d.exemplos.length < 4) falha('diag precisa de pelo menos 4 `exemplos` (tudo ruim, tudo bom e mistos) conferidos à mão');
+      else if (pura) for (const ex of d.exemplos) {
+        let r; try { r = pura({ pontos: ex.pontos, maximos }); } catch (e) { falha(`diag: exemplo quebra a função: ${e.message}`); continue; }
+        if (!(Math.abs(r?.nota - ex.nota) < 0.001)) falha(`diag: exemplo ${JSON.stringify(ex.pontos)} deu nota ${r?.nota}, esperado ${ex.nota}`);
+        if (ex.nivel != null && r?.nivel !== ex.nivel) falha(`diag: exemplo ${JSON.stringify(ex.pontos)} deu nível ${r?.nivel}, esperado ${ex.nivel}`);
+        if (ex.prioridades && JSON.stringify(r?.prioridades) !== JSON.stringify(ex.prioridades)) falha(`diag: exemplo ${JSON.stringify(ex.pontos)} deu prioridades ${JSON.stringify(r?.prioridades)}, esperado ${JSON.stringify(ex.prioridades)}`);
+        if (!(r?.nivel >= 0 && r.nivel < d.niveis.length)) falha(`diag: nível ${r?.nivel} fora da lista de niveis`);
+      }
+    }
+  }
   if (g.calc) {
     const c = g.calc;
     if (!c.titulo || !Array.isArray(c.campos) || !Array.isArray(c.saidas) || typeof c.calcular !== 'function') falha('calc precisa de titulo, campos, saidas e calcular');
@@ -217,9 +252,9 @@ async function confere(arquivo) {
     }
   }
   // ── escrita ──
-  const tudo = JSON.stringify({ ...g, calc: g.calc ? { ...g.calc, calcular: undefined } : undefined });
+  const tudo = JSON.stringify({ ...g, calc: g.calc ? { ...g.calc, calcular: undefined } : undefined, diag: g.diag ? { ...g.diag, calcular: undefined, exemplos: undefined } : undefined });
   for (const [re, msg] of VETADAS) { const m = tudo.match(re); if (m) falha(`${msg} — achado: "${tudo.slice(Math.max(0, m.index - 30), m.index + 40).replace(/\s+/g, ' ')}"`); }
-  const promessa = JSON.stringify([g.noFinagro, g.cta]);
+  const promessa = JSON.stringify([g.noFinagro, g.cta, ...(g.diag?.perguntas || []).map((q) => q.finagro)]);
   for (const [re, msg] of NAO_FAZ) { const m = promessa.match(re); if (m) falha(`promessa que o app não cumpre (${msg}) — achado: "${promessa.slice(Math.max(0, m.index - 30), m.index + 50)}"`); }
   for (const f of g.fontes || []) { if (!f.nome || !/^https:\/\//.test(f.url || '')) falha(`fonte malformada: ${JSON.stringify(f).slice(0, 80)}`); }
   // ── provas ──
