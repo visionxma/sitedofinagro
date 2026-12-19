@@ -1428,7 +1428,8 @@ Ficha do animal com brinco, raça, sexo, nascimento, peso e foto, e lote de qual
 Pesagem com o ganho entre uma e outra, e aviso de animal sem pesar há mais de 60 dias.
 Vacinas e sanidade, com aviso das bezerras na idade da vacina de brucelose ainda sem a vacina anotada.
 Reprodução com parto previsto e desmame, direto da ficha.
-GTA registrada por fazenda, com o PDF da guia, e a tela O que vence com as vacinas e declarações do seu estado.
+GTA registrada por fazenda, com o PDF da guia.
+A tela O que vence, com as vacinas e declarações do seu estado.
 Quanto custa
 No FINAGRO, o plano Grátis é para sempre e não pede cartão. Entram 1 fazenda, você e mais 1 pessoa e 50 animais com ficha, com vacinas, GTA, dinheiro e tarefas sem limite. Lote não tem limite de cabeças: o confinamento, o galpão de aves e o tanque de peixe contam como um lote só.
 Os planos pagos começam no Produtor, R$ 29,90 por mês, com 300 animais com ficha, reprodução e índices. O Fazenda, R$ 69,90, vai a 1.500 animais e libera a pesagem pela câmera e as máquinas; o Grande, R$ 199,90, não tem limite de animais. No anual, o Produtor sai por R$ 299 por ano e o Fazenda por R$ 699 por ano: pague 10 meses, use 12. Toda conta nova ganha 14 dias com tudo liberado.
@@ -4386,7 +4387,7 @@ Obrigações: PNCEBT (Ministério da Agricultura) e defesa de cada estado. Recom
 Prazos de brucelose por estado
 A vacina é a mesma em todo o país. O prazo e a forma de comprovar são do estado, e só entram aqui os que lemos na fonte oficial.
 Goiás: a Instrução Normativa 2/2025 da Agrodefesa manda comprovar a vacinação das fêmeas a cada 180 dias, contados da data da vacina. Passados 180 dias sem comprovação, a propriedade fica bloqueada para o trânsito de bovinos e bubalinos.
-Minas Gerais: a vacinação corre em duas etapas por semestre. Na segunda etapa de 2025, o prazo foi vacinar até 31 de dezembro e declarar ao IMA até 10 de janeiro de 2026.
+Minas Gerais: a vacinação corre em duas etapas, uma por semestre. Na segunda etapa de 2025, o prazo foi vacinar até 31 de dezembro e declarar ao IMA até 10 de janeiro de 2026.
 Mato Grosso: o prazo da vacina terminou em 31 de dezembro, o atestado do veterinário foi até 05 de janeiro de 2026, e quem não vacina fica sujeito a multa de 01 UPF/MT por animal.
 Santa Catarina: só a vacina RB51 é autorizada.
 Estado que não está na lista segue a regra federal: bezerra de 3 a 8 meses vacinada, com veterinário cadastrado. Para o prazo de comprovar, procure a defesa agropecuária do seu estado.
@@ -4526,7 +4527,7 @@ Repita a volta e anote quando duas leituras baterem.
 Compare fita com fita. Misturar fita numa pesagem e balança na outra soma o erro dos dois instrumentos no ganho.
 Intervalo curto engana. Perto de 186 cm, cada centímetro de tórax vale cerca de 6 kg na equação, então 2 cm de leitura errada mudam o peso em uns 11 kg. Em 15 dias, esses 11 kg mudam o GMD em 0,73 kg por dia; em 60 dias, em 0,18. Quanto mais dias entre as medidas, menos o erro de leitura pesa no ganho.
 E pesar pela foto?
-Pesar pela foto existe, mas é uma estimativa e costuma ser função paga. No FINAGRO, a pesagem pela câmera é uma função do plano Fazenda (R$ 69,90 por mês, ou R$ 699 por ano: pague 10 meses, use 12) ou avulsa, por R$ 14,90 por mês, em qualquer plano. Ela entrega uma faixa de peso, nunca um número de balança, e o peso estimado fica separado das pesagens de verdade no histórico do animal.
+Pesar pela foto existe, mas é uma estimativa e costuma ser função paga. No FINAGRO, a pesagem pela câmera é uma função do plano Fazenda (R$ 69,90 por mês, ou R$ 699 por ano: pague 10 meses, use 12) ou avulsa, por R$ 14,90 por mês. Ela entrega uma faixa de peso, nunca um número de balança, e o peso estimado fica separado das pesagens de verdade no histórico do animal.
 O que é grátis para sempre no FINAGRO é a pesagem anotada: você lança o peso da balança ou da fita, e o app guarda e faz a conta do ganho. Conta nova tem 14 dias com tudo liberado, câmera inclusive, para testar antes de decidir.
 Foto e fita estimam. Balança pesa. O histórico mostra se o animal está ganhando.
 A pesagem no FINAGRO

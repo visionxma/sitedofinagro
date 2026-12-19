@@ -73,7 +73,7 @@ export default {
     '**Pesagem** com o ganho entre uma e outra, e aviso de animal sem pesar há mais de 60 dias.',
     '**Vacinas e sanidade**, com aviso das bezerras na idade da vacina de brucelose ainda sem a vacina anotada.',
     '**Reprodução** com parto previsto e desmame, direto da ficha.',
-    '**GTA** registrada por fazenda, com o PDF da guia, e a tela **O que vence** com as vacinas e declarações do seu estado.',
+    '**GTA** registrada por fazenda, com o PDF da guia. Em outra tela, **O que vence**, ficam as vacinas e declarações do seu estado.',
   ] },
   cta: { forte: 'Seu rebanho no celular ainda hoje, sem agendar demonstração.', texto: '14 dias com tudo liberado, sem cartão. Depois, 50 animais com ficha grátis para sempre.' },
   faqTitulo: 'Perguntas sobre aplicativo de controle de gado',

@@ -108,7 +108,7 @@ export default {
       { p: 'A vacina é a mesma em todo o país. O prazo e a forma de comprovar são do estado, e só entram aqui os que lemos na fonte oficial.' },
       { ul: [
         '**Goiás:** a Instrução Normativa 2/2025 da Agrodefesa manda comprovar a vacinação das fêmeas a cada 180 dias, contados da data da vacina. Passados 180 dias sem comprovação, a propriedade fica bloqueada para o trânsito de bovinos e bubalinos.',
-        '**Minas Gerais:** a vacinação corre em duas etapas por semestre. Na segunda etapa de 2025, o prazo foi vacinar até 31 de dezembro e declarar ao IMA até 10 de janeiro de 2026.',
+        '**Minas Gerais:** a vacinação corre em duas etapas, uma por semestre. Na segunda etapa de 2025, o prazo foi vacinar até 31 de dezembro e declarar ao IMA até 10 de janeiro de 2026.',
         '**Mato Grosso:** o prazo da vacina terminou em 31 de dezembro, o atestado do veterinário foi até 05 de janeiro de 2026, e quem não vacina fica sujeito a multa de 01 UPF/MT por animal.',
         '**Santa Catarina:** só a vacina RB51 é autorizada.',
       ] },
