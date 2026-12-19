@@ -21,7 +21,7 @@ export const GRUPOS = {
   lavoura: ['Lavoura', 'Caderno de campo, custo por hectare e contas do plantio.'],
   dinheiro: ['Dinheiro e imposto', 'Caixa, crédito rural, nota e o que a Receita pede.'],
   terra: ['Terra e documentos', 'Medidas agrárias, cadastros e contratos do imóvel rural.'],
-  criacoes: ['Outras criações', 'Aves, suínos, peixes e abelhas.'],
+  criacoes: ['Outras criações', 'Búfalos, ovelhas, cabras, aves, suínos, peixes e abelhas.'],
 };
 export const TIPOS = { guia: 'Guia', calculadora: 'Calculadora', modelo: 'Modelo pronto', planilha: 'Planilha', comparativo: 'Comparativo' };
 // Telas reais do app (montagem de demonstração) que podem ir no celular do topo, com o texto alternativo conferido.
