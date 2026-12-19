@@ -80,6 +80,7 @@ Produtor rural brasileiro de qualquer tamanho: do sítio com 12 vacas de leite �
 - [Índices zootécnicos: prenhez, natalidade e desfrute](https://finagro.app/indices-zootecnicos) (calculadora): Prenhez, natalidade, desmama e desfrute.
 - [Peso do boi pela fita: como medir sem balança](https://finagro.app/peso-do-boi-pela-fita) (guia): Meça o tórax e estime o peso sem balança.
 - [Planilha de controle de gado grátis: modelo em Excel](https://finagro.app/planilha-de-controle-de-gado) (planilha): Planilha grátis para baixar, em Excel e CSV.
+- [PNIB: o que muda em 2027, 2030 e 2033 para o seu gado](https://finagro.app/pnib) (guia): O que o PNIB exige em 2027, 2030 e 2033 e o que fazer agora.
 - [Rastreabilidade bovina: SISBOV, PNIB e o cronograma](https://finagro.app/rastreabilidade-bovina) (guia): SISBOV, PNIB e o que muda a partir de 2027.
 - [Rendimento de carcaça bovina: calcule a porcentagem](https://finagro.app/rendimento-de-carcaca) (calculadora): Peso vivo e carcaça viram rendimento e arrobas.
 - [Taxa de lotação: calcule UA por hectare da pastagem](https://finagro.app/taxa-de-lotacao) (calculadora): Converta cabeças e peso em UA por hectare.

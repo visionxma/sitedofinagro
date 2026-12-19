@@ -1196,8 +1196,8 @@ Endereço: https://finagro.app/guias
 FINAGRO
 Guias
 Guias, calculadoras e modelos para tocar a fazenda
-79 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
-79páginas
+80 páginas gratuitas, com a conta feita na hora e a fonte oficial de cada regra. Sem cadastro para ler, calcular ou baixar.
+80páginas
 14calculadoras
 8modelos e planilhas
 Escolher um aplicativoGado de corteLeiteLavouraDinheiro e impostoTerra e documentosOutras criações
@@ -1237,6 +1237,7 @@ Modelo prontoFicha de controle de gadoFicha individual do animal, pronta para im
 CalculadoraÍndices zootécnicosPrenhez, natalidade, desmama e desfrute.
 GuiaPeso do boi pela fitaMeça o tórax e estime o peso sem balança.
 PlanilhaPlanilha de controle de gadoPlanilha grátis para baixar, em Excel e CSV.
+GuiaPNIB, guia práticoO que o PNIB exige em 2027, 2030 e 2033 e o que fazer agora.
 GuiaRastreabilidade bovinaSISBOV, PNIB e o que muda a partir de 2027.
 CalculadoraRendimento de carcaçaPeso vivo e carcaça viram rendimento e arrobas.
 CalculadoraTaxa de lotaçãoConverta cabeças e peso em UA por hectare.
@@ -3411,7 +3412,7 @@ Fontes
 Embrapa Pecuária Sudeste, Escore da condição corporal e sua aplicação no manejo reprodutivo de ruminantes (Circular Técnica 57)
 Veja também
 Estação de montaCalculadora de gestaçãoCalculadora de GMDTodos os guiasDo mesmo assunto
-Ficha de controle de gadoÍndices zootécnicosPeso do boi pela fitaPlanilha de controle de gadoRastreabilidade bovina
+Ficha de controle de gadoÍndices zootécnicosPeso do boi pela fitaPlanilha de controle de gadoPNIB, guia prático
 Nesta página
 O que é o escore de condição corporal
 Escala de 1 a 5 para gado de corte
@@ -3498,7 +3499,7 @@ Fontes
 Embrapa Gado de Corte, Estação de Monta em Rebanhos de Gado de Corte (Comunicado Técnico 134)
 Veja também
 Calculadora de gestaçãoEscore corporal bovinoÍndices zootécnicosTodos os guiasDo mesmo assunto
-Ficha de controle de gadoPeso do boi pela fitaPlanilha de controle de gadoRastreabilidade bovinaRendimento de carcaça
+Ficha de controle de gadoPeso do boi pela fitaPlanilha de controle de gadoPNIB, guia práticoRastreabilidade bovina
 Nesta página
 O que é estação de monta
 Por que concentrar os nascimentos
@@ -3592,7 +3593,7 @@ Embrapa Gado de Corte, fichas para controle zootécnico de bovinos de corte
 Embrapa Gado de Leite, controle reprodutivo e escrituração zootécnica
 Veja também
 Planilha de controle de gadoCalculadora de gestaçãoVacinação bovinaTodos os guiasDo mesmo assunto
-Índices zootécnicosPeso do boi pela fitaRastreabilidade bovinaRendimento de carcaçaTaxa de lotação
+Índices zootécnicosPeso do boi pela fitaPNIB, guia práticoRastreabilidade bovinaRendimento de carcaça
 Nesta página
 Ficha individual de bovino para imprimir
 Como preencher cada parte da ficha
@@ -3677,7 +3678,7 @@ Embrapa, Indicadores de desempenho na pecuária de corte (Documentos 237)
 Embrapa Gado de Corte, duração da gestação e intervalo entre partos
 Veja também
 Calculadora de gestaçãoEstação de montaControle de rebanhoTodos os guiasDo mesmo assunto
-Peso do boi pela fitaPlanilha de controle de gadoRastreabilidade bovinaRendimento de carcaçaTaxa de lotação
+Peso do boi pela fitaPlanilha de controle de gadoPNIB, guia práticoRastreabilidade bovinaRendimento de carcaça
 Nesta página
 Calcule os índices da sua cria
 Os quatro índices da cria em uma conta
@@ -3762,7 +3763,7 @@ Fontes
 Embrapa Pecuária Sul, eficiência da fita de perímetro torácico em terneiras Jersey
 Veja também
 Calculadora de GMDControle de rebanhoRendimento de carcaçaTodos os guiasDo mesmo assunto
-Planilha de controle de gadoRastreabilidade bovinaTaxa de lotaçãoGTACalculadora de arroba
+Planilha de controle de gadoPNIB, guia práticoRastreabilidade bovinaTaxa de lotaçãoGTA
 Nesta página
 Como a fita estima o peso do gado
 Passo a passo para medir direito
@@ -3866,7 +3867,7 @@ Fontes
 Embrapa Gado de Corte, fichas para controle zootécnico de bovinos de corte
 Veja também
 App para controle de gadoFicha de controle de gadoCalculadora de GMDTodos os guiasDo mesmo assunto
-Rastreabilidade bovinaRendimento de carcaçaTaxa de lotaçãoControle de rebanhoGTA
+PNIB, guia práticoRastreabilidade bovinaRendimento de carcaçaTaxa de lotaçãoControle de rebanho
 Nesta página
 Baixe a planilha de controle de gado
 O que anotar em cada coluna
@@ -3874,6 +3875,95 @@ O que conferir na planilha todo mês
 Como passar esta planilha para o FINAGRO
 Onde a planilha começa a falhar
 Quando a planilha pesar, o FINAGRO assume
+Perguntas frequentes
+FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
+Grátis para sempre, sem cartão
+Lote sem limite de cabeças
+14 dias com tudo liberado
+Começar grátisBaixar para iPhone
+
+
+---
+
+## PNIB: o que muda em 2027, 2030 e 2033 para o seu gado
+Endereço: https://finagro.app/pnib
+
+
+FINAGRO
+Guias
+PNIB, guia prático
+GuiaGado de corte
+PNIB: guia prático do brinco obrigatório para bovinos e búfalos
+O que é o PNIB e quando o brinco passa a ser obrigatório?
+O PNIB é o plano do Ministério da Agricultura que identifica cada bovino e búfalo com brinco ou botton amarelo de 15 dígitos. De 2027 a 2029 entram os animais vacinados contra brucelose e os de protocolo privado; de 2030 a 2032, todo animal antes de transitar. A partir de 2033, animal sem identificação não pode ser movimentado.
+Atualizado em 18/12/2026
+O que acontece com o boi sem brinco em 2033?
+Ele não sai da fazenda. A Portaria SDA/MAPA nº 1.331, de 21 de julho de 2025, diz no artigo 7º que, a partir de 1º de janeiro de 2033, fica vedada a movimentação em todo o país de qualquer bovino ou búfalo que não esteja identificado individualmente e cadastrado no sistema. Sem movimentação, o animal não vai para o frigorífico, para o leilão nem para a recria em outra propriedade.
+Hoje o controle oficial é feito por lote, na GTA. O PNIB (Plano Nacional de Identificação Individual de Bovinos e Búfalos) troca isso pela ficha de cada animal, acompanhada do nascimento até o abate.
+Quem deixa tudo para 2032 identifica de uma vez todo animal que precisa sair da fazenda. Quem começa na vacina de brucelose de 2027 divide o trabalho em seis anos, de 2027 a 2032.
+Quando cada etapa do PNIB começa?
+O cronograma oficial tem quatro etapas. As datas abaixo são as da Portaria nº 1.331, como o Ministério da Agricultura apresentou em novembro de 2025.
+EtapaPeríodoO que muda na fazenda
+1A partir de 01/08/2025Nada no curral: o Ministério monta o sistema federal e a base central de dados
+2Até 31/12/2026Nada no curral: os estados ajustam os sistemas das defesas agropecuárias
+301/01/2027 a 31/12/2029Identificação obrigatória dos animais vacinados contra brucelose e dos que estão em protocolo privado homologado
+401/01/2030 a 31/12/2032Todo animal que for transitar, por qualquer motivo, identificado antes da primeira movimentação
+DepoisA partir de 01/01/2033Animal sem identificação e cadastro não pode ser movimentado
+Fonte: Ministério da Agricultura, apresentação do PNIB de novembro de 2025 (Portaria SDA/MAPA nº 1.331) e Plano Estratégico 2025 a 2032, lidos no gov.br em 18/12/2026. O estado pode antecipar as datas e somar exigências: confira na defesa agropecuária do seu estado.
+Quem precisa identificar o gado em 2027?
+Não é o rebanho inteiro, nem todo bezerro que nasce. Na etapa 3, de 2027 a 2029, a identificação individual é obrigatória para os animais que passam por manejo de programa oficial de saúde animal e para os que estão em protocolo privado homologado. O Plano Estratégico define esse manejo sanitário como a vacina contra brucelose do PNCEBT (Programa Nacional de Controle e Erradicação de Brucelose e Tuberculose Animal).
+Na prática, a fazenda passa a pôr o brinco na hora de vacinar contra brucelose. Os outros animais entram na etapa 4, a partir de 2030, quando todo bovino ou búfalo que for transitar precisa estar identificado antes da primeira movimentação. Para o SISBOV e a visão geral do tema, leia o guia de rastreabilidade bovina.
+Que brinco vale no PNIB?
+O Plano Estratégico aceita quatro opções, e só elas, sempre no padrão PNIB:
+Um brinco do tipo bandeira eletrônico.
+Um botton eletrônico.
+Um brinco bandeira numa orelha e um botton na outra, com pelo menos um deles eletrônico.
+Um brinco bandeira numa orelha e um botton na outra, sem nenhum eletrônico.
+O elemento é amarelo (Pantone 100 a 102 C), inviolável e não se reaproveita. O número segue o padrão ISO 076, com 15 dígitos, e não se repete. O produtor pede a numeração direto na Base Central de Dados, de graça; o preço do brinco depende do fornecedor. As especificações técnicas saem em ato próprio da Secretaria de Defesa Agropecuária: antes de comprar, peça ao fornecedor a prova de que o brinco é padrão PNIB.
+O que a fazenda faz agora, ainda em 2026?
+Conte o rebanho por animal: a base central guarda de cada um a espécie, o sexo e o nascimento em mês e ano. Quem já tem isso anotado só copia.
+Marque quais bezerras serão vacinadas contra brucelose em 2027: são elas que recebem o primeiro brinco do PNIB.
+Pergunte à defesa agropecuária do seu estado se ela vai antecipar o cronograma ou exigir algo a mais, como a Portaria permite.
+Peça orçamento de brinco padrão PNIB para o número de animais de cada ano, e não para o rebanho todo de uma vez.
+Mantenha a declaração de rebanho e a GTA em dia: elas continuam valendo.
+O que o FINAGRO faz e o que não faz no PNIB
+O FINAGRO não é certificadora, não vende nem emite brinco, não lê brinco eletrônico e não envia dados à Base Central de Dados nem à defesa do seu estado. O cadastro oficial é feito pelo produtor, no sistema do governo.
+O que o app faz é deixar pronto o que o cadastro pede: a ficha de cada animal com número do brinco, sexo, nascimento, peso e foto, as vacinas por animal ou por lote e as GTAs emitidas registradas. Quando o brinco chegar, o número entra na ficha que já existe.
+Texto informativo, feito com a página do PNIB e os documentos do Ministério da Agricultura lidos no gov.br em 18/12/2026. O texto da Portaria no Diário Oficial não abriu para conferência; o cronograma vem da apresentação oficial que o reproduz. Regra muda por portaria: confirme com a defesa agropecuária e o veterinário.
+O rebanho pronto para o cadastro do PNIB
+Ficha de cada animal com número do brinco, raça, sexo, nascimento, peso e foto.
+Vacinas registradas por animal ou por lote, com aviso de bezerras na idade da vacina de brucelose sem a vacina anotada.
+GTAs emitidas no sistema da defesa registradas no app, com lembrete 1 dia antes do vencimento.
+Relatório do rebanho em PDF e em planilha, no celular e no computador, até sem sinal no curral.
+Cada animal com ficha antes de o brinco do PNIB chegar.
+14 dias com tudo liberado, sem cartão. Depois, Grátis com 50 animais com ficha.
+Começar grátis
+Perguntas sobre o PNIB
+O brinco do PNIB é obrigatório a partir de quando?
+De 2027 a 2029, para os animais vacinados contra brucelose e os de protocolo privado homologado. De 2030 a 2032, para todo animal que for transitar. A partir de 1º de janeiro de 2033, bovino ou búfalo sem identificação e cadastro não pode ser movimentado.
+Em 2027 tenho que pôr brinco em todo bezerro que nascer?
+Não pelo cronograma da Portaria nº 1.331. Em 2027 a obrigação vale para os animais em manejo de programa oficial de saúde, que o plano define como a vacina contra brucelose, e para os de protocolo privado. O estado pode antecipar, então confira na defesa agropecuária.
+Qual brinco vale no PNIB?
+Brinco bandeira eletrônico, botton eletrônico, ou brinco e botton juntos, um em cada orelha, com um eletrônico ou nenhum. Amarelo, inviolável, com número ISO 076 de 15 dígitos.
+Quanto custa a numeração do PNIB?
+A numeração é pedida direto na Base Central de Dados e é gratuita, segundo o Plano Estratégico. O preço do brinco depende do fornecedor.
+O FINAGRO cadastra meus animais no PNIB?
+Não. O FINAGRO não envia dados ao sistema oficial nem emite brinco. Ele guarda a ficha de cada animal, com brinco, sexo, nascimento, vacinas e GTAs, pronta para o cadastro.
+Fontes
+Ministério da Agricultura, página do PNIB (lida em 18/12/2026)
+Ministério da Agricultura, PNIB: atualização, nov/2025, com a Portaria SDA/MAPA nº 1.331 (PDF)
+Ministério da Agricultura, Plano Estratégico PNIB 2025 a 2032 (PDF)
+Veja também
+Rastreabilidade bovinaVacinação bovinaComo emitir GTATodos os guiasDo mesmo assunto
+Rendimento de carcaçaTaxa de lotaçãoControle de rebanhoCalculadora de GMDGTA
+Nesta página
+O que acontece com o boi sem brinco em 2033?
+Quando cada etapa do PNIB começa?
+Quem precisa identificar o gado em 2027?
+Que brinco vale no PNIB?
+O que a fazenda faz agora, ainda em 2026?
+O que o FINAGRO faz e o que não faz no PNIB
+O rebanho pronto para o cadastro do PNIB
 Perguntas frequentes
 FINAGRORebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.
 Grátis para sempre, sem cartão
@@ -3894,8 +3984,8 @@ Rastreabilidade bovina
 GuiaGado de corte
 Rastreabilidade bovina: SISBOV, PNIB e o que o produtor precisa fazer
 O que é rastreabilidade bovina e quando o brinco passa a ser obrigatório?
-Rastreabilidade bovina é identificar cada animal e registrar sua trajetória. O SISBOV existe e é voluntário, mas obrigatório para o gado que vai à exportação. O PNIB, plano nacional de 2025 a 2032, começa a identificação individual em 2027, pelos nascidos, e torna a regra obrigatória a partir de 2033.
-Atualizado em 08/10/2026
+Rastreabilidade bovina é identificar cada animal e registrar sua trajetória. O SISBOV existe e é voluntário, mas obrigatório para o gado que vai à exportação. O PNIB, plano nacional de 2025 a 2032, obriga a identificação a partir de 2027 para os animais vacinados contra brucelose e, a partir de 2033, veda movimentar animal sem identificação.
+Atualizado em 18/12/2026
 O que é rastreabilidade bovina
 É conseguir dizer, de cada boi, onde nasceu, por onde passou, o que tomou de vacina e para onde foi. Para isso cada animal leva uma identificação individual, e os dados dele ficam registrados em um sistema oficial.
 No Brasil, dois nomes aparecem nessa conversa: o SISBOV, que já existe, e o PNIB, o plano que vai tornar a identificação individual regra para todo mundo.
@@ -3905,20 +3995,20 @@ A adesão é voluntária. A exceção é o gado destinado à exportação para p
 Se o seu comprador exporta para país que exige rastreabilidade, pergunte a ele e à certificadora se o seu lote precisa estar no SISBOV.
 Quem não vende para esse mercado não é obrigado a entrar hoje, mas vai precisar identificar o gado com a chegada do PNIB.
 PNIB: o plano nacional de identificação individual
-O PNIB (Plano Nacional de Identificação Individual de Bovinos e Búfalos) vale de 2025 a 2032. Ele cria um sistema que permite acompanhar o histórico, a localização atual e a trajetória de cada animal identificado.
+O PNIB (Plano Nacional de Identificação Individual de Bovinos e Búfalos) vale de 2025 a 2032. Ele troca o controle por lote, feito hoje na GTA, pela identificação de cada animal, acompanhado do nascimento até o abate.
 PeríodoO que aconteceO que o produtor faz
 2024 a 2026Organização do sistema, portarias do Ministério e base de dados nacionalNada novo para o brinco; acompanhar as portarias
-2027Começa a identificação individual, pelos animais nascidos a partir daliIdentificar o bezerro que nasce
-2027 a 2029Início da identificação, com previsão de atingir todo o rebanho até 2032Identificar o resto do rebanho na vacinação ou no manejo
-A partir de 2033Adoção obrigatória, depois de oito anos de adaptaçãoGado identificado e registrado
-Cronograma conforme as defesas agropecuárias do Rio Grande do Sul e do Paraná, que publicaram o plano do Ministério da Agricultura. As páginas do Ministério com o plano exigem login e não abriram para conferência. As datas exatas e o padrão do brinco saem em portarias do Ministério.
-Pelo cronograma, o animal nascido a partir de 2027 é o primeiro a ser identificado. Os mais velhos entram na sequência, aproveitando a época de vacinação ou de manejo sanitário, e a previsão é ter todos identificados até 2032.
+2027 a 2029Identificação obrigatória dos animais em manejo de programa oficial de saúde e em protocolo privado homologadoIdentificar na vacina de brucelose
+2030 a 2032Todo animal que for transitar, identificado antes da primeira movimentaçãoIdentificar o resto do rebanho antes de ele sair da fazenda
+A partir de 2033Fica vedada a movimentação de animal sem identificação e cadastroGado identificado e registrado
+Datas da Portaria SDA/MAPA nº 1.331, de 21/07/2025, como o Ministério da Agricultura apresentou em novembro de 2025 (gov.br, lido em 18/12/2026). O estado pode antecipar as datas e somar exigências.
+Pela Portaria, 2027 não começa pelos bezerros nascidos: de 2027 a 2029 a obrigação vale para os animais em manejo de programa oficial de saúde animal, que o plano define como a vacina contra brucelose, e para os de protocolo privado homologado. De 2030 a 2032 entra todo animal que for transitar. O passo a passo, com o brinco aceito, está no guia prático do PNIB.
 O que o produtor precisa fazer e quando
 Agora: mantenha o cadastro e a contagem do rebanho em dia. A declaração de rebanho e a GTA seguem valendo como sempre.
 Se você vende para exportação: confira com o comprador e a certificadora se o seu gado precisa estar no SISBOV.
-Em 2027: prepare-se para identificar o bezerro nascido, com o dispositivo no padrão que o Ministério publicar.
-Do rebanho mais velho: aproveite a vacinação e o manejo para identificar, como o cronograma prevê.
-Até 2032: tenha todo o rebanho identificado. A adoção obrigatória vem a partir de 2033.
+De 2027 a 2029: identifique os animais na vacina de brucelose, com brinco no padrão PNIB.
+De 2030 a 2032: identifique todo animal antes de ele sair da fazenda pela primeira vez.
+A partir de 2033: animal sem identificação e cadastro não pode ser movimentado.
 A defesa agropecuária do seu estado pode ter regra própria. Veja sempre o que ela exige e em que prazo.
 O FINAGRO não é certificadora
 O FINAGRO não certifica propriedade, não emite brinco e não substitui o SISBOV nem o sistema do PNIB. Quem identifica o animal e registra no sistema oficial é o produtor, com o dispositivo certo e a defesa agropecuária. O app não lê brinco eletrônico.
@@ -3934,11 +4024,11 @@ Grátis para sempre, sem cartão: 50 animais com ficha e lote sem limite de cabe
 Começar grátis
 Perguntas sobre rastreabilidade bovina
 O brinco de rastreabilidade já é obrigatório?
-Pelo plano nacional, a identificação individual começa em 2027, pelos animais nascidos a partir dali, e a adoção é obrigatória a partir de 2033. Hoje a inscrição no SISBOV é voluntária, exceto para o gado de exportação.
+Ainda não. Pela Portaria nº 1.331, a identificação passa a ser obrigatória de 2027 a 2029 para os animais vacinados contra brucelose e de protocolo privado, de 2030 a 2032 para todo animal que for transitar, e a partir de 2033 animal sem identificação não pode ser movimentado. Hoje o SISBOV é voluntário, exceto na exportação.
 O que é o SISBOV?
 É o sistema do Ministério da Agricultura para rastrear bovinos e bubalinos. Cada animal é identificado individualmente e os dados de manejo e de movimentação vão para a Base Nacional de Dados.
 O que é o PNIB?
-É o Plano Nacional de Identificação Individual de Bovinos e Búfalos, que vale de 2025 a 2032. Cria um sistema para acompanhar o histórico, a localização e a trajetória de cada animal.
+É o Plano Nacional de Identificação Individual de Bovinos e Búfalos, que vale de 2025 a 2032. Troca o controle por lote pela identificação de cada animal, do nascimento até o abate.
 Preciso estar no SISBOV para vender o boi?
 Só se o gado for para exportação a países que exigem rastreabilidade. Nesse caso, os animais precisam estar inscritos no SISBOV. Para as demais vendas, hoje a inscrição é voluntária.
 O FINAGRO faz a rastreabilidade oficial?
@@ -3946,12 +4036,14 @@ Não. O FINAGRO não é certificadora nem substitui o sistema oficial. Ele guard
 Fontes
 Iagro (MS), Programa Nacional de Rastreabilidade Animal, SISBOV
 Ministério da Agricultura, SISBOV
-Adapar (PR), plano de identificação de bovinos
+Ministério da Agricultura, PNIB: atualização, nov/2025, com a Portaria SDA/MAPA nº 1.331 (PDF)
+Ministério da Agricultura, página do PNIB (lida em 18/12/2026)
+Ministério da Agricultura, Plano Estratégico PNIB 2025 a 2032 (PDF)
 Secretaria da Agricultura do RS, plano nacional de rastreabilidade individual até 2032
 Secretaria da Agricultura do RS, GT de rastreabilidade com o Ministério da Agricultura
 Veja também
-Como emitir GTADeclaração de rebanhoControle de rebanhoTodos os guiasDo mesmo assunto
-Rendimento de carcaçaTaxa de lotaçãoCalculadora de GMDGTACalculadora de arroba
+PNIB, guia práticoComo emitir GTADeclaração de rebanhoTodos os guiasDo mesmo assunto
+Rendimento de carcaçaTaxa de lotaçãoControle de rebanhoCalculadora de GMDGTA
 Nesta página
 O que é rastreabilidade bovina
 SISBOV: o que é e quem precisa estar nele
