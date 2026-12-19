@@ -161,7 +161,7 @@ roda os `exemplos` e reprova se a conta não bater. Rótulos com até 34 caracte
 - **Campo e equipe:** área medida por GPS no celular (3 áreas no plano grátis, 30 no Produtor e sem limite no Fazenda), máquinas e manutenção, estoque de
   insumos, clima da fazenda, mão de obra e trabalhadores, pessoas da equipe com papel e permissão, tarefas.
 - **Mercado e apoio:** cotação do boi gordo (CONAB), notícias do agro, marketplace de animais, simulador de crédito
-  rural (só linhas do Pronaf, com taxas de referência fixas: não é proposta de banco), assistente FINAGRO AI (5 perguntas por dia no grátis), importação de planilha em CSV (animais, despesas, receitas, fornecedores e estoque; arquivo .xlsx é recusado: salva-se como CSV).
+  rural (só linhas do Pronaf, com taxas de referência fixas: não é proposta de banco), assistente FINAGRO AI (5 perguntas por dia no grátis), importação de planilha .xlsx ou .csv, sem converter (animais, despesas, receitas, fornecedores e, a partir do plano Produtor, estoque; com mais de uma aba, o app lê a primeira com conteúdo).
 - **Geral:** aplicativo no iPhone (App Store, desde 31/10/2026) e no Android (Google Play), e navegador em app.finagro.app
   (tablet e computador); lançamento sem
   sinal fica salvo no aparelho e sobe quando a internet volta; o painel se monta pelo que o produtor cria (gado de

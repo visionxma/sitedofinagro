@@ -48,7 +48,7 @@ export default {
   description: 'Rastreabilidade bovina: o que é o SISBOV, o que é o PNIB, quando começa a identificação individual com brinco e o que o produtor faz até lá.',
   h1: 'Rastreabilidade bovina: SISBOV, PNIB e o que o produtor precisa fazer',
   pergunta: 'O que é rastreabilidade bovina e quando o brinco passa a ser obrigatório?',
-  resposta: 'Rastreabilidade bovina é identificar cada animal e registrar sua trajetória. O SISBOV existe e é voluntário, mas obrigatório para o gado que vai à exportação. O PNIB, plano nacional de 2025 a 2032, começa a identificação em 2027 e a completa até 31/12/2032; a partir de 2033, sem identificação não há movimentação.',
+  resposta: 'Rastreabilidade bovina é identificar cada animal e registrar sua trajetória. O SISBOV existe e é voluntário, mas obrigatório para o gado que vai à exportação. O PNIB, plano nacional de 2025 a 2032, começa a identificação em 2027 e, até 31/12/2032, todo animal que for transitar deve estar identificado; a partir de 2033, sem identificação não há movimentação.',
   tela: 'animais',
   atualizado: '2026-12-18',
   secoes: [

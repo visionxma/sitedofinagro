@@ -97,7 +97,7 @@ export default {
     { h2: 'Como passar essas planilhas para o FINAGRO', blocos: [
       { p: 'Os cabeçalhos das duas planilhas são os que o FINAGRO reconhece. Despesas e receitas entram em arquivos separados:' },
       { ol: [
-        'No Excel, salve a aba de despesas como CSV (Arquivo, Salvar como, CSV) e depois a de receitas, em outro arquivo. O FINAGRO lê o arquivo CSV.',
+        'Envie a planilha de despesas do Excel (.xlsx) ou em CSV, sem converter, e depois a de receitas, em outro arquivo.',
         'No FINAGRO, abra a tela Importar planilha, escolha "Despesas" e o arquivo. Repita com "Receitas".',
         'Confira a lista que o app mostra. Data ou valor que ele não entendeu aparece com o número da linha, e nada é gravado antes de você confirmar.',
         'Toque em Importar. Os lançamentos entram na fazenda ativa já como pagos e recebidos.',
@@ -108,7 +108,7 @@ export default {
     '**Receitas e despesas** com categoria, e **contas a pagar e a receber** que viram o saldo previsto do fluxo de caixa.',
     '**Centro de custo** para saber quanto cada atividade da fazenda gastou e rendeu.',
     '**Relatórios em PDF e em planilha (CSV)** quando o contador pedir, e o arquivo do LCDPR no leiaute da Receita, que o contador completa e valida.',
-    '**Importação da planilha** de despesas e receitas em CSV, com conferência linha a linha antes de gravar.',
+    '**Importação da planilha** de despesas e receitas, do Excel (.xlsx) ou em CSV, com conferência linha a linha antes de gravar.',
     '**Lançamento sem sinal:** a despesa anotada na cerca fica salva no celular e sobe quando a internet volta.',
   ] },
   cta: { forte: 'Despesa lançada no celular, saldo do mês sem somar à mão.', texto: 'Grátis para sempre, sem cartão: receitas, despesas, contas e fluxo de caixa sem limite.' },
@@ -118,7 +118,7 @@ export default {
     ['Como montar uma planilha de fluxo de caixa rural?', 'Anote cada entrada e cada saída com a data em que o dinheiro entrou ou saiu, o valor e a categoria. Some as receitas, subtraia as despesas e leve o saldo para o mês seguinte. Inclua as contas a pagar e a receber.'],
     ['Que categorias usar no controle financeiro rural?', 'Comece por alimentação, sanidade, mão de obra, combustível e máquinas, energia e infraestrutura nas despesas, e por venda de gado, leite e arrendamento nas receitas. Poucas categorias, sempre as mesmas.'],
     ['Como separar o dinheiro da casa do dinheiro da fazenda?', 'Defina um valor fixo de retirada por mês, lance como uma despesa só e mantenha a casa fora das categorias da fazenda. Se puder, use contas de banco separadas.'],
-    ['Posso levar a planilha para o FINAGRO?', 'Pode. O FINAGRO importa despesas e receitas em arquivos CSV separados, com estes mesmos cabeçalhos, e mostra a lista para você conferir antes de gravar.'],
+    ['Posso levar a planilha para o FINAGRO?', 'Pode. O FINAGRO importa despesas e receitas em arquivos separados, do Excel (.xlsx) ou em CSV, com estes mesmos cabeçalhos, e mostra a lista para você conferir antes de gravar.'],
   ],
   fontes: [
     { nome: 'Embrapa, análise dos custos de produção na atividade leiteira brasileira', url: 'https://www.embrapa.br/busca-de-publicacoes/-/publicacao/1187201/analise-dos-custos-de-producao-na-atividade-leiteira-brasileira-custos-alimentares-e-nao-alimentares' },

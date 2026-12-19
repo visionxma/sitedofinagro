@@ -46,7 +46,7 @@ export default {
   description: 'JetBov ou iRancho: o que cada site publica sobre preço, teste, balança e celular, e o FINAGRO, de preço aberto: plano Grátis e pagos de R$ 29,90 a R$ 199,90.',
   h1: 'JetBov ou iRancho: qual escolher e o que comparar antes de contratar',
   pergunta: 'JetBov ou iRancho: qual escolher para a fazenda de gado de corte?',
-  resposta: 'Os dois são sistemas de pecuária de corte que ligam balança e leitor RFID. O iRancho cobra por faixa de rebanho, sem valor no site; o JetBov cobra R$ 109,90 por mês no nível Digital, até 100 animais, e os outros níveis são sob consulta. O FINAGRO não liga balança e tem Grátis para sempre e pagos de R$ 29,90 a R$ 199,90.',
+  resposta: 'Os dois são sistemas de pecuária de corte que ligam balança e leitor RFID. O iRancho cobra por faixa de rebanho, sem valor no site; o JetBov mostrava, em 18/12/2026, R$ 109,90 por mês no nível Digital, até 100 animais; os outros níveis, sob consulta. O FINAGRO não liga balança e tem Grátis para sempre e pagos de R$ 29,90 a R$ 199,90.',
   tela: 'animais',
   atualizado: '2026-12-18',
   secoes: [

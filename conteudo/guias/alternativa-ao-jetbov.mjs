@@ -32,7 +32,7 @@ export default {
   curto: 'Alternativa ao JetBov',
   resumo: 'JetBov Digital a R$ 109,90 por mês; FINAGRO de preço aberto.',
   title: 'Alternativa ao JetBov: preço (R$ 109,90) e o que comparar',
-  description: 'JetBov preço: R$ 109,90 por mês no nível Digital, até 100 animais, e os outros sob consulta. O FINAGRO tem plano Grátis e pagos de R$ 29,90 a R$ 199,90.',
+  description: 'JetBov preço: o JetBov mostrava, em 18/12/2026, R$ 109,90 por mês no nível Digital, até 100 animais. O FINAGRO tem Grátis e pagos de R$ 29,90 a R$ 199,90.',
   h1: 'Alternativa ao JetBov: quanto custa e o que comparar antes de contratar',
   pergunta: 'Quanto custa o JetBov e qual é uma alternativa com preço aberto?',
   resposta: 'Na página de planos, os quatro níveis do JetBov aparecem como sob consulta, mas o Pecuária Digital tem botão Comprar: a página de pagamento mostrava, em 18/12/2026, R$ 109,90 por mês para até 100 animais. O FINAGRO mostra o preço no site: Grátis para sempre e pagos de R$ 29,90 a R$ 199,90 por mês.',

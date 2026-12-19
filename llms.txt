@@ -182,7 +182,7 @@ Em poucos passos: abra o app ou app.finagro.app, entre com a conta Google ou com
 Depois dos 14 dias, a conta passa sozinha para o plano Grátis, sem cobrança e sem pedir cartão. Tudo o que você lançou continua lá: ver, editar e exportar funcionam em qualquer plano. Se o rebanho ou a equipe passar do limite do Grátis, o app avisa e mostra o plano que cabe no seu uso.
 
 ### Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo no app: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
 
 ### Quantas pessoas podem usar a mesma fazenda?
 No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas permissões. Para mais gente, o Produtor leva você e mais 3, o Fazenda mais 10 e o Grande mais 50. Também dá para pôr só uma pessoa a mais por R$ 7,90 por mês, sem trocar de plano.

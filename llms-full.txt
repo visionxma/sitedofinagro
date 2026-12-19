@@ -119,7 +119,7 @@ O que acontece depois do teste?
 Depois dos 14 dias, a conta passa sozinha para o plano Grátis, sem cobrança e sem pedir cartão. Tudo o que você lançou continua lá: ver, editar e exportar funcionam em qualquer plano. Se o rebanho ou a equipe passar do limite do Grátis, o app avisa e mostra o plano que cabe no seu uso.
 Começar o teste grátis
 Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo no app: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
 Ver a planilha de controle de gado
 Quantas pessoas podem usar a mesma fazenda?
 No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas permissões. Para mais gente, o Produtor leva você e mais 3, o Fazenda mais 10 e o Grande mais 50. Também dá para pôr só uma pessoa a mais por R$ 7,90 por mês, sem trocar de plano.
@@ -204,7 +204,7 @@ Avisar vacina e pesagem atrasadaNãoSó com fórmula montada à mãoSim, sozinho
 Mais de uma pessoa lançandoUm caderno por vezArquivo que se perde em cópiasCada um no seu acesso
 Fórmula do seu jeitoNãoSim, livreOs cálculos são os do app
 CustoPapelGrátisGrátis com 50 animais com ficha e lote sem limite
-Se você já tem tudo numa planilha, não precisa redigitar: no Excel, salve como CSV e o FINAGRO importa o cadastro dos animais. A planilha de controle de gado já vem com as colunas que o app aceita.
+Se você já tem tudo numa planilha, não precisa redigitar: envie a planilha do Excel (.xlsx) ou em CSV, sem converter, e o FINAGRO importa o cadastro dos animais. A planilha de controle de gado já vem com as colunas que o app aceita.
 Como o FINAGRO avisa o que está atrasado
 O painel abre com o que pede atenção. Alguns exemplos de alerta que o app gera a partir do que você lançou:
 Bezerras na idade da vacina de brucelose. A vacinação de todas as fêmeas bovinas e bubalinas entre 3 e 8 meses é obrigatória pelo programa nacional de brucelose e tuberculose (PNCEBT), do Ministério da Agricultura.
@@ -509,7 +509,7 @@ Para ver a tela, só com demonstração
 Você baixa, diz o que cria e lança a primeira cabeça hoje. Sem vendedor e sem cartão.
 14 dias com tudo liberado
 iPhone, Android e navegador
-Importa a planilha em CSV
+Importa planilha Excel ou CSV
 Relatório em PDF e planilha
 14
 dias com tudo liberado na conta nova, sem cartão: pesagem pela câmera, reprodução, máquinas e lavoura. Depois, o plano grátis segue para sempre.
@@ -535,7 +535,7 @@ Só conta o animal com ficha individual. O gado lançado no lote não entra ness
 Funciona sem internet no curral?
 Para lançar, funciona. Sem sinal, o gasto, a venda ou a vacina ficam salvos no celular e sobem sozinhos quando a internet voltar, e o app avisa isso na hora. Para entrar pela primeira vez num aparelho e para ver o que a equipe lançou em outro celular, é preciso sinal.
 Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está na planilha.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está na planilha.
 Antes da próxima pesagem
 A próxima pesagem vai para a caderneta, ou para o celular?
 Baixe o FINAGRO e lance o primeiro lote hoje, do curral ao caixa. Ninguém liga para marcar reunião.
@@ -746,7 +746,7 @@ O que acontece depois do teste?
 Depois dos 14 dias, a conta passa sozinha para o plano Grátis, sem cobrança e sem pedir cartão. Tudo o que você lançou continua lá: ver, editar e exportar funcionam em qualquer plano. Se o rebanho ou a equipe passar do limite do Grátis, o app avisa e mostra o plano que cabe no seu uso.
 Começar o teste grátis
 Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo no app: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
 Ver a planilha de controle de gado
 Quantas pessoas podem usar a mesma fazenda?
 No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas permissões. Para mais gente, o Produtor leva você e mais 3, o Fazenda mais 10 e o Grande mais 50. Também dá para pôr só uma pessoa a mais por R$ 7,90 por mês, sem trocar de plano.
@@ -876,7 +876,7 @@ O que acontece depois do teste?
 Depois dos 14 dias, a conta passa sozinha para o plano Grátis, sem cobrança e sem pedir cartão. Tudo o que você lançou continua lá: ver, editar e exportar funcionam em qualquer plano. Se o rebanho ou a equipe passar do limite do Grátis, o app avisa e mostra o plano que cabe no seu uso.
 Começar o teste grátis
 Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo no app: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
 Ver a planilha de controle de gado
 Quantas pessoas podem usar a mesma fazenda?
 No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas permissões. Para mais gente, o Produtor leva você e mais 3, o Fazenda mais 10 e o Grande mais 50. Também dá para pôr só uma pessoa a mais por R$ 7,90 por mês, sem trocar de plano.
@@ -1006,7 +1006,7 @@ O que acontece depois do teste?
 Depois dos 14 dias, a conta passa sozinha para o plano Grátis, sem cobrança e sem pedir cartão. Tudo o que você lançou continua lá: ver, editar e exportar funcionam em qualquer plano. Se o rebanho ou a equipe passar do limite do Grátis, o app avisa e mostra o plano que cabe no seu uso.
 Começar o teste grátis
 Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo no app: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
 Ver a planilha de controle de gado
 Quantas pessoas podem usar a mesma fazenda?
 No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas permissões. Para mais gente, o Produtor leva você e mais 3, o Fazenda mais 10 e o Grande mais 50. Também dá para pôr só uma pessoa a mais por R$ 7,90 por mês, sem trocar de plano.
@@ -1136,7 +1136,7 @@ O que acontece depois do teste?
 Depois dos 14 dias, a conta passa sozinha para o plano Grátis, sem cobrança e sem pedir cartão. Tudo o que você lançou continua lá: ver, editar e exportar funcionam em qualquer plano. Se o rebanho ou a equipe passar do limite do Grátis, o app avisa e mostra o plano que cabe no seu uso.
 Começar o teste grátis
 Consigo trazer a planilha que já uso?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo no app: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter: o FINAGRO importa animais, despesas, receitas, fornecedores e, a partir do plano Produtor, os itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.
 Ver a planilha de controle de gado
 Quantas pessoas podem usar a mesma fazenda?
 No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas permissões. Para mais gente, o Produtor leva você e mais 3, o Fazenda mais 10 e o Grande mais 50. Também dá para pôr só uma pessoa a mais por R$ 7,90 por mês, sem trocar de plano.
@@ -1441,7 +1441,7 @@ Se o seu curral trabalha com balança ligada ao sistema, ou se a fazenda precisa
 Como começar hoje
 No iPhone, baixe o FINAGRO na App Store. No Android, baixe o APK. No computador, abra app.finagro.app no navegador. Entre com a conta Google ou com e-mail e senha.
 Conte o que você cria e quantos. O painel se monta para gado de corte, leite, aves, suínos, peixes ou abelhas.
-Cadastre o primeiro lote ou importe a planilha que você já usa (no Excel, salve como CSV). A partir daí, cada pesagem e cada vacina entram em poucos toques.
+Cadastre o primeiro lote ou importe a planilha que você já usa, do Excel (.xlsx) ou em CSV, sem converter. A partir daí, cada pesagem e cada vacina entram em poucos toques.
 Três contas aparecem logo na primeira semana de uso: o peso em arroba na calculadora de arroba do boi, as doses do calendário de vacinação bovina e a data do parto na calculadora de gestação bovina.
 Seu rebanho no celular ainda hoje, sem agendar demonstração.
 14 dias com tudo liberado, sem cartão. Depois, 50 animais com ficha grátis para sempre.
@@ -1454,7 +1454,7 @@ Para lançar, funciona. O gasto, a venda, a pesagem ou a vacina ficam salvos no 
 Dá para usar no iPhone, no Android e no computador?
 Dá. No iPhone, o aplicativo está na App Store; no Android, baixe o APK em finagro.app/android; no computador e no tablet, o FINAGRO abre pelo navegador, em app.finagro.app, com a mesma conta e os mesmos dados.
 Consigo passar a minha planilha para o aplicativo?
-Consegue. No Excel, salve a planilha como CSV e envie o arquivo. O FINAGRO importa o cadastro dos animais, as despesas e as receitas, sem digitar tudo de novo.
+Consegue. Envie a planilha do Excel (.xlsx) ou em CSV, sem converter. O FINAGRO importa o cadastro dos animais, as despesas e as receitas, sem digitar tudo de novo.
 Preciso cadastrar animal por animal?
 Não. Você pode cadastrar só o lote, com o número de cabeças e o peso, e deixar a ficha individual para matrizes, touros e animais que você acompanha de perto.
 Veja também
@@ -1487,7 +1487,7 @@ JetBov ou iRancho
 ComparativoEscolher um aplicativo
 JetBov ou iRancho: qual escolher e o que comparar antes de contratar
 JetBov ou iRancho: qual escolher para a fazenda de gado de corte?
-Os dois são sistemas de pecuária de corte que ligam balança e leitor RFID. O iRancho cobra por faixa de rebanho, sem valor no site; o JetBov cobra R$ 109,90 por mês no nível Digital, até 100 animais, e os outros níveis são sob consulta. O FINAGRO não liga balança e tem Grátis para sempre e pagos de R$ 29,90 a R$ 199,90.
+Os dois são sistemas de pecuária de corte que ligam balança e leitor RFID. O iRancho cobra por faixa de rebanho, sem valor no site; o JetBov mostrava, em 18/12/2026, R$ 109,90 por mês no nível Digital, até 100 animais; os outros níveis, sob consulta. O FINAGRO não liga balança e tem Grátis para sempre e pagos de R$ 29,90 a R$ 199,90.
 Começar grátisBaixar para iPhone
 Atualizado em 18/12/2026
 Quanto custam o JetBov e o iRancho?
@@ -1582,23 +1582,23 @@ Melhores aplicativos de gestão rural: seis opções comparadas com fonte
 Qual é o melhor aplicativo de gestão rural?
 Depende do que a fazenda precisa. O FINAGRO tem plano grátis para sempre e junta rebanho, lavoura e dinheiro. O Aegro emite nota fiscal de produtor. O JetBov trabalha com balança eletrônica e o Leigado, com leitor de brinco. O iRancho é voltado ao gado de corte. Veja abaixo o que cada site publica.
 Começar grátisBaixar para iPhone
-Atualizado em 14/11/2026
+Atualizado em 19/12/2026
 Como esta comparação foi feita
-O FINAGRO é nosso, então a régua tem de ser clara. De cada concorrente entrou só o que o site oficial dele publicava em 8 de outubro de 2026, e o endereço de cada informação está nas fontes, no fim da página. O que o site não mostra aparece como "sob consulta".
+O FINAGRO é nosso, então a régua tem de ser clara. De cada concorrente entrou só o que o site oficial dele publicava em 8 de outubro de 2026 (o preço do JetBov e os apps do iRancho na App Store, relidos em 18 de dezembro), e o endereço de cada informação está nas fontes, no fim da página. O que o site não mostra aparece como "sob consulta".
 Nenhuma nota, nenhum "o melhor do mercado". A tabela mostra o que dá para conferir sozinho, e a seção seguinte diz em que cada um ganha, inclusive do FINAGRO.
 A comparação lado a lado
 AplicativoPreço publicadoGrátis ou testeOnde é mais forte
 FINAGROGrátis; pagos a partir de R$ 29,90 por mêsPlano grátis para sempre e 14 dias com tudo liberado, sem cartãoGado, lavoura, outras criações e dinheiro num app só
 AegroTem plano gratuitoPlano gratuitoFinanceiro por hectare e por cabeça, e nota fiscal do produtor
 LeigadoR$ 149,90 por mês (corte, 300 animais), mais R$ 340 de licença e R$ 340 de implantaçãoTeste de 15 diasLeite e corte, com leitor de brinco eletrônico
-JetBovSob consultaDemonstraçãoPecuária com balança eletrônica e identificação por radiofrequência
+JetBovDigital: R$ 109,90 por mês até 100 animais; os outros sob consultaDemonstraçãoPecuária com balança eletrônica e identificação por radiofrequência
 iRanchoSob consultaTeste depois do cadastroCria, recria e engorda de corte, com módulo de confinamento
 IdeagriSob consultaTeste de 30 diasPecuária, com plano por animais ativos e por acessos
-Dados dos sites oficiais em 08/10/2026. Preços e condições mudam: confirme no site de cada um.
+Dados dos sites oficiais em 08/10/2026; o preço do JetBov Digital, lido na página de pagamento dele em 18/12/2026. Preços e condições mudam: confirme no site de cada um.
 Em que cada um ganha
 Precisa emitir nota fiscal de produtor no próprio sistema? O Aegro emite a nota fiscal eletrônica do produtor (NF-e) e o manifesto de carga (MDF-e) ligado à Secretaria da Fazenda, e diz que isso funciona até no plano gratuito. O FINAGRO não emite nota.
 O curral pesa com balança eletrônica e brinco com chip? O JetBov informa automação com balança eletrônica e identificação por radiofrequência; o Leigado, leitura de brinco eletrônico com bastão. No FINAGRO o peso é digitado.
-A equipe usa iPhone? O Leigado e o FINAGRO têm aplicativo para Android e para iPhone. O iRancho informa que a versão para iOS ainda não saiu; nesses aparelhos, ele abre por um link no navegador.
+A equipe usa iPhone? O Leigado, o FINAGRO e o iRancho têm aplicativo na App Store; do iRancho, a loja do Brasil lista o iRancho Campo, o Confinamento e o RePro (consultada em 18/12/2026).
 Confinamento grande de corte? O iRancho tem módulo próprio de confinamento.
 Quer começar hoje, sem falar com vendedor e sem pagar? O FINAGRO tem plano grátis para sempre, com 50 animais com ficha e lote sem limite de cabeças, e a conta nova testa 14 dias com tudo liberado.
 Cria mais de uma coisa? O FINAGRO monta o painel para gado de corte, leite, aves, suínos, peixes, abelhas, horta e grãos na mesma conta.
@@ -1640,6 +1640,8 @@ Aegro, site oficial
 Leigado, planos e preços
 Leigado, perguntas frequentes
 JetBov, planos e preços
+JetBov, página de pagamento (lida em 18/12/2026)
+App Store do Brasil, iRancho Campo (consultada em 18/12/2026)
 iRancho, perguntas frequentes
 Ideagri, corte
 Veja também
@@ -1712,7 +1714,7 @@ Não é a melhor escolha para a fazenda que precisa de balança eletrônica liga
 Como começar
 No iPhone, baixe o FINAGRO na App Store. No Android, baixe o APK. No computador, abra app.finagro.app no navegador.
 Entre com a conta Google ou com e-mail e senha e cadastre a fazenda.
-Conte o que você cria e planta, e lance o primeiro lote, a primeira despesa ou importe a planilha que você já usa, salva como CSV.
+Conte o que você cria e planta, e lance o primeiro lote, a primeira despesa ou importe a planilha que você já usa, do Excel (.xlsx) ou em CSV, sem converter.
 Conheça o FINAGRO usando: é grátis e não pede cartão.
 No Grátis: 1 fazenda, você e mais 1 pessoa e 50 animais com ficha, com lote sem limite.
 Começar grátis
@@ -1803,7 +1805,7 @@ Nesses casos, procure um sistema especializado nessa parte. Muita fazenda usa os
 Do curral ao escritório com a mesma conta
 Abra app.finagro.app no computador, baixe o APK no Android ou o aplicativo no iPhone, na App Store. Entre com a conta Google ou com e-mail e senha.
 Cadastre a fazenda e conte o que ela produz. O painel se monta para o que você cria e planta.
-Importe a planilha com o rebanho, as despesas ou as receitas que você já tem. No Excel, salve como CSV antes de enviar.
+Importe a planilha com o rebanho, as despesas ou as receitas que você já tem: a do Excel (.xlsx) ou em CSV, sem converter.
 Convide a equipe e escolha o papel de cada pessoa. Quem está no curral lança; quem está na sede confere.
 O escritório da fazenda costuma esbarrar em três contas que o sistema ajuda a organizar: o desconto do Funrural de 2026 em cada venda, a nota fiscal de produtor rural que acompanha a carga e a renda que o CAF da agricultura familiar pede para comprovar.
 Teste na sua fazenda antes de falar com qualquer vendedor.
@@ -1819,7 +1821,7 @@ Serve para os dois. Há safras, talhões, caderno de campo e custo por hectare p
 O sistema substitui o contador?
 Não. Ele organiza receitas e despesas e gera o arquivo do LCDPR no leiaute da Receita com os lançamentos. Conferir, completar e entregar continua sendo trabalho do contador.
 Quanto tempo leva para começar a usar?
-O cadastro leva alguns minutos, sem implantação e sem treinamento agendado. Quem já tem planilha salva o arquivo como CSV, importa e começa com o rebanho carregado.
+O cadastro leva alguns minutos, sem implantação e sem treinamento agendado. Quem já tem planilha envia o arquivo do Excel (.xlsx) ou em CSV, sem converter, e começa com o rebanho carregado.
 Veja também
 App para controle de gadoGestão ruralPlanilha de gestão ruralTodos os guiasDo mesmo assunto
 Alternativa ao JetBovJetBov ou iRanchoMelhores apps de gestãoO que é o FINAGRO
@@ -3928,7 +3930,7 @@ Baixar em ExcelBaixar em CSV
 Ganho por dia = (peso atual menos peso anterior) dividido pelos dias entre as duas pesagens. Esta aba serve para você conferir na planilha; o FINAGRO guarda a pesagem na ficha do animal.
 Como passar esta planilha para o FINAGRO
 As oito colunas da planilha de rebanho são as mesmas que o FINAGRO lê na importação. Por isso, quando a planilha crescer e começar a pesar, você não digita o rebanho de novo.
-No Excel ou no Google Planilhas, abra a aba do rebanho e use Arquivo, Salvar como, CSV. O FINAGRO lê o arquivo CSV.
+Envie a planilha do Excel (.xlsx) ou em CSV, sem converter; do Google Planilhas, baixe o arquivo num dos dois formatos.
 No FINAGRO, abra a tela Importar planilha e escolha "Animais".
 Escolha o arquivo. O app reconhece as colunas pelo nome do cabeçalho; se alguma não bater, você aponta qual é qual.
 Confira a lista que o app mostra. Linha com data ou sexo que ele não entendeu aparece com o número da linha da planilha e o motivo, e nada é gravado antes de você confirmar.
@@ -3941,7 +3943,7 @@ O celular no curral. Planilha no celular é pequena, trava para digitar e quase 
 A vacina vencendo sem aviso. Planilha não avisa. Se você não olhar, a data passa, e a ficha continua bonita.
 Segundo a Embrapa Gado de Corte, grande parte dos produtores não tem números consistentes do próprio negócio, e a própria Embrapa publica os modelos de fichas mais usados para ajudar a mudar isso. Planilha em dia já é metade do caminho. Para ver como as fichas funcionam no papel, veja a ficha de controle de gado.
 Quando a planilha pesar, o FINAGRO assume
-Importa a sua planilha de animais em CSV, com conferência linha a linha antes de gravar.
+Importa a sua planilha de animais, do Excel (.xlsx) ou em CSV, com conferência linha a linha antes de gravar.
 Lança no curral, sem sinal. A pesagem e a vacina ficam salvas no celular e sobem quando a internet volta.
 Avisa o que a planilha não avisa: animal sem pesagem há mais de 60 dias e bezerra na idade da vacina de brucelose sem a vacina anotada.
 Cada pessoa no seu acesso: você e mais 1 pessoa no plano grátis, e mais gente nos pagos, sem arquivo em duplicata.
@@ -3956,7 +3958,7 @@ Faça uma linha por animal e uma coluna para brinco, sexo, categoria, nascimento
 Que colunas uma planilha de gado de corte precisa ter?
 No mínimo, o brinco, o sexo, a categoria, a data de nascimento, o último peso, a raça e o lote. Com essas sete e o nome da matriz você sabe quem é cada animal, a idade e onde ele está.
 Posso passar a planilha para um aplicativo depois?
-Pode. O FINAGRO importa o arquivo CSV com estas mesmas colunas e mostra a lista para você conferir antes de gravar. No Excel, use Arquivo, Salvar como, CSV.
+Pode. O FINAGRO importa a planilha do Excel (.xlsx) ou em CSV, sem converter, com estas mesmas colunas, e mostra a lista para você conferir antes de gravar.
 A planilha serve para um rebanho grande?
 Serve enquanto uma pessoa só lança e o arquivo cabe na tela. Com vários lançando, ou com o celular no curral, o arquivo em dobro e a vacina sem aviso viram o problema, e vale migrar para um aplicativo.
 Fontes
@@ -4081,7 +4083,7 @@ Rastreabilidade bovina
 GuiaGado de corte
 Rastreabilidade bovina: SISBOV, PNIB e o que o produtor precisa fazer
 O que é rastreabilidade bovina e quando o brinco passa a ser obrigatório?
-Rastreabilidade bovina é identificar cada animal e registrar sua trajetória. O SISBOV existe e é voluntário, mas obrigatório para o gado que vai à exportação. O PNIB, plano nacional de 2025 a 2032, começa a identificação em 2027 e a completa até 31/12/2032; a partir de 2033, sem identificação não há movimentação.
+Rastreabilidade bovina é identificar cada animal e registrar sua trajetória. O SISBOV existe e é voluntário, mas obrigatório para o gado que vai à exportação. O PNIB, plano nacional de 2025 a 2032, começa a identificação em 2027 e, até 31/12/2032, todo animal que for transitar deve estar identificado; a partir de 2033, sem identificação não há movimentação.
 Atualizado em 18/12/2026
 O que é rastreabilidade bovina
 É conseguir dizer, de cada boi, onde nasceu, por onde passou, o que tomou de vacina e para onde foi. Para isso cada animal leva uma identificação individual, e os dados dele ficam registrados em um sistema oficial.
@@ -6495,7 +6497,7 @@ Soma das duas planilhas de exemplo desta página.
 Nesse exemplo, a venda dos bois sozinha explica quase todo o saldo. Isso é normal em pecuária de corte: a receita vem em poucos meses do ano e a despesa corre todo mês. Por isso o saldo de um mês isolado engana, e o que vale é o ano.
 Como passar essas planilhas para o FINAGRO
 Os cabeçalhos das duas planilhas são os que o FINAGRO reconhece. Despesas e receitas entram em arquivos separados:
-No Excel, salve a aba de despesas como CSV (Arquivo, Salvar como, CSV) e depois a de receitas, em outro arquivo. O FINAGRO lê o arquivo CSV.
+Envie a planilha de despesas do Excel (.xlsx) ou em CSV, sem converter, e depois a de receitas, em outro arquivo.
 No FINAGRO, abra a tela Importar planilha, escolha "Despesas" e o arquivo. Repita com "Receitas".
 Confira a lista que o app mostra. Data ou valor que ele não entendeu aparece com o número da linha, e nada é gravado antes de você confirmar.
 Toque em Importar. Os lançamentos entram na fazenda ativa já como pagos e recebidos.
@@ -6503,7 +6505,7 @@ A gestão da fazenda no FINAGRO
 Receitas e despesas com categoria, e contas a pagar e a receber que viram o saldo previsto do fluxo de caixa.
 Centro de custo para saber quanto cada atividade da fazenda gastou e rendeu.
 Relatórios em PDF e em planilha (CSV) quando o contador pedir, e o arquivo do LCDPR no leiaute da Receita, que o contador completa e valida.
-Importação da planilha de despesas e receitas em CSV, com conferência linha a linha antes de gravar.
+Importação da planilha de despesas e receitas, do Excel (.xlsx) ou em CSV, com conferência linha a linha antes de gravar.
 Lançamento sem sinal: a despesa anotada na cerca fica salva no celular e sobe quando a internet volta.
 Despesa lançada no celular, saldo do mês sem somar à mão.
 Grátis para sempre, sem cartão: receitas, despesas, contas e fluxo de caixa sem limite.
@@ -6518,7 +6520,7 @@ Comece por alimentação, sanidade, mão de obra, combustível e máquinas, ener
 Como separar o dinheiro da casa do dinheiro da fazenda?
 Defina um valor fixo de retirada por mês, lance como uma despesa só e mantenha a casa fora das categorias da fazenda. Se puder, use contas de banco separadas.
 Posso levar a planilha para o FINAGRO?
-Pode. O FINAGRO importa despesas e receitas em arquivos CSV separados, com estes mesmos cabeçalhos, e mostra a lista para você conferir antes de gravar.
+Pode. O FINAGRO importa despesas e receitas em arquivos separados, do Excel (.xlsx) ou em CSV, com estes mesmos cabeçalhos, e mostra a lista para você conferir antes de gravar.
 Fontes
 Embrapa, análise dos custos de produção na atividade leiteira brasileira
 Embrapa, coeficientes técnicos e custo de produção do leite

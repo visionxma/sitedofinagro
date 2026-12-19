@@ -74,6 +74,6 @@ controle de rebanho, fluxo de caixa rural, caderno de campo, aplicativo para faz
 
 ## Concorrentes e a diferença honesta (site de cada um, 08/10/2026)
 - Aegro: emite NF-e do produtor e tem plano gratuito; o FINAGRO não emite nota e cobre também outras criações.
-- JetBov: balança eletrônica e identificação eletrônica, preço sob consulta; o FINAGRO tem plano grátis e começa sem demonstração.
+- JetBov: balança eletrônica e identificação eletrônica, preço sob consulta, exceto o nível Digital (R$ 109,90 por mês até 100 animais, em 18/12/2026); o FINAGRO tem plano grátis e começa sem demonstração.
 - iRancho: gado de corte com módulo de confinamento, teste depois do cadastro; o FINAGRO começa sem falar com vendedor.
 - Leigado: leite e corte, R$ 149,90 por mês (300 animais) mais licença e implantação; no FINAGRO, o Produtor (até 300 animais com ficha) custa R$ 29,90 por mês, sem licença nem implantação.
