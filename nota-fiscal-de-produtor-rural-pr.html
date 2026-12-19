@@ -30,6 +30,87 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="Guias do FINAGRO" href="/guias.xml">
 <script>(function(){if(!/Android/i.test(navigator.userAgent))return;var h=document.documentElement;h.classList.add('e-android');var alvo=/^\/android\/?$/.test(location.pathname)?"https://finagro-apk.visionxma.workers.dev/finagro.apk":'/android';var sel='a.botao[href*="apps.apple.com"],a.artigo__convite-loja[href*="apps.apple.com"],a.passo__cena--loja[href*="apps.apple.com"],a[data-android]';function arrumar(a){if(!a.hasAttribute('data-android')){a.setAttribute('data-android','');a.setAttribute('href',alvo);a.removeAttribute('target');a.removeAttribute('rel');a.setAttribute('aria-label','Baixar o FINAGRO para Android');}if(a.classList.contains('passo__cena--loja')){if(a.querySelector('img'))a.innerHTML='<span class="selo-apk"><svg aria-hidden="true"><use href="#i-android"/></svg><span><small>Baixe o APK</small><strong>para Android</strong></span></span>';return;}var w=document.createTreeWalker(a,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){var t=n.nodeValue,u=t.replace('para iPhone','para Android').replace('No iPhone','No Android');if(u!==t)n.nodeValue=u;}var s=a.querySelector('svg');if(s&&!(s.children.length===1&&s.firstElementChild.getAttribute('href')==='#i-android')){s.setAttribute('viewBox','0 0 24 24');s.innerHTML='<use href="#i-android"/>';}}function ver(no){var el=no.nodeType===1?no:no.parentElement;if(!el)return;var a=el.closest(sel);if(a)arrumar(a);if(no.nodeType===1)[].forEach.call(el.querySelectorAll(sel),arrumar);}var ob=new MutationObserver(function(l){l.forEach(function(m){[].forEach.call(m.addedNodes,ver);});});ob.observe(h,{childList:true,subtree:true});document.addEventListener('DOMContentLoaded',function(){ver(document.body);ob.disconnect();});})();</script>
+<script>try{(function canalNoNavegador(w) {
+var K = 'finagro_site_origem', DIAS = 90, d = w.document, ls = null;
+try { ls = w.localStorage; } catch (e) {}
+function canalDoHost(host) {
+var h = String(host || '').toLowerCase().replace(/^\s+|\s+$/g, '').replace(/^www\./, '');
+if (!h) return 'direto';
+if (h === 'finagro.app') return 'site-finagro';
+if (/\.finagro\.app$/.test(h) || /finagro-swart\.vercel\.app$/.test(h) || h === 'localhost') return 'interno';
+if (/gemini\.google\.com$/.test(h)) return 'gemini';
+if (/(^|\.)google\./.test(h) || h === 'google') return 'google';
+if (/(^|\.)bing\.com$/.test(h) || h === 'bing') return 'bing';
+if (/duckduckgo\.com$/.test(h)) return 'duckduckgo';
+if (/(^|\.)yahoo\./.test(h)) return 'yahoo';
+if (/chatgpt\.com$|openai\.com$/.test(h) || h === 'chatgpt') return 'chatgpt';
+if (/perplexity\.ai$/.test(h)) return 'perplexity';
+if (/copilot\.microsoft\.com$/.test(h)) return 'copilot';
+if (/claude\.ai$/.test(h)) return 'claude';
+if (/instagram\.com$/.test(h) || h === 'instagram' || h === 'ig') return 'instagram';
+if (/facebook\.com$|fb\.me$/.test(h) || h === 'facebook') return 'facebook';
+if (/whatsapp\.com$|wa\.me$/.test(h) || h === 'whatsapp') return 'whatsapp';
+if (/youtube\.com$|youtu\.be$/.test(h) || h === 'youtube') return 'youtube';
+if (/tiktok\.com$/.test(h) || h === 'tiktok') return 'tiktok';
+if (/linkedin\.com$|lnkd\.in$/.test(h)) return 'linkedin';
+if (/(^|\.)t\.me$|telegram\.org$/.test(h)) return 'telegram';
+if (/(^|\.)x\.com$|twitter\.com$|(^|\.)t\.co$/.test(h)) return 'x';
+if (/visionxma\.com$/.test(h)) return 'visionx';
+return h.slice(0, 60);
+}
+function recusou() {
+var r = false;
+try { r = !!ls && ls.getItem('finagro-medicao') === 'recusado'; } catch (e) {}
+if (r) { try { ls.removeItem(K); } catch (e) {} }
+return r;
+}
+if (recusou()) return { vale: null, completar: function () {} };
+var q = new w.URLSearchParams(w.location.search || ''), utm = null;
+function daUtm(k) {
+var v = q.get(k);
+return v && v.indexOf('@') < 0 ? String(v).replace(/[\u0000-\u001f<>"'`]/g, '').slice(0, 80) : '';
+}
+['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) {
+var v = daUtm(k);
+if (v) { utm = utm || {}; utm[k] = v; }
+});
+var refHost = '';
+try { refHost = d.referrer ? new w.URL(d.referrer).hostname : ''; } catch (e) {}
+var canal = daUtm('utm_source') ? canalDoHost(daUtm('utm_source')) : canalDoHost(refHost);
+if (canal === 'site-finagro' || canal === 'interno') canal = null;
+var visita = canal ? { canal: canal.slice(0, 40), entrada: String(w.location.pathname || '/').slice(0, 120), utm: utm, t: Date.now() } : null;
+var guardada = null;
+try {
+var g = JSON.parse(ls.getItem(K) || 'null');
+if (g && g.canal && Date.now() - g.t >= 0 && Date.now() - g.t < DIAS * 864e5) guardada = g;
+} catch (e) {}
+var vale = guardada;
+if (visita && (!guardada || (guardada.canal === 'direto' && visita.canal !== 'direto'))) {
+vale = visita;
+try { ls.setItem(K, JSON.stringify(visita)); } catch (e) {}
+}
+function completar(a) {
+if (!vale || recusou()) return;
+var u;
+try { u = new w.URL(a.href); } catch (e) { return; }
+if (u.hostname === 'app.finagro.app') {
+u.searchParams.set('canal', vale.canal);
+if (vale.entrada) u.searchParams.set('entrada', vale.entrada);
+if (vale.utm && !u.searchParams.has('utm_source')) for (var k in vale.utm) if (/^utm_(source|medium|campaign)$/.test(k) && String(vale.utm[k]).indexOf('@') < 0) u.searchParams.set(k, vale.utm[k]);
+} else if (u.hostname === 'play.google.com' && u.searchParams.get('referrer')) {
+var r = new w.URLSearchParams(u.searchParams.get('referrer'));
+r.set('utm_source', vale.canal);
+u.searchParams.set('referrer', r.toString());
+} else return;
+a.href = u.toString();
+}
+function noClique(e) {
+var a = e.target && e.target.closest ? e.target.closest('a[href*="app.finagro.app"],a[href*="play.google.com"]') : null;
+if (a) completar(a);
+}
+['click', 'auxclick', 'contextmenu'].forEach(function (ev) { d.addEventListener(ev, noClique, true); });
+return { vale: vale, completar: completar };
+})(window)}catch(e){}</script>
 <script src="/assets/medir.js" defer></script>
 <!--/gerado:cabeca-->
 <link rel="preload" href="/assets/fontes/outfit-latin.woff2?v=98ccc2b7" as="font" type="font/woff2" crossorigin>
@@ -49,13 +130,13 @@
       <a href="/#funcionalidades" data-p="1">Funcionalidades</a><a href="/#beneficios" data-p="3">Benefícios</a><a href="/#como-funciona" data-p="2">Como funciona</a><a href="/#para-quem" data-p="3">Para quem</a><a href="/#perguntas" data-p="1">Dúvidas</a><a href="/guias" data-p="1">Guias</a>
     </nav>
     <div class="topo__acoes">
-      <a class="topo__entrar" href="https://app.finagro.app/">Entrar</a>
+      <a class="topo__entrar" href="https://app.finagro.app/?src=nota-fiscal-de-produtor-rural-pr:topo&entrada=/nota-fiscal-de-produtor-rural-pr">Entrar</a>
       <a class="botao botao--cheio topo__baixar" href="https://apps.apple.com/br/app/finagro/id6827268381" target="_blank" rel="noopener" aria-label="Baixar o FINAGRO para iPhone na App Store (abre em nova aba)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.37 12.73c-.02-2.33 1.9-3.45 1.99-3.5-1.08-1.59-2.77-1.8-3.37-1.83-1.43-.15-2.8.84-3.53.84-.73 0-1.85-.82-3.04-.8-1.56.02-3.01.91-3.81 2.31-1.63 2.83-.42 7.01 1.17 9.31.78 1.12 1.7 2.38 2.9 2.34 1.17-.05 1.61-.75 3.02-.75 1.41 0 1.8.75 3.04.73 1.26-.02 2.05-1.14 2.81-2.27.89-1.3 1.25-2.56 1.27-2.63-.03-.01-2.43-.93-2.45-3.75zM14.08 5.88c.64-.78 1.08-1.86.96-2.94-.93.04-2.05.62-2.71 1.39-.59.69-1.11 1.79-.97 2.85 1.03.08 2.08-.53 2.72-1.3z"/></svg><span class="topo__baixar-curto">Baixar app</span><span class="topo__baixar-longo">Baixar para iPhone</span></a>
       <button class="topo__menu" type="button" aria-expanded="false" aria-controls="topo-painel" aria-label="Abrir menu"><svg data-abrir viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg data-fechar viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     </div>
     <nav class="topo__painel" id="topo-painel" aria-label="Menu" hidden>
       <a href="/#funcionalidades">Funcionalidades</a><a href="/#beneficios">Benefícios</a><a href="/#como-funciona">Como funciona</a><a href="/#para-quem">Para quem</a><a href="/#perguntas">Dúvidas</a><a href="/guias">Guias</a>
-      <a href="https://app.finagro.app/">Entrar no app</a>
+      <a href="https://app.finagro.app/?src=nota-fiscal-de-produtor-rural-pr:menu&entrada=/nota-fiscal-de-produtor-rural-pr">Entrar no app</a>
       <a class="botao botao--cheio" href="https://apps.apple.com/br/app/finagro/id6827268381" target="_blank" rel="noopener">Baixar para iPhone</a>
       <a class="botao botao--cheio topo__painel-android" href="/android">Baixar para Android</a>
     </nav>
@@ -131,7 +212,7 @@
         <li>Relatórios em PDF e em planilha (CSV) reúnem as vendas e as despesas do período para o contador conferir com as notas.</li>
       </ul>
 
-      <div class="cta-artigo"><p><strong>A nota sai no sistema da Fazenda. A venda fica anotada no FINAGRO.</strong><br>Grátis, sem cartão: vendas e contas sem limite, no iPhone, no Android e no navegador.</p><a class="botao botao--cheio" href="https://app.finagro.app/">Começar grátis <svg aria-hidden="true" width="18" height="18"><use href="#i-seta"/></svg></a></div>
+      <div class="cta-artigo"><p><strong>A nota sai no sistema da Fazenda. A venda fica anotada no FINAGRO.</strong><br>Grátis, sem cartão: vendas e contas sem limite, no iPhone, no Android e no navegador.</p><a class="botao botao--cheio" href="https://app.finagro.app/?src=nota-fiscal-de-produtor-rural-pr:cta-fim&entrada=/nota-fiscal-de-produtor-rural-pr">Começar grátis <svg aria-hidden="true" width="18" height="18"><use href="#i-seta"/></svg></a></div>
 
       <h2 id="perguntas">Perguntas sobre nota fiscal de produtor no Paraná</h2>
       <div class="faq">
@@ -149,7 +230,7 @@
       <nav class="artigo__indice" aria-label="Seções desta página"><p>Nesta página</p><ol>
         <li><a href="#qual-e-o-sistema-de-emissao-no-parana">Qual é o sistema de emissão no Paraná</a></li><li><a href="#quem-e-obrigado-a-nfp-e-no-parana-e-desde-quando">Quem é obrigado à NFP-e no Paraná e desde quando</a></li><li><a href="#passo-a-passo-para-emitir-a-nfp-e">Passo a passo para emitir a NFP-e</a></li><li><a href="#o-que-precisa-antes-de-emitir">O que precisa antes de emitir</a></li><li><a href="#onde-tirar-duvida-no-parana">Onde tirar dúvida no Paraná</a></li><li><a href="#no-finagro">A nota fiscal na rotina do FINAGRO</a></li><li><a href="#perguntas">Perguntas frequentes</a></li>
       </ol></nav>
-      <div class="artigo__convite"><strong>FINAGRO</strong><p>Rebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.</p><ul><li>Grátis para sempre, sem cartão</li><li>Lote sem limite de cabeças</li><li>14 dias com tudo liberado</li></ul><a class="botao botao--cheio" href="https://app.finagro.app/">Começar grátis</a><a class="artigo__convite-loja" href="https://apps.apple.com/br/app/finagro/id6827268381" target="_blank" rel="noopener">Baixar para iPhone</a></div>
+      <div class="artigo__convite"><strong>FINAGRO</strong><p>Rebanho, lavoura, dinheiro e equipe da fazenda no celular e no computador.</p><ul><li>Grátis para sempre, sem cartão</li><li>Lote sem limite de cabeças</li><li>14 dias com tudo liberado</li></ul><a class="botao botao--cheio" href="https://app.finagro.app/?src=nota-fiscal-de-produtor-rural-pr:convite-lateral&entrada=/nota-fiscal-de-produtor-rural-pr">Começar grátis</a><a class="artigo__convite-loja" href="https://apps.apple.com/br/app/finagro/id6827268381" target="_blank" rel="noopener">Baixar para iPhone</a></div>
     </aside>
     </div>
   </article>
@@ -200,7 +281,7 @@
       <div><h2>O app</h2><ul>
         <li><a href="/#funcionalidades">Funcionalidades</a></li><li><a href="/#beneficios">Benefícios</a></li><li><a href="/#como-funciona">Como funciona</a></li><li><a href="/#para-quem">Para quem</a></li><li><a href="/#perguntas">Dúvidas</a></li>
         <li><a href="/gestao-da-pecuaria-de-corte">Para gado de corte</a></li>
-        <li><a href="https://app.finagro.app/">Entrar no app</a></li><li><a href="https://apps.apple.com/br/app/finagro/id6827268381" target="_blank" rel="noopener">App para iPhone</a></li><li><a href="/android">App para Android</a></li>
+        <li><a href="https://app.finagro.app/?src=nota-fiscal-de-produtor-rural-pr:rodape&entrada=/nota-fiscal-de-produtor-rural-pr">Entrar no app</a></li><li><a href="https://apps.apple.com/br/app/finagro/id6827268381" target="_blank" rel="noopener">App para iPhone</a></li><li><a href="/android">App para Android</a></li>
       </ul></div>
       <div><h2>Guias</h2><ul>
         <li><a href="/aplicativo-para-controle-de-gado">App para controle de gado</a></li><li><a href="/software-de-gestao-rural">Software de gestão rural</a></li><li><a href="/planilha-de-controle-de-gado">Planilha de controle de gado</a></li><li><a href="/calculadora-de-arroba">Calculadora de arroba</a></li><li><a href="/como-emitir-gta">Como emitir GTA</a></li><li><a href="/controle-de-rebanho">Controle de rebanho</a></li>

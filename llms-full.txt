@@ -707,7 +707,7 @@ Começar grátis
 9:41
 Sanidade
 A vacina avisa antes de vencer.
-O app avisa a vacina antes de vencer, guarda a GTA com a validade e mostra o que fazer hoje na fazenda. Sem limite, inclusive no Grátis.
+O app avisa a vacina antes de vencer e mostra o que fazer hoje na fazenda. A GTA emitida fica guardada, com a validade e o PDF. Sem limite, inclusive no Grátis.
 Começar grátis
 9:41
 Quem usa recomenda.
@@ -1431,7 +1431,7 @@ Reprodução com parto previsto e desmame, direto da ficha.
 GTA registrada por fazenda, com o PDF da guia. Em outra tela, O que vence, ficam as vacinas e declarações do seu estado.
 Quanto custa
 No FINAGRO, o plano Grátis é para sempre e não pede cartão. Entram 1 fazenda, você e mais 1 pessoa e 50 animais com ficha, com vacinas, GTA, dinheiro e tarefas sem limite. Lote não tem limite de cabeças: o confinamento, o galpão de aves e o tanque de peixe contam como um lote só.
-Os planos pagos começam no Produtor, R$ 29,90 por mês, com 300 animais com ficha, reprodução e índices. O Fazenda, R$ 69,90, vai a 1.500 animais e libera a pesagem pela câmera e as máquinas; o Grande, R$ 199,90, não tem limite de animais. No anual, o Produtor sai por R$ 299 por ano e o Fazenda por R$ 699 por ano: pague 10 meses, use 12. Toda conta nova ganha 14 dias com tudo liberado.
+Os planos pagos começam no Produtor, R$ 29,90 por mês, com 300 animais com ficha, reprodução e índices. O Fazenda, R$ 69,90, vai a 1.500 animais e libera a pesagem pela câmera e as máquinas; o Grande, R$ 199,90, não tem limite de animais. No anual, o Produtor sai por R$ 299 por ano, o Fazenda por R$ 699 por ano e o Grande por R$ 1.999 por ano: pague 10 meses, use 12. Toda conta nova ganha 14 dias com tudo liberado.
 Não há demonstração para agendar nem vendedor para esperar. Você baixa, conta o que cria e começa a lançar no mesmo dia.
 Dá para pesar gado pelo celular?
 O celular não pesa sozinho. De graça, o app guarda o peso da balança ou da fita e faz a conta do ganho e do GMD entre uma pesagem e outra. Para pesar sem balança, a página aplicativo para pesar gado grátis tem a calculadora de peso pela fita no tórax, com a equação da Embrapa e a margem que ela dá. A pesagem pela câmera do FINAGRO é paga: vem no plano Fazenda ou avulsa por R$ 14,90 por mês.
@@ -4361,13 +4361,13 @@ Quais vacinas o gado precisa tomar?
 Pela norma federal, a vacina obrigatória do gado é a de brucelose, nas bezerras de 3 a 8 meses. A aftosa não tem mais vacinação, porque o Brasil é livre da doença sem vacina. A raiva depende do estado: é obrigatória onde há foco ou portaria. As demais, como clostridioses, são recomendação do veterinário.
 Atualizado em 19/12/2026
 Calendário 2027 mês a mês
-A brucelose não tem um mês único no país: a bezerra entra na idade da vacina aos 3 meses e sai aos 8, então todo mês tem bezerra para vacinar. O que muda de estado para estado é o prazo para comprovar. A tabela usa os últimos prazos publicados que conferimos, do ciclo de 2025; a defesa de cada estado divulga as datas de 2027.
+As datas de 2027 saem pela defesa agropecuária de cada estado, em portaria ou aviso; enquanto não saem, cada data da tabela é a última que conferimos na fonte oficial, em 19/12/2026, com o ano. A brucelose não tem um mês único no país: a bezerra entra na idade da vacina aos 3 meses e sai aos 8, então todo mês tem bezerra para vacinar. O que muda de estado para estado é o prazo para comprovar.
 QuandoO que fazerBase
 Todo mêsVacinar contra brucelose a bezerra de 3 a 8 mesesIN SDA 10/2017
-JaneiroMG: declarar ao IMA as bezerras do 2º semestre. MT: atestado do veterinário. Até 10/01 em MG e 05/01 em MT (no último ciclo)IMA e Indea
+JaneiroMG: declarar ao IMA as bezerras do 2º semestre. MT: atestado do veterinário. Até 10/01/2026 em MG e 05/01/2026 em MT (a última que conferimos, em 19/12/2026)IMA e Indea
 1º semestreMG: 1ª etapa, para bezerras de 3 a 8 meses no semestreIMA
 A cada 180 diasGO: comprovar à Agrodefesa a vacinação das fêmeasIN Agrodefesa 2/2025
-DezembroMG: fim da etapa do 2º semestre. MT: fim do prazo da vacina das bezerras de 3 a 8 meses. Nos dois, 31 de dezembro (no último ciclo)IMA e Indea
+DezembroMG: fim da etapa do 2º semestre. MT: fim do prazo da vacina das bezerras de 3 a 8 meses. Nos dois, 31/12/2025 (a última que conferimos, em 19/12/2026)IMA e Indea
 Mês da 1ª doseRaiva onde é obrigatória (no Amapá: reforço em 30 dias, depois a cada 12 meses)Defesa do estado
 60 dias antes da montaIBR e BVD nas vacasRecomendação (Embrapa)
 Ano inteiroFebre aftosa: sem vacinaPortarias MAPA 574 e 665
@@ -4489,7 +4489,7 @@ Tórax na medida anterior (cm)Tórax hoje (cm)Dias entre as duas medidas
 0,518kg por dia de ganho (GMD)
 31,1kg ganhos no período
 462kg estimados na anterior
-Equação de Reis e outros, Embrapa Gado de Leite, EPAMIG e UFMG, feita com 483 vacas mestiças leiteiras (principalmente Holandês/Gir). A calculadora aceita de 175 a 220 cm de tórax: abaixo de 175 cm a equação da fonte quase não muda com a fita, e o GMD sairia menor que o real. Aceita vírgula ou ponto (180,5 ou 180.5).
+Equação de Reis e outros, Embrapa Gado de Leite, EPAMIG e UFMG, feita com 483 vacas mestiças leiteiras (principalmente Holandês/Gir). A calculadora aceita de 175 a 220 cm de tórax, um corte escolhido por esta página: entre 170 e 174 cm a equação ainda sobe de 2,3 a 3,4 kg por centímetro, menos que os 5 kg de perto de 185 cm, e o GMD tenderia a sair menor que o real. Aceita vírgula ou ponto (180,5 ou 180.5).
 Dá para pesar gado pelo celular de graça?
 O celular não tem balança. O que um aplicativo grátis faz bem é guardar o peso que você mediu e fazer a conta do ganho: quantos quilos o animal ganhou e quanto ganhou por dia. O peso em si vem de três lugares: a balança do curral, a fita no tórax ou uma estimativa pela câmera.
 Jeito de pesarCustaO que entrega
@@ -4517,7 +4517,7 @@ Tórax (cm)Peso estimado
 215672 kg
 220697 kg
 Calculado pela equação da Embrapa para vacas mestiças leiteiras adultas, de 175 a 220 cm, arredondado ao quilo.
-A tabela e a calculadora começam em 175 cm porque, abaixo disso, a equação da fonte quase não muda com a fita: perto de 165 cm cada centímetro vale menos de 1 kg, contra uns 5 kg perto de 185 cm. Um GMD medido nessa faixa sairia várias vezes menor que o real. Para bezerro, novilha e boi de corte, use a escala impressa na fita própria da categoria. O guia peso do boi pela fita mostra como passar a fita sem errar a leitura.
+A tabela e a calculadora começam em 175 cm por escolha desta página. Abaixo disso a equação ainda muda com a fita, só que cada vez menos: entre 170 e 174 cm cada centímetro vale de 2,3 a 3,4 kg, perto de 165 cm vale menos de 1 kg, contra uns 5 kg perto de 185 cm. Um GMD medido nessa faixa tenderia a sair menor que o real. Para animal abaixo de 175 cm de tórax (bezerro, novilha pequena), a equação desta página não vale: use a balança ou a tabela impressa na própria fita. Boi de corte também pede a fita da categoria dele. O guia peso do boi pela fita mostra como passar a fita sem errar a leitura.
 Como medir para o GMD sair certo
 Meça com o animal em pé, aprumado e com as quatro patas bem apoiadas.
 Passe a fita logo atrás das patas da frente, reta, encostada no pelo, sem apertar.

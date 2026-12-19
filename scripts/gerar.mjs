@@ -10,6 +10,7 @@ import { montarGuias, GRUPOS, TIPOS } from './guias.mjs';
 import { blocoPerguntaIA } from './pergunte-ia.mjs';
 import { PAGINAS_IG } from '../conteudo/instagram.mjs';
 import { montarGado, preposicoes } from './gado.mjs';
+import { marcarLinks, SCRIPT_CANAL } from './rastreio.mjs';
 
 const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const INDEXNOW = 'f3b9c2a71d5e4c08a6b14e9d27c35f80';
@@ -229,6 +230,7 @@ function cabeca(pagina, titulo, descricao, vitrine = false) {
 <link rel="manifest" href="/site.webmanifest">${pagina === '/' ? `\n<meta name="google-site-verification" content="${VERIFICACAO_GOOGLE}">\n<meta name="msvalidate.01" content="${VERIFICACAO_BING}">` : ''}
 <link rel="alternate" type="application/atom+xml" title="Guias do FINAGRO" href="/guias.xml">
 ${ANDROID_CEDO}
+${SCRIPT_CANAL}
 <script src="/assets/medir.js" defer></script>`;
 }
 
@@ -399,6 +401,8 @@ for (const p of [...TODAS, ...GADO, { caminho: '/404' }]) {
   if (p.caminho !== '/404') html = preencher(html, 'jsonld', jsonld(p, html, titulo, descricao));
   if (p.caminho !== '/404' && (titulo.length > 62 || descricao.length < 110 || descricao.length > 162)) longos.push(`${p.caminho}: título ${titulo.length}, descrição ${descricao.length}`);
   if (p.gado) html = preposicoes(html);
+  // Rastreio de origem (scripts/rastreio.mjs): todo botão para o app leva src=<página>:<lugar> e entrada=<caminho>.
+  html = marcarLinks(html, p.caminho).html;
   fs.writeFileSync(arq, html);
   if (p.caminho !== '/404' && !p.gado) {
     const corpo = (html.match(/<main[\s\S]*?<\/main>/) || [''])[0]
