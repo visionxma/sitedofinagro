@@ -8773,7 +8773,7 @@ A criação de cavalos no FINAGRO
 No app, "Cavalos, burros e mulas" é uma criação própria, para lida e trabalho ou para criação e venda. Cada animal tem ficha individual, com nome ou marca, sexo e raça, como Mangalarga Marchador, Quarto de Milha, Crioulo, Campolina, jumento, burro ou mula.
 Os lotes, chamados de piquete, já trazem as categorias da tropa: éguas de cria, garanhões, potros e potras, cavalos de lida, burros e mulas e cavalos de esporte.
 O app não emite a GTA (Guia de Trânsito Animal): ele guarda as guias que você emitiu, com a validade e o PDF. Na guia de cavalo, burro e mula, o formulário tem a data da coleta dos exames de anemia infecciosa equina e de mormo e mostra até quando cada resultado vale.
-No manejo sanitário, o app lista o exame de anemia infecciosa equina, as vacinas de raiva, tétano, influenza e encefalomielite e o vermífugo pelo exame de fezes. O aviso de vacina vale para o animal com ficha.
+No manejo sanitário, o app lista o exame de anemia infecciosa equina, as vacinas de raiva, tétano, influenza e encefalomielite e o vermífugo pelo exame de fezes, com quem precisa de cada um.
 Na égua com ficha, a cobertura lançada mostra o parto previsto pelo prazo de gestação da espécie (reprodução a partir do plano Produtor). No dinheiro, a venda de cavalos, burros e mulas e o gasto com casco e selaria têm categoria própria.
 Ficha de cada cavalo, exames, GTA e vendas da tropa no celular.
 Comece grátis: até 50 animais com ficha e lotes sem limite.
