@@ -72,11 +72,11 @@ export default {
     ] },
     { h2: 'O lote e a identificação na caixa', blocos: [
       { p: 'Lote, pela norma, é o produto da mesma espécie e variedade, do mesmo produtor, colhido num mesmo período e em condições parecidas. Tomate italiano de um talhão colhido na mesma semana pode ser um lote.' },
-      { p: 'A caixa, a sacaria ou o próprio produto tem de levar uma identificação que leve a fiscalização até os registros daquele lote. A norma aceita etiqueta com letras e números, código de barras, QR Code (o código quadrado que o celular lê) ou outro sistema que identifique o produto de forma única. Produto vendido a granel no varejo tem de mostrar o nome do produtor ou da unidade de consolidação e o país de origem.' },
+      { p: 'A caixa, a sacaria ou o próprio produto tem de levar uma identificação que leve a fiscalização até os registros daquele lote. A norma aceita etiqueta com letras e números, código de barras, QR Code (o código quadrado que o celular lê) ou outro sistema que identifique o produto de forma única.' },
       { destaque: 'O código do lote é o elo entre a caixa e o caderno: se a etiqueta diz TOM-T2-1912, o registro de aplicações daquele lote tem de dizer o mesmo.' },
     ] },
     { h2: 'Por quanto tempo guardar e o que acontece se faltar', blocos: [
-      { p: 'Os registros ficam à disposição da fiscalização por **18 meses depois da validade ou da expedição** do produto. A caixa de alface que saiu em dezembro de 2026 tem de ter o registro guardado até meados de 2028.' },
+      { p: 'Os registros ficam à disposição da fiscalização por **18 meses depois da validade ou da expedição** do produto. A caixa de alface que saiu em dezembro de 2026 tem de ter o registro guardado pelo menos até junho de 2028, 18 meses depois.' },
       { p: 'Quem descumpre a norma responde pelas penalidades da Lei 6.437/1977, das infrações sanitárias, e da Lei 9.972/2000, da classificação de produtos vegetais, além de outras infrações administrativas, civis e penais.' },
     ] },
     { h2: 'Desde quando vale para cada produto', blocos: [

@@ -4996,10 +4996,10 @@ CompradorNome, CPF, inscrição estadual ou CNPJ e endereço
 Anexo II da INC 2/2018: informações de quem comprou. O Anexo I pede os mesmos campos de quem vendeu para você, com a data de recebimento. Na roça, o endereço pode ser a coordenada geográfica ou o CCIR (Certificado de Cadastro de Imóvel Rural). Valores de exemplo.
 O lote e a identificação na caixa
 Lote, pela norma, é o produto da mesma espécie e variedade, do mesmo produtor, colhido num mesmo período e em condições parecidas. Tomate italiano de um talhão colhido na mesma semana pode ser um lote.
-A caixa, a sacaria ou o próprio produto tem de levar uma identificação que leve a fiscalização até os registros daquele lote. A norma aceita etiqueta com letras e números, código de barras, QR Code (o código quadrado que o celular lê) ou outro sistema que identifique o produto de forma única. Produto vendido a granel no varejo tem de mostrar o nome do produtor ou da unidade de consolidação e o país de origem.
+A caixa, a sacaria ou o próprio produto tem de levar uma identificação que leve a fiscalização até os registros daquele lote. A norma aceita etiqueta com letras e números, código de barras, QR Code (o código quadrado que o celular lê) ou outro sistema que identifique o produto de forma única.
 O código do lote é o elo entre a caixa e o caderno: se a etiqueta diz TOM-T2-1912, o registro de aplicações daquele lote tem de dizer o mesmo.
 Por quanto tempo guardar e o que acontece se faltar
-Os registros ficam à disposição da fiscalização por 18 meses depois da validade ou da expedição do produto. A caixa de alface que saiu em dezembro de 2026 tem de ter o registro guardado até meados de 2028.
+Os registros ficam à disposição da fiscalização por 18 meses depois da validade ou da expedição do produto. A caixa de alface que saiu em dezembro de 2026 tem de ter o registro guardado pelo menos até junho de 2028, 18 meses depois.
 Quem descumpre a norma responde pelas penalidades da Lei 6.437/1977, das infrações sanitárias, e da Lei 9.972/2000, da classificação de produtos vegetais, além de outras infrações administrativas, civis e penais.
 Desde quando vale para cada produto
 A INC 1/2019 escalonou a entrada em vigor por grupo de produto. Todos os prazos já passaram: hoje a norma vale inteira para todos os grupos da tabela.
@@ -8740,20 +8740,22 @@ A defesa agropecuária usa outra palavra, mais larga: equídeo. Na Instrução N
 Anemia infecciosa equina: o exame que a GTA pede
 A anemia infecciosa equina segue a Instrução Normativa 45/2004, da Secretaria de Defesa Agropecuária do Ministério da Agricultura, Pecuária e Abastecimento (MAPA). O MAPA ainda lista essa norma como a da doença no Programa Nacional de Sanidade dos Equídeos (PNSE). Pelo artigo 32, o equídeo só viaja de um estado a outro com documento oficial de trânsito e com resultado negativo no exame de laboratório.
 SituaçãoQuanto vale o exame negativo
-Animal de propriedade controlada180 dias da coleta
+Animal de propriedade controlada, só em propriedade controlada180 dias da coleta
+Animal de propriedade controlada que passa por propriedade não controlada ou fica nela60 dias da coleta
 Demais casos60 dias da coleta
-Evento agropecuárioTem de cobrir todo o evento
+Evento agropecuárioCobrir todo o evento; em propriedade não controlada, 60 dias da coleta
 Potro com menos de 6 meses, junto da mãe negativaDispensado do exame
-Instrução Normativa 45/2004 do MAPA, artigos 12, 33 e 35. Propriedade controlada é a que cumpre as condições do capítulo VII da norma.
+Instrução Normativa 45/2004 do MAPA, artigos 12, 33, 34 e 35. Propriedade controlada é a que cumpre as condições do capítulo VII da norma.
+Os 180 dias só valem enquanto o animal fica em propriedade controlada. Pelo artigo 34, se ele passa por propriedade não controlada ou fica nela, num pouso, numa venda ou num evento, o exame cai para 60 dias da coleta.
 A conta começa no dia da coleta do sangue, não no dia em que o resultado chega. Quem vai a uma prova de três dias com exame que vence no segundo dia fica de fora, porque a validade tem de cobrir o evento inteiro.
 Mormo: o que mudou em 2023
 O mormo é uma doença infecciosa causada pela bactéria Burkholderia mallei, que afeta principalmente equídeos, segundo o MAPA. As regras estão na Instrução Normativa 6/2018, que na versão original exigia resultado negativo para mormo no trânsito interestadual.
-A Portaria 593/2023 do MAPA reescreveu esse artigo. Desde então, a regra federal para o trânsito interestadual pede o documento oficial de trânsito e as demais exigências sanitárias da legislação específica. O exame de mormo saiu dessa lista. O estado pode ter exigência própria: confira com a defesa agropecuária antes de embarcar.
+A Portaria 593/2023 do MAPA reescreveu esse artigo. Desde então, a regra federal para o trânsito interestadual pede o documento oficial de trânsito e as demais exigências sanitárias da legislação específica. O exame de mormo saiu desse texto federal. O estado de destino ou a organização do evento podem pedir o exame: confira com a defesa agropecuária e com o evento antes de embarcar.
 O que não mudou: qualquer suspeita de mormo tem de ser avisada ao serviço veterinário oficial do estado em até 24 horas.
 GTA de cavalo, burro e mula
-A GTA é o documento oficial de trânsito animal, emitido pela defesa agropecuária do estado ou por veterinário habilitado por ela. Para cavalo, burro e mula, junte antes do pedido:
+A GTA é o documento oficial de trânsito animal, emitido pela defesa agropecuária do estado. Para cavalo, burro e mula, junte antes do pedido:
 O resultado negativo do exame de anemia infecciosa equina, dentro da validade e cobrindo a viagem.
-A identificação do animal como aparece no exame: nome, marca ou resenha.
+A identificação do animal como aparece no exame: nome, marca ou resenha (o desenho das marcas e da pelagem do animal).
 A finalidade da viagem: prova, exposição, leilão, venda, reprodução ou trabalho.
 O que o estado de origem e o de destino pedirem a mais, como vacina ou o exame de mormo.
 O passo a passo da emissão está em como emitir GTA, e o que trava a guia está em GTA.
@@ -8772,7 +8774,7 @@ Quem ainda usa caderno pode começar pela planilha de gestão rural e passar dep
 A criação de cavalos no FINAGRO
 No app, "Cavalos, burros e mulas" é uma criação própria, para lida e trabalho ou para criação e venda. Cada animal tem ficha individual, com nome ou marca, sexo e raça, como Mangalarga Marchador, Quarto de Milha, Crioulo, Campolina, jumento, burro ou mula.
 Os lotes, chamados de piquete, já trazem as categorias da tropa: éguas de cria, garanhões, potros e potras, cavalos de lida, burros e mulas e cavalos de esporte.
-O app não emite a GTA (Guia de Trânsito Animal): ele guarda as guias que você emitiu, com a validade e o PDF. Na guia de cavalo, burro e mula, o formulário tem a data da coleta dos exames de anemia infecciosa equina e de mormo e mostra até quando cada resultado vale.
+O app não emite a GTA (Guia de Trânsito Animal): ele guarda as guias que você emitiu, com a validade e o PDF. Na guia de cavalo, burro e mula, o formulário guarda a data da coleta de cada exame e calcula 60 dias a partir dela.
 No manejo sanitário, o app lista o exame de anemia infecciosa equina, as vacinas de raiva, tétano, influenza e encefalomielite e o vermífugo pelo exame de fezes, com quem precisa de cada um.
 Na égua com ficha, a cobertura lançada mostra o parto previsto pelo prazo de gestação da espécie (reprodução a partir do plano Produtor). No dinheiro, a venda de cavalos, burros e mulas e o gasto com casco e selaria têm categoria própria.
 Ficha de cada cavalo, exames, GTA e vendas da tropa no celular.
@@ -8782,9 +8784,9 @@ Perguntas sobre criação de cavalos
 Quantos cavalos existem no Brasil?
 A Pesquisa da Pecuária Municipal do IBGE (Instituto Brasileiro de Geografia e Estatística) contou 5.563.326 equinos em 2025. Em 2024 eram 5.704.151, pela mesma pesquisa.
 Quanto tempo vale o exame de anemia infecciosa equina?
-Pela Instrução Normativa 45/2004 do Ministério da Agricultura, Pecuária e Abastecimento (MAPA), o resultado negativo vale 60 dias da coleta na maioria dos casos e 180 dias para animal de propriedade controlada. Em evento, a validade tem de cobrir todo o evento.
+Pela Instrução Normativa 45/2004 do Ministério da Agricultura, Pecuária e Abastecimento (MAPA), o resultado negativo vale 60 dias da coleta na maioria dos casos. Animal de propriedade controlada tem 180 dias enquanto ficar só em propriedade controlada; se passar por propriedade não controlada ou ficar nela, cai para 60 dias da coleta (artigo 34). Em evento, a validade tem de cobrir o evento inteiro.
 Precisa de exame de mormo para tirar a GTA?
-Na regra federal, não desde a Portaria 593/2023 do MAPA (Ministério da Agricultura, Pecuária e Abastecimento), que tirou o exame de mormo da lista do trânsito interestadual. O estado pode pedir o exame por conta própria: confira com a defesa agropecuária antes de viajar.
+A Portaria 593/2023 do MAPA (Ministério da Agricultura, Pecuária e Abastecimento) tirou o exame de mormo do texto federal do trânsito interestadual. Mesmo assim, o estado de destino ou o evento podem pedir o exame: confira com a defesa agropecuária e com a organização antes de viajar.
 Potro precisa de exame para viajar?
 O potro com menos de 6 meses fica dispensado do exame de anemia infecciosa equina se viajar junto da mãe e ela tiver resultado negativo, pela Instrução Normativa 45/2004 do MAPA (Ministério da Agricultura, Pecuária e Abastecimento).
 Burro e mula também precisam de GTA e exame?
