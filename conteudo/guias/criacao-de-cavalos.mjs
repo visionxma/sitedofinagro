@@ -43,7 +43,7 @@ export default {
   description: 'Criação de cavalos no Brasil: rebanho de 2025, exame de anemia infecciosa equina, o que mudou no mormo em 2023, GTA de equídeo e a ficha de cada animal.',
   h1: 'Criação de cavalos: rebanho, exames, GTA e a ficha de cada animal',
   pergunta: 'O que a lei pede de quem cria cavalo no Brasil?',
-  resposta: 'Para viajar de um estado a outro, cavalo, burro e mula precisam da GTA (Guia de Trânsito Animal) e do exame negativo de anemia infecciosa equina, que vale 60 dias na maioria dos casos. Desde 2023, o mormo saiu da lista federal do trânsito. Eram 5.563.326 equinos em 2025, pela Pesquisa da Pecuária Municipal.',
+  resposta: 'Para viajar entre estados, cavalo, burro e mula precisam da GTA (Guia de Trânsito Animal) e do exame negativo de anemia infecciosa equina, que vale 60 dias da coleta, ou 180 se o animal fica só em propriedade controlada. Desde 2023, o mormo saiu da lista federal do trânsito. Eram 5.563.326 equinos em 2025, pela Pesquisa da Pecuária Municipal.',
   tela: 'animais',
   atualizado: '2026-12-19',
   secoes: [
@@ -57,7 +57,7 @@ export default {
         ['Animal de propriedade controlada, só em propriedade controlada', '180 dias da coleta'],
         ['Animal de propriedade controlada que passa por propriedade não controlada ou fica nela', '60 dias da coleta'],
         ['Demais casos', '60 dias da coleta'],
-        ['Evento agropecuário', 'Cobrir todo o evento; em propriedade não controlada, 60 dias da coleta'],
+        ['Evento agropecuário', 'O exame tem de cobrir todo o evento (artigo 33)'],
         ['Potro com menos de 6 meses, junto da mãe negativa', 'Dispensado do exame'],
       ], nota: 'Instrução Normativa 45/2004 do MAPA, artigos 12, 33, 34 e 35. Propriedade controlada é a que cumpre as condições do capítulo VII da norma.' } },
       { p: 'Os 180 dias só valem enquanto o animal fica em propriedade controlada. Pelo artigo 34, se ele passa por propriedade não controlada ou fica nela, num pouso, numa venda ou num evento, o exame cai para 60 dias da coleta.' },
@@ -65,15 +65,15 @@ export default {
     ] },
     { h2: 'Mormo: o que mudou em 2023', blocos: [
       { p: 'O mormo é uma doença infecciosa causada pela bactéria Burkholderia mallei, que afeta principalmente equídeos, segundo o MAPA. As regras estão na Instrução Normativa 6/2018, que na versão original exigia resultado negativo para mormo no trânsito interestadual.' },
-      { p: 'A Portaria 593/2023 do MAPA reescreveu esse artigo. Desde então, a regra federal para o trânsito interestadual pede o documento oficial de trânsito e as **demais exigências sanitárias** da legislação específica. O exame de mormo saiu desse texto federal. O estado de destino ou a organização do evento podem pedir o exame: confira com a defesa agropecuária e com o evento antes de embarcar.' },
+      { p: 'A Portaria 593/2023 do MAPA reescreveu o artigo 18, o do trânsito interestadual. Desde então, a regra federal pede o documento oficial de trânsito e as **demais exigências sanitárias** da legislação específica. O exame de mormo saiu desse texto federal. O estado de destino ou a organização do evento podem pedir o exame: confira com a defesa agropecuária e com o evento antes de embarcar.' },
       { p: 'O que não mudou: qualquer suspeita de mormo tem de ser avisada ao serviço veterinário oficial do estado em até 24 horas.' },
     ] },
     { h2: 'GTA de cavalo, burro e mula', blocos: [
-      { p: 'A GTA é o documento oficial de trânsito animal, emitido pela defesa agropecuária do estado. Para cavalo, burro e mula, junte antes do pedido:' },
+      { p: 'A GTA é o documento oficial de trânsito animal. Para cavalo, burro e mula, na prática, tenha em mãos antes de pedir a guia:' },
       { ul: [
         'O resultado negativo do exame de anemia infecciosa equina, dentro da validade e cobrindo a viagem.',
-        'A identificação do animal como aparece no exame: nome, marca ou resenha (o desenho das marcas e da pelagem do animal).',
-        'A finalidade da viagem: prova, exposição, leilão, venda, reprodução ou trabalho.',
+        'A identificação do animal igual à do exame, seja nome, marca ou resenha (o desenho das marcas e da pelagem do animal).',
+        'A finalidade da viagem, como prova, exposição, leilão, venda, reprodução ou trabalho.',
         'O que o estado de origem e o de destino pedirem a mais, como vacina ou o exame de mormo.',
       ] },
       { p: 'O passo a passo da emissão está em [como emitir GTA](/como-emitir-gta), e o que trava a guia está em [GTA](/gta).' },
@@ -95,7 +95,7 @@ export default {
   noFinagro: { h2: 'A criação de cavalos no FINAGRO', itens: [
     'No app, "Cavalos, burros e mulas" é uma criação própria, para lida e trabalho ou para criação e venda. Cada animal tem ficha individual, com nome ou marca, sexo e raça, como Mangalarga Marchador, Quarto de Milha, Crioulo, Campolina, jumento, burro ou mula.',
     'Os lotes, chamados de piquete, já trazem as categorias da tropa: éguas de cria, garanhões, potros e potras, cavalos de lida, burros e mulas e cavalos de esporte.',
-    'O app não emite a GTA (Guia de Trânsito Animal): ele guarda as guias que você emitiu, com a validade e o PDF. Na guia de cavalo, burro e mula, o formulário guarda a data da coleta de cada exame e calcula 60 dias a partir dela.',
+    'O app não emite a GTA (Guia de Trânsito Animal): ele guarda as guias que você emitiu, com a validade e o PDF. Na guia de cavalo, burro e mula, o formulário guarda a data da coleta de cada exame e calcula 60 dias a partir dela, o prazo mais curto da norma.',
     'No manejo sanitário, o app lista o exame de anemia infecciosa equina, as vacinas de raiva, tétano, influenza e encefalomielite e o vermífugo pelo exame de fezes, com quem precisa de cada um.',
     'Na égua com ficha, a cobertura lançada mostra o parto previsto pelo prazo de gestação da espécie (reprodução a partir do plano Produtor). No dinheiro, a venda de cavalos, burros e mulas e o gasto com casco e selaria têm categoria própria.',
   ] },
@@ -103,7 +103,7 @@ export default {
   faqTitulo: 'Perguntas sobre criação de cavalos',
   faq: [
     ['Quantos cavalos existem no Brasil?', 'A Pesquisa da Pecuária Municipal do IBGE (Instituto Brasileiro de Geografia e Estatística) contou 5.563.326 equinos em 2025. Em 2024 eram 5.704.151, pela mesma pesquisa.'],
-    ['Quanto tempo vale o exame de anemia infecciosa equina?', 'Pela Instrução Normativa 45/2004 do Ministério da Agricultura, Pecuária e Abastecimento (MAPA), o resultado negativo vale 60 dias da coleta na maioria dos casos. Animal de propriedade controlada tem 180 dias enquanto ficar só em propriedade controlada; se passar por propriedade não controlada ou ficar nela, cai para 60 dias da coleta (artigo 34). Em evento, a validade tem de cobrir o evento inteiro.'],
+    ['Quanto tempo vale o exame de anemia infecciosa equina?', 'Pela Instrução Normativa 45/2004 do Ministério da Agricultura, Pecuária e Abastecimento (MAPA), o resultado negativo vale 60 dias da coleta. Animal de propriedade controlada tem 180 dias enquanto ficar só em propriedade controlada; se passar por propriedade não controlada ou ficar nela, cai para 60 dias da coleta (artigo 34). Em evento, a validade tem de cobrir o evento inteiro.'],
     ['Precisa de exame de mormo para tirar a GTA?', 'A Portaria 593/2023 do MAPA (Ministério da Agricultura, Pecuária e Abastecimento) tirou o exame de mormo do texto federal do trânsito interestadual. Mesmo assim, o estado de destino ou o evento podem pedir o exame: confira com a defesa agropecuária e com a organização antes de viajar.'],
     ['Potro precisa de exame para viajar?', 'O potro com menos de 6 meses fica dispensado do exame de anemia infecciosa equina se viajar junto da mãe e ela tiver resultado negativo, pela Instrução Normativa 45/2004 do MAPA (Ministério da Agricultura, Pecuária e Abastecimento).'],
     ['Burro e mula também precisam de GTA e exame?', 'Sim. Para a Instrução Normativa 45/2004, equídeo é qualquer animal da família dos cavalos, com equinos, asininos e muares. Burro, mula e jumento seguem a mesma regra do cavalo no trânsito entre estados, com GTA (Guia de Trânsito Animal) e exame negativo de anemia infecciosa equina.'],

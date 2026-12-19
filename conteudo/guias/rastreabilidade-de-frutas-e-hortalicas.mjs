@@ -31,6 +31,10 @@ export const provas = [
   { afirmacao: 'nas raízes, a batata está no primeiro grupo, cenoura, batata-doce, beterraba, cebola e alho no segundo e mandioca no terceiro', trecho: 'Raízes, tubérculos e bulbos Batata Cenoura, Batata doce, Beterraba, Cebola, Alho Cará, Gengibre, Inhame, Mandioca, Mandioquinha-salsa, Nabo, Rabanete, Batata yacon', url: INC },
   { afirmacao: 'nas folhosas, alface e repolho estão no primeiro grupo e couve, agrião, almeirão, brócolis, chicória e couve-flor no segundo', trecho: 'Hortaliças folhosas e ervas aromáticas frescas Alface, Repolho Couve, Agrião, Almeirão, Brócolis, Chicórea, Couve-flor Couve chinesa, Couve-de-bruxelas, Espinafre, Rúcula', url: INC },
   { afirmacao: 'nas não folhosas, tomate e pepino estão no primeiro grupo, pimentão, abóbora e abobrinha no segundo e berinjela, chuchu, jiló e quiabo no terceiro', trecho: 'Hortaliças não folhosas Tomate, Pepino Pimentão, Abóbora, Abobrinha Berinjela, Chuchu, Jiló, Maxixe, Pimenta, Quiabo', url: INC },
+  { afirmacao: 'as etapas da cadeia são produção, beneficiamento ou manipulação, transporte, armazenamento, consolidação e comercialização', trecho: 'nas demais etapas da cadeia produtiva (transporte, armazenamento, consolidação e comercialização)', url: INC },
+  { afirmacao: 'o produto ou a embalagem tem de estar identificado de forma que a autoridade chegue aos registros', trecho: 'Os produtos vegetais frescos, ou seus envoltórios, suas caixas, sacarias e demais embalagens devem estar devidamente identificados de forma a possibilitar o acesso, pelas autoridades competentes, aos registros com as informações obrigatórias', url: INC },
+  { afirmacao: 'o Anexo III lista abacate, abacaxi, maracujá, melancia, açaí, acerola e caju', trecho: 'Abacate, Abacaxi, Anonáceas, Cacau, Cupuaçu, Kiwi, Maracujá, Melancia, Romã, Açaí, Acerola, Amora, Ameixa, Caju', url: INC },
+  { afirmacao: 'o Anexo III lista cebolinha, coentro e salsa', trecho: 'Alho Porro, Cebolinha, Coentro, Manjericão, Salsa', url: INC },
 ];
 
 export default {
@@ -49,7 +53,7 @@ export default {
   secoes: [
     { h2: 'O que é e quem é obrigado', blocos: [
       { p: 'A rastreabilidade de frutas e hortaliças está na Instrução Normativa Conjunta (INC) 2/2018, assinada pela Anvisa (Agência Nacional de Vigilância Sanitária) e pela Secretaria de Defesa Agropecuária do Ministério da Agricultura, Pecuária e Abastecimento (MAPA), e alterada pela INC 1/2019. O objetivo escrito na norma é monitorar e controlar resíduos de agrotóxicos nos produtos vegetais frescos vendidos para consumo.' },
-      { p: 'Produto vegetal fresco, para a norma, é **fruta, hortaliça, raiz, bulbo e tubérculo, embalado ou não**. Produtor primário é a pessoa física ou jurídica que produz e vende esses produtos. Cada elo da cadeia (produtor, embalador, transportador, atacadista e varejo) responde pela rastreabilidade da etapa que é dele.' },
+      { p: 'Produto vegetal fresco, para a norma, é **fruta, hortaliça, raiz, bulbo e tubérculo, embalado ou não**. Produtor primário é a pessoa física ou jurídica que produz e vende esses produtos. Cada elo da cadeia responde pela rastreabilidade da etapa que é dele: a produção, o beneficiamento ou a manipulação e as demais etapas (transporte, armazenamento, consolidação e comercialização).' },
       { p: 'A fiscalização é feita pela Vigilância Sanitária e pelo MAPA.' },
     ] },
     { h2: 'O que o produtor tem de anotar', blocos: [
