@@ -152,7 +152,7 @@ roda os `exemplos` e reprova se a conta não bater. Rótulos com até 34 caracte
 
 - **Rebanho:** animal com ficha (brinco, raça, sexo, nascimento, peso, foto), lote de qualquer tamanho (galpão, tanque
   e colmeia também contam como lote), pesagens com o ganho entre elas, vacinas e sanidade, reprodução com parto
-  previsto, desmame, registro das GTAs emitidas com lembrete 1 dia antes do vencimento, aviso de animais sem pesagem há
+  previsto, desmame, registro das GTAs emitidas com a validade e o PDF da guia (desde 05/12/2026 o app não avisa o vencimento da GTA), aviso de animais sem pesagem há
   mais de 60 dias, aviso de bezerras na idade da vacina de brucelose sem a vacina anotada.
 - **O que vence:** lista as vacinas e as declarações obrigatórias do estado do produtor, para o que ele cria.
 - **Dinheiro:** receitas, despesas, contas a pagar e a receber, fluxo de caixa com saldo previsto, centro de custo,

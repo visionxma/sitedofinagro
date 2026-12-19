@@ -47,7 +47,7 @@ export const ENTIDADE = {
   imagem: `${SITE}/assets/og/finagro-og-20261207g.jpg`,
   desenvolvedor: { nome: 'VisionX', url: 'https://visionxma.com/' },
   naoE: [
-    'Não emite GTA: a guia é emitida no sistema da defesa agropecuária do estado; o FINAGRO registra as GTAs e lembra o vencimento.',
+    'Não emite GTA: a guia é emitida no sistema da defesa agropecuária do estado; o FINAGRO registra as GTAs com a validade e o PDF da guia.',
     'Não transmite o LCDPR à Receita: gera o arquivo no leiaute oficial com os lançamentos, e o contador completa e valida no programa da Receita.',
     'Não é rastreador de animal por coleira ou brinco eletrônico, nem balança conectada.',
     'Não é o Finagro da Colômbia (Fondo para el Financiamiento del Sector Agropecuario, fundo de crédito com sede em Bogotá) nem tem relação com ele; não é do governo nem de banco e não empresta dinheiro.',
@@ -96,7 +96,7 @@ export const PERGUNTAS = [
   ['Consigo trazer a planilha que já uso?', 'Consegue. No Excel, salve a planilha como CSV e envie o arquivo no app: o FINAGRO importa animais, despesas, receitas, fornecedores e itens de estoque, e ninguém precisa redigitar o que já está anotado. No plano Grande, a implantação é assistida e a nossa equipe importa a planilha para você.', '/planilha-de-controle-de-gado', 'Ver a planilha de controle de gado'],
   ['Quantas pessoas podem usar a mesma fazenda?', 'No plano Grátis, você e mais 1 pessoa, cada uma com o seu papel e as suas permissões. Para mais gente, o Produtor leva você e mais 3, o Fazenda mais 10 e o Grande mais 50. Também dá para pôr só uma pessoa a mais por R$ 7,90 por mês, sem trocar de plano.', '/gestao-rural', 'Ler o guia de gestão rural'],
   ['Dá para cuidar de mais de uma fazenda?', 'Dá. Cada fazenda tem o seu rebanho, o seu dinheiro e o seu estoque, e os relatórios mostram o resultado de cada uma. O Grátis tem 1 fazenda, o Produtor 2, o Fazenda 5 e o Grande 20, e uma fazenda a mais sai por R$ 9,90 por mês em qualquer plano.', '/software-de-gestao-rural', 'Ver como o FINAGRO organiza a gestão'],
-  ['O FINAGRO emite a GTA?', 'Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, o app lembra 1 dia antes do vencimento e avisa quando falta anotar a vacina que trava a guia.', '/como-emitir-gta', 'Ver como emitir a GTA no seu estado'],
+  ['O FINAGRO emite a GTA?', 'Não. A GTA (Guia de Trânsito Animal) é emitida no sistema da defesa agropecuária do seu estado. No FINAGRO você registra as GTAs emitidas, por fazenda, com a validade e o PDF da guia guardados, e o app avisa quando falta anotar a vacina que trava a guia.', '/como-emitir-gta', 'Ver como emitir a GTA no seu estado'],
   ['O app gera o LCDPR?', 'Gera o arquivo do Livro Caixa Digital do Produtor Rural no leiaute da Receita Federal, com as receitas e despesas lançadas. O contador confere, completa os dados do contribuinte e das contas bancárias e valida no programa da Receita antes de entregar.', '/lcdpr', 'Ler o guia do LCDPR'],
   ['Consigo controlar as vacinas do rebanho?', 'Consegue. Você lança a vacina de um animal ou do lote inteiro, e o app avisa a que está para vencer junto com o que fazer hoje na fazenda. Vacinas e tarefas não têm limite em nenhum plano, inclusive no Grátis, e o histórico de cada animal fica na ficha dele.', '/calendario-de-vacinacao-bovina', 'Ver o calendário de vacinação bovina'],
   ['O app mostra o preço do boi?', 'Mostra. O FINAGRO traz a cotação da semana pela CONAB ao lado do seu custo, para você vender e comprar com o número na mão. Para a conta do lote, a calculadora de arroba do site recebe o peso vivo, o rendimento de carcaça e o preço e mostra quanto o lote vale.', '/calculadora-de-arroba', 'Abrir a calculadora de arroba'],
@@ -143,7 +143,7 @@ export const PAGINAS = [
   { caminho: '/controle-de-rebanho', titulo: 'Controle de rebanho no celular', resumo: 'Ficha do animal, lote, pesagem, vacina e reprodução: o que anotar e como o app organiza.', atualizado: '2026-11-14' },
   { caminho: '/fluxo-de-caixa-rural', titulo: 'Fluxo de caixa rural', resumo: 'Como montar o fluxo de caixa da fazenda e o que o app calcula sozinho.' },
   { caminho: '/caderno-de-campo', titulo: 'Caderno de campo digital', resumo: 'O que anotar em cada talhão e como o registro vira custo por hectare e rastreio.' },
-  { caminho: '/gta', titulo: 'GTA: Guia de Trânsito Animal', resumo: 'O que é, quem emite, o que trava a guia e como o app lembra o vencimento.' },
+  { caminho: '/gta', titulo: 'GTA: Guia de Trânsito Animal', resumo: 'O que é, quem emite, o que trava a guia e como o app guarda a validade.' },
   { caminho: '/lcdpr', titulo: 'LCDPR: Livro Caixa Digital do Produtor Rural', resumo: 'Quem é obrigado, prazo, multa e como gerar o arquivo com os lançamentos.' },
   { caminho: '/calculadora-gmd', titulo: 'Calculadora de GMD do gado', resumo: 'Ganho médio diário: a conta, a calculadora e como usar o resultado na engorda.' },
   // Página de captação (chegada de anúncio e de busca de compra): hero de tela inteira, por isso o topo nasce estendido.
